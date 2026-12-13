@@ -1,6 +1,6 @@
 {
   "update": {
-    "schedule": "0 2 * * 4",
+    "schedule": "0 2 * * 6",
     "schedule_note": "每周六北京时间 10:00（UTC 02:00）",
     "cron_guide": {
       "format": "分 时 日 月 周（5个字段，用空格隔开）",
