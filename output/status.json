@@ -1,0 +1,146 @@
+{
+  "updated_at": "2026-12-14 00:07:00",
+  "repo": "qq2245204797/my-tvbox-v2",
+  "vod_sources": [
+    {
+      "id": "jinenge",
+      "name": "影视仓内置源",
+      "ok": true,
+      "used_url": "https://raw.githubusercontent.com/jinenge/tvbox/main/tvbox.json",
+      "error": null
+    },
+    {
+      "id": "fantaiying",
+      "name": "饭太硬",
+      "ok": true,
+      "used_url": "https://qist.wyfc.qzz.io/fty.json",
+      "error": "解析失败或不是合法 TVBox 配置"
+    },
+    {
+      "id": "feimao",
+      "name": "肥猫",
+      "ok": true,
+      "used_url": "https://6296.kstore.vip/facat.json",
+      "error": "解析失败或不是合法 TVBox 配置"
+    },
+    {
+      "id": "wangerxiao",
+      "name": "王二小",
+      "ok": true,
+      "used_url": "https://d.kstore.dev/download/9280/wex.json",
+      "error": null
+    },
+    {
+      "id": "laoliubei",
+      "name": "老刘备",
+      "ok": true,
+      "used_url": "https://raw.liucn.cc/box/m.json",
+      "error": null
+    },
+    {
+      "id": "xiaoma",
+      "name": "小马",
+      "ok": true,
+      "used_url": "https://szyyds.cn/tv/x.json",
+      "error": null
+    },
+    {
+      "id": "junge",
+      "name": "俊哥",
+      "ok": true,
+      "used_url": "http://home.jundie.top:81/top98.json",
+      "error": null
+    },
+    {
+      "id": "eyh",
+      "name": "二月红",
+      "ok": true,
+      "used_url": "https://700sjro44343.vicp.fun/eggp/0211/tv.json",
+      "error": null
+    },
+    {
+      "id": "xiaosa",
+      "name": "潇洒",
+      "ok": true,
+      "used_url": "https://qist.wyfc.qzz.io/xiaosa/api.json",
+      "error": null
+    },
+    {
+      "id": "niu2",
+      "name": "牛二",
+      "ok": true,
+      "used_url": "https://9280.kstore.space/newwex.json",
+      "error": null
+    },
+    {
+      "id": "ok",
+      "name": "ok线路",
+      "ok": true,
+      "used_url": "https://raw.liucn.cc/box/m.json",
+      "error": null
+    },
+    {
+      "id": "xhz",
+      "name": "小盒子",
+      "ok": true,
+      "used_url": "http://xhztv.top/xhz",
+      "error": null
+    },
+    {
+      "id": "4k",
+      "name": "4K小盒子",
+      "ok": true,
+      "used_url": "http://xhztv.top/4k.json",
+      "error": null
+    },
+    {
+      "id": "iyouhun",
+      "name": "新接口",
+      "ok": false,
+      "used_url": null,
+      "error": "解析失败或不是合法 TVBox 配置"
+    },
+    {
+      "id": "shiguang",
+      "name": "拾光",
+      "ok": true,
+      "used_url": "https://gh-proxy.com/https://raw.githubusercontent.com/xmbjm/svip/refs/heads/main/svip.json",
+      "error": null
+    },
+    {
+      "id": "jinying",
+      "name": "金鹰",
+      "ok": true,
+      "used_url": "http://550.3vcn.work/wdjyys.json",
+      "error": null
+    },
+    {
+      "id": "sss",
+      "name": "sss公用源",
+      "ok": false,
+      "used_url": null,
+      "error": "解析失败或不是合法 TVBox 配置"
+    },
+    {
+      "id": "ouge",
+      "name": "讴歌",
+      "ok": false,
+      "used_url": null,
+      "error": "HTTPSConnectionPool(host='xn--dkw0c.v.nxog.top', port=443): Max retries exceeded with url: /m/ (Caused by SSLError(SSLCertVerificationError(1, \"[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'xn--dkw0c.v.nxog.top'. (_ssl.c:1018)\")))"
+    },
+    {
+      "id": "tinghao",
+      "name": "挺好分享",
+      "ok": false,
+      "used_url": null,
+      "error": "解析失败或不是合法 TVBox 配置"
+    }
+  ],
+  "vod_ok": 15,
+  "vod_total": 19,
+  "vodtv_ok": 30,
+  "vodtv_total": 38,
+  "live_ok": 13,
+  "live_total": 14,
+  "live_channels": 4425
+}

@@ -1,0 +1,64 @@
+{
+  "urls": [
+    {
+      "name": "影视仓内置源",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/qq2245204797/my-tvbox-v2/main/output/jinenge.json"
+    },
+    {
+      "name": "饭太硬",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/qq2245204797/my-tvbox-v2/main/output/fantaiying.json"
+    },
+    {
+      "name": "肥猫",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/qq2245204797/my-tvbox-v2/main/output/feimao.json"
+    },
+    {
+      "name": "王二小",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/qq2245204797/my-tvbox-v2/main/output/wangerxiao.json"
+    },
+    {
+      "name": "老刘备",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/qq2245204797/my-tvbox-v2/main/output/laoliubei.json"
+    },
+    {
+      "name": "小马",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/qq2245204797/my-tvbox-v2/main/output/xiaoma.json"
+    },
+    {
+      "name": "俊哥",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/qq2245204797/my-tvbox-v2/main/output/junge.json"
+    },
+    {
+      "name": "二月红",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/qq2245204797/my-tvbox-v2/main/output/eyh.json"
+    },
+    {
+      "name": "潇洒",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/qq2245204797/my-tvbox-v2/main/output/xiaosa.json"
+    },
+    {
+      "name": "牛二",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/qq2245204797/my-tvbox-v2/main/output/niu2.json"
+    },
+    {
+      "name": "ok线路",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/qq2245204797/my-tvbox-v2/main/output/ok.json"
+    },
+    {
+      "name": "小盒子",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/qq2245204797/my-tvbox-v2/main/output/xhz.json"
+    },
+    {
+      "name": "4K小盒子",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/qq2245204797/my-tvbox-v2/main/output/4k.json"
+    },
+    {
+      "name": "拾光",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/qq2245204797/my-tvbox-v2/main/output/shiguang.json"
+    },
+    {
+      "name": "金鹰",
+      "url": "https://gh-proxy.org/https://raw.githubusercontent.com/qq2245204797/my-tvbox-v2/main/output/jinying.json"
+    }
+  ]
+}
