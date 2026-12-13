@@ -1,20 +1,16 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-TVBox 全融合自动更新脚本
-========================
-融合 fswws/tvbox-source + junhong044/tvbox-ysc-config + vodtv/api 三个项目能力：
-
-1. 点播配置更新：拉取 TVBox/影视仓 单仓配置 → 清洗校验 → 合并生成 tvbox.json + 多仓订阅.json
-2. vodtv API 集成：检测 provide/vod API 可用性 → 转为 TVBox site 条目 → 合并进 tvbox.json
-3. 直播源更新：拉取多源直播列表 → 归一化频道 → 合并去重 → 生成 live.txt + live.m3u
-4. README 状态表自动刷新 + shields 徽章
+TVBox 全融合自动更新脚本 v2
+============================
+只读一个配置文件 config.json，所有设置（更新时间、源列表、API 列表）都在里面。
 
 用法：
   python scripts/update.py           # 全部更新（点播+直播+vodtv）
   python scripts/update.py --vod    # 仅点播
   python scripts/update.py --live   # 仅直播
   python scripts/update.py --vodtv  # 仅 vodtv API
+  python scripts/update.py --gen   # 根据 config.json 生成 workflow YAML
 """
 
 import argparse
@@ -34,7 +30,7 @@ except ImportError:
     requests = None
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-CONFIG_DIR = os.path.join(ROOT, "config")
+CONFIG_FILE = os.path.join(ROOT, "config.json")
 OUTPUT_DIR = os.path.join(ROOT, "output")
 
 USER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"
@@ -46,6 +42,12 @@ TVBOX_KEYS = ("sites", "spiders", "lives", "store", "exts", "parses", "flags")
 README_PATH = os.path.join(ROOT, "README.md")
 STATUS_START = "<!-- STATUS_START -->"
 STATUS_END = "<!-- STATUS_END -->"
+
+# ========== 配置加载 ==========
+
+def load_config():
+    with open(CONFIG_FILE, encoding="utf-8") as f:
+        return json.load(f)
 
 # ========== 工具函数 ==========
 
@@ -82,7 +84,6 @@ def idn_encode(url):
 
 
 def fetch_url(url, timeout=TIMEOUT, retry=MAX_RETRIES):
-    """抓取 URL 文本，自动 IDN 编码 + gh-proxy 回退。"""
     last_err = None
     target = idn_encode(url)
     candidates = [target]
@@ -199,21 +200,19 @@ def clean_vod(raw_text, base_url):
 
 # ========== 1. 点播配置更新 ==========
 
-def update_vod(repo, status):
+def update_vod(cfg, repo, status):
     print("\n" + "=" * 60)
     print("  [1/3] 点播配置更新")
     print("=" * 60)
 
-    cfg_path = os.path.join(CONFIG_DIR, "sources.json")
-    with open(cfg_path, encoding="utf-8") as f:
-        cfg = json.load(f)
-
+    sources = cfg.get("vod_sources", [])
+    oversea_keywords = cfg.get("vod_oversea_keywords", [])
     raw_base = f"{RAW_PROXY}/{repo}/main/output"
     fetched = []
     subscriptions = []
     ok_count = 0
 
-    for src in cfg.get("sources", []):
+    for src in sources:
         name = src.get("name", "未知")
         sid = src.get("id", name)
         urls = src.get("urls", [])
@@ -267,26 +266,21 @@ def update_vod(repo, status):
         status["vod_sources"].append(entry)
         time.sleep(1)
 
-    # 生成多仓订阅
     sub_path = os.path.join(OUTPUT_DIR, "多仓订阅.json")
     with open(sub_path, "w", encoding="utf-8") as f:
         json.dump({"urls": subscriptions}, f, ensure_ascii=False, indent=2)
 
-    # 生成单仓聚合
-    merged = merge_configs(fetched, cfg.get("oversea_keywords", []))
+    merged = merge_configs(fetched, oversea_keywords)
     if merged:
         merged_path = os.path.join(OUTPUT_DIR, "单仓聚合.json")
         with open(merged_path, "w", encoding="utf-8") as f:
             json.dump(merged, f, ensure_ascii=False, indent=2)
         print(f"  聚合单仓：{len(merged.get('sites', []))} 个站点")
-
-    # 复制为 tvbox.json（兼容旧格式）
-    if merged:
         import shutil
         shutil.copy(merged_path, os.path.join(OUTPUT_DIR, "tvbox.json"))
 
     status["vod_ok"] = ok_count
-    status["vod_total"] = len(cfg.get("sources", []))
+    status["vod_total"] = len(sources)
     return merged
 
 
@@ -323,7 +317,6 @@ def merge_configs(fetched, oversea_keywords):
     for field in ("lives", "parses", "doh", "rules", "flags", "exts"):
         merged[field] = _merge_list(fetched, field)
 
-    # 海外点播提取
     if oversea_keywords:
         for kw in oversea_keywords:
             for sid, _name, data in fetched:
@@ -357,21 +350,18 @@ def _merge_list(fetched, field):
 
 # ========== 2. vodtv API 集成 ==========
 
-def update_vodtv(repo, status):
+def update_vodtv(cfg, repo, status):
     print("\n" + "=" * 60)
     print("  [2/3] vodtv API 检测与转换")
     print("=" * 60)
 
-    cfg_path = os.path.join(CONFIG_DIR, "vodtv_apis.json")
-    if not os.path.exists(cfg_path):
-        print("  [SKIP] vodtv_apis.json 不存在，跳过")
+    vodtv_cfg = cfg.get("vodtv", {})
+    if not vodtv_cfg.get("enabled", True):
+        print("  [SKIP] vodtv 已禁用")
         return []
 
-    with open(cfg_path, encoding="utf-8") as f:
-        cfg = json.load(f)
-
-    max_sites = cfg.get("max_sites", 30)
-    apis = cfg.get("apis", [])
+    apis = vodtv_cfg.get("apis", [])
+    max_sites = vodtv_cfg.get("max_sites", 30)
     print(f"  检测 {len(apis)} 个 API 端点...")
 
     working_sites = []
@@ -398,7 +388,6 @@ def update_vodtv(repo, status):
             print(f"  [FAIL] {name} -> {e}")
         time.sleep(0.5)
 
-    # 截断到 max_sites
     working_sites = working_sites[:max_sites]
     print(f"  可用 API: {len(working_sites)}/{len(apis)}")
     status["vodtv_ok"] = len(working_sites)
@@ -509,18 +498,16 @@ def parse_m3u(text):
     return result
 
 
-def update_live(repo, status):
+def update_live(cfg, repo, status):
     print("\n" + "=" * 60)
     print("  [3/3] 直播源更新")
     print("=" * 60)
 
-    cfg_path = os.path.join(CONFIG_DIR, "live_sources.json")
-    with open(cfg_path, encoding="utf-8") as f:
-        cfg = json.load(f)
-
+    sources = cfg.get("live_sources", [])
     channels = {}
     ok_count = 0
-    for src in cfg.get("sources", []):
+
+    for src in sources:
         name = src.get("name", "未知")
         url = src.get("url", "")
         try:
@@ -544,7 +531,6 @@ def update_live(repo, status):
             print(f"  [FAIL] {name} -> {e}")
         time.sleep(1)
 
-    # 生成 live.txt
     if channels:
         MAX_LINES = 6
         live_txt = os.path.join(OUTPUT_DIR, "live.txt")
@@ -563,7 +549,6 @@ def update_live(repo, status):
         with open(live_txt, "w", encoding="utf-8") as f:
             f.write("\n".join(lines) + "\n")
 
-        # 生成 live.m3u
         live_m3u = os.path.join(OUTPUT_DIR, "live.m3u")
         m3u_lines = ["#EXTM3U"]
         for (group, ch), urls in sorted(channels.items()):
@@ -578,7 +563,7 @@ def update_live(repo, status):
         print("  [WARN] 本次未抓到任何频道")
 
     status["live_ok"] = ok_count
-    status["live_total"] = len(cfg.get("sources", []))
+    status["live_total"] = len(sources)
     status["live_channels"] = len(channels)
 
 
@@ -596,7 +581,6 @@ def update_readme(status, repo):
     now_str = datetime.datetime.now(tz).strftime("%Y-%m-%d %H:%M:%S")
     lines = [f"> 🔄 最近更新：{now_str}（北京时间）", ""]
 
-    # 点播状态
     lines.append(f"### 点播源（{status.get('vod_ok', 0)}/{status.get('vod_total', 0)} 成功）")
     lines.append("")
     lines.append("| 配置源 | 状态 | 使用地址 |")
@@ -613,13 +597,11 @@ def update_readme(status, repo):
             lines.append(f"| {s['name']} | ❌ 失败 | {err} |")
     lines.append("")
 
-    # vodtv 状态
     lines.append(f"### vodtv API（{status.get('vodtv_ok', 0)}/{status.get('vodtv_total', 0)} 可用）")
     lines.append("")
-    lines.append(f"可用 API 源已自动转为 TVBox site 条目合并进 tvbox.json。")
+    lines.append("可用 API 源已自动转为 TVBox site 条目合并进 tvbox.json。")
     lines.append("")
 
-    # 直播状态
     lines.append(f"### 直播源（{status.get('live_ok', 0)}/{status.get('live_total', 0)} 成功，{status.get('live_channels', 0)} 频道）")
     lines.append("")
 
@@ -631,6 +613,48 @@ def update_readme(status, repo):
         f.write(new_readme)
 
 
+# ========== 生成 workflow YAML ==========
+
+def gen_workflow(cfg):
+    schedule = cfg.get("update", {}).get("schedule", "0 2 * * *")
+    yml = f"""name: 每日自动更新
+
+on:
+  schedule:
+    - cron: "{schedule}"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: 安装依赖
+        run: pip install requests
+      - name: 运行全融合更新脚本
+        run: python scripts/update.py
+      - name: 提交并推送
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit -m "chore: 每日自动更新 $(date -u +%Y-%m-%d)"
+          git push
+"""
+    wf_path = os.path.join(ROOT, ".github", "workflows", "update.yml")
+    os.makedirs(os.path.dirname(wf_path), exist_ok=True)
+    with open(wf_path, "w", encoding="utf-8") as f:
+        f.write(yml)
+    print(f"  workflow YAML 已生成: {wf_path}")
+    print(f"  定时: {schedule}")
+
+
 # ========== 主函数 ==========
 
 def main():
@@ -638,9 +662,16 @@ def main():
     parser.add_argument("--vod", action="store_true", help="仅更新点播")
     parser.add_argument("--live", action="store_true", help="仅更新直播")
     parser.add_argument("--vodtv", action="store_true", help="仅更新 vodtv API")
+    parser.add_argument("--gen", action="store_true", help="根据 config.json 生成 workflow YAML")
     args = parser.parse_args()
 
+    if args.gen:
+        cfg = load_config()
+        gen_workflow(cfg)
+        return
+
     os.makedirs(OUTPUT_DIR, exist_ok=True)
+    cfg = load_config()
     repo = detect_repo()
     print(f"仓库：{repo}")
 
@@ -663,21 +694,17 @@ def main():
     vodtv_sites = []
 
     if not args.live and not args.vodtv:
-        # 点播
-        merged = update_vod(repo, status)
-        # vodtv
-        vodtv_sites = update_vodtv(repo, status)
-        # 直播
-        update_live(repo, status)
+        merged = update_vod(cfg, repo, status)
+        vodtv_sites = update_vodtv(cfg, repo, status)
+        update_live(cfg, repo, status)
     else:
         if not args.live:
-            merged = update_vod(repo, status)
+            merged = update_vod(cfg, repo, status)
         if not args.vodtv:
-            vodtv_sites = update_vodtv(repo, status)
+            vodtv_sites = update_vodtv(cfg, repo, status)
         if not args.vod:
-            update_live(repo, status)
+            update_live(cfg, repo, status)
 
-    # 将 vodtv API 源合并进 tvbox.json
     if vodtv_sites and merged is not None:
         merged.setdefault("sites", []).extend(vodtv_sites)
         tvbox_path = os.path.join(OUTPUT_DIR, "tvbox.json")
@@ -685,12 +712,10 @@ def main():
             json.dump(merged, f, ensure_ascii=False, separators=(",", ":"))
         print(f"\n  tvbox.json 已合并 vodtv API 源（共 {len(merged['sites'])} 个站点）")
 
-    # 保存状态
     status_path = os.path.join(OUTPUT_DIR, "status.json")
     with open(status_path, "w", encoding="utf-8") as f:
         json.dump(status, f, ensure_ascii=False, indent=2)
 
-    # 更新 README
     update_readme(status, repo)
 
     print("\n" + "=" * 60)

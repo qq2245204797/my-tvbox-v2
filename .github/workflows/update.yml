@@ -2,7 +2,7 @@ name: 每日自动更新
 
 on:
   schedule:
-    - cron: "0 2 * * *"  # 每天北京时间 10:00
+    - cron: "0 2 * * *"
   workflow_dispatch:
 
 permissions:
@@ -18,6 +18,8 @@ jobs:
           python-version: "3.11"
       - name: 安装依赖
         run: pip install requests
+      - name: 同步 config.json 到 workflow
+        run: python scripts/update.py --gen
       - name: 运行全融合更新脚本
         run: python scripts/update.py
       - name: 提交并推送
