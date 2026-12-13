@@ -18,8 +18,6 @@ jobs:
           python-version: "3.11"
       - name: 安装依赖
         run: pip install requests
-      - name: 同步 config.json 到 workflow
-        run: python scripts/update.py --gen
       - name: 运行全融合更新脚本
         run: python scripts/update.py
       - name: 提交并推送
@@ -27,5 +25,6 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
+          git reset HEAD .github/workflows/update.yml 2>/dev/null || true
           git diff --cached --quiet || git commit -m "chore: 每日自动更新 $(date -u +%Y-%m-%d)"
           git push
