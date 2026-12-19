@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-14 00:40:43",
+  "updated_at": "2026-12-19 15:18:37",
   "repo": "qq2245204797/my-tvbox-v2",
   "vod_sources": [
     {
@@ -20,8 +20,8 @@
       "id": "feimao",
       "name": "肥猫",
       "ok": true,
-      "used_url": "https://6296.kstore.vip/facat.json",
-      "error": "解析失败或不是合法 TVBox 配置"
+      "used_url": "http://肥猫.net/tv",
+      "error": null
     },
     {
       "id": "wangerxiao",
@@ -142,5 +142,5 @@
   "vodtv_total": 38,
   "live_ok": 13,
   "live_total": 14,
-  "live_channels": 4425
+  "live_channels": 4417
 }

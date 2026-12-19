@@ -1001,7 +1001,7 @@
     },
     {
       "key": "点我切源",
-      "name": "片单┃ <修复所有>",
+      "name": "片单┃ <Fix夸父AI瓜子看球>",
       "type": 3,
       "api": "csp_DouDouGuard",
       "indexs": 1,
@@ -1036,15 +1036,6 @@
       "ext": {
         "Cloud-drive": "tvfan/Cloud-drive.txt"
       }
-    },
-    {
-      "key": "fantaiying_YGP",
-      "name": "🚀荐影┃预告片",
-      "type": 3,
-      "api": "csp_YGPGuard",
-      "searchable": 0,
-      "quickSearch": 0,
-      "changeable": 0
     },
     {
       "key": "alllive",
@@ -1089,6 +1080,15 @@
         "ratio": 1.597
       },
       "ext": {}
+    },
+    {
+      "key": "AiDj",
+      "name": "❤️AI剧┃弹幕",
+      "type": 3,
+      "api": "csp_AiDjGuard",
+      "quickSearch": 0,
+      "searchable": 1,
+      "changeable": 0
     },
     {
       "key": "seed",
@@ -1275,21 +1275,6 @@
       "changeable": 1
     },
     {
-      "key": "AiDj",
-      "name": "❤️AI剧┃弹幕",
-      "type": 3,
-      "api": "csp_AiDjGuard",
-      "ext": {
-        "type": "video",
-        "name": "短剧",
-        "danMu": false
-      },
-      "indexs": 0,
-      "quickSearch": 1,
-      "searchable": 1,
-      "changeable": 0
-    },
-    {
       "key": "fantaiying_新6V",
       "name": "🧲新6V┃磁力",
       "type": 3,
@@ -1311,10 +1296,10 @@
       "changeable": 1
     },
     {
-      "key": "fantaiying_看球",
-      "name": "⚽八八┃看球",
+      "key": "九五",
+      "name": "⚽九五┃看球",
       "type": 3,
-      "api": "csp_KanqiuGuard",
+      "api": "csp_K9580Guard",
       "timeout": 10,
       "searchable": 0,
       "changeable": 0,
@@ -1656,6 +1641,7 @@
       "key": "PanMarket",
       "name": "🐼┃网盘┃应用",
       "type": 3,
+      "timeout": 30,
       "api": "csp_PanMarket",
       "searchable": 0,
       "style": {
@@ -1663,6 +1649,10 @@
       },
       "ext": {
         "categories": [
+          {
+            "name": "肥猫本地包",
+            "url": "https://pan.quark.cn/s/3b4132a01b9e"
+          },
           {
             "name": "Fongmi影视",
             "url": "https://pan.quark.cn/s/7129866d8655"
@@ -1707,7 +1697,8 @@
       "timeout": 30,
       "ext": {
         "site_urls": [
-          "http://oo.sduc.site/"
+          "http://sd.sduc.live/",
+          "http://go.sduc.store/"
         ],
         "threadinfo": {
           "chunksize": 512,
@@ -1853,18 +1844,23 @@
       "filterable": 1
     },
     {
-      "key": "蔬菜",
-      "name": "🫛┃蔬菜┃APP",
-      "type": 3,
-      "api": "csp_AppGet",
-      "ext": "https://allinadmin.oss-cn-hangzhou.aliyuncs.com/bk/9.txt|88689667dce61725"
-    },
-    {
       "key": "csp_Jpys",
       "name": "🥇️┃金牌┃影视",
       "type": 3,
       "api": "csp_Jpys",
-      "ext": "https://y2s52n7.com"
+      "ext": "https://m.vv3nwjk.com"
+    },
+    {
+      "key": "白天鹅",
+      "name": "🦆┃天鹅┃APP",
+      "type": 3,
+      "api": "csp_AppTe"
+    },
+    {
+      "key": "csp_Tvyb",
+      "name": "🌤︎️┃云播┃影视",
+      "type": 3,
+      "api": "csp_Tvyb"
     },
     {
       "key": "feimao_荐片",
@@ -1888,6 +1884,17 @@
       "type": 3,
       "api": "csp_Gz360",
       "playerType": 2
+    },
+    {
+      "key": "feimao_厂长",
+      "name": "🏭┃厂长┃影视",
+      "type": 3,
+      "playerType": "2",
+      "api": "csp_Czsapp",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": "https://www.4kcz.com"
     },
     {
       "key": "csp_SP360",
@@ -1944,6 +1951,15 @@
         "ratio": 3.8
       },
       "gridview": "0-0-4.1"
+    },
+    {
+      "key": "csp_Music",
+      "name": "🎤世纪┃音乐",
+      "type": 3,
+      "api": "csp_Music",
+      "quickSearch": 0,
+      "changeable": 0,
+      "ext": " http://www.yyugg.com|play "
     },
     {
       "key": "酷狗",
@@ -2022,7 +2038,7 @@
       "key": "儿童",
       "name": "📚┃儿童┃启蒙",
       "type": 3,
-      "api": "https://6296.kstore.vip/api/drpy2.min.js",
+      "api": "http://肥猫.net/api/drpy2.min.js",
       "searchable": 0,
       "quickSearch": 0,
       "changeable": 0,
@@ -2030,7 +2046,7 @@
         "type": "rect",
         "ratio": 1.597
       },
-      "ext": "https://6296.kstore.vip/js/兔小贝.js"
+      "ext": "http://肥猫.net/js/兔小贝.js"
     },
     {
       "key": "csp_少儿",
@@ -2099,7 +2115,7 @@
       "api": "csp_Push",
       "playerType": "1",
       "searchable": 0,
-      "ext": "https://6296.kstore.vip/.json/txt/ken.txt"
+      "ext": "http://肥猫.net/.json/txt/ken.txt"
     },
     {
       "key": "Douban",
@@ -2114,7 +2130,7 @@
     },
     {
       "key": "Doubanaaaa",
-      "name": "🐮【更新日期:20261213】🐮",
+      "name": "🐮【更新日期:20261218】🐮",
       "type": 3,
       "api": "csp_NewDouBanGuard",
       "indexs": 1,
@@ -7755,8 +7771,8 @@
       "changeable": 1,
       "ext": {
         "site": [
-          "http://oo.sduc.site",
-          "http://sd.sduc.site"
+          "http://sd.sduc.live",
+          "http://go.sduc.store"
         ]
       },
       "timeout": 60
@@ -8746,7 +8762,7 @@
     },
     {
       "key": "niu2_Doubanaaaa",
-      "name": "🐮【更新日期:20261213】🐮",
+      "name": "🐮【更新日期:20261218】🐮",
       "type": 3,
       "api": "csp_NewDouBanGuard",
       "indexs": 1,
@@ -18416,10 +18432,9 @@
       "ua": "okHttp/Mod-1.4.0.0"
     },
     {
-      "name": "综合",
+      "name": "Supprise",
       "type": 0,
-      "url": "http://193.123.86.190:14888/TV/iptv.php",
-      "ua": "bingcha/1.1 (mianfeifenxiang)",
+      "url": "http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
       "playerType": 2
     },
     {
@@ -20700,7 +20715,7 @@
       ]
     },
     {
-      "name": "量非",
+      "name": "♻️量非",
       "hosts": [
         "lz",
         "vip.lz",
@@ -20716,7 +20731,7 @@
       ]
     },
     {
-      "name": "索尼",
+      "name": "♻️索尼",
       "hosts": [
         "suonizy",
         "qrssv.com"
@@ -20727,7 +20742,7 @@
       ]
     },
     {
-      "name": "乐视",
+      "name": "♻️乐视",
       "hosts": [
         "leshiyun"
       ],
@@ -20736,7 +20751,7 @@
       ]
     },
     {
-      "name": "优质",
+      "name": "♻️优质",
       "hosts": [
         "yzzy",
         "playback"
@@ -20749,7 +20764,7 @@
       ]
     },
     {
-      "name": "快看",
+      "name": "♻️快看",
       "hosts": [
         "kuaikan",
         "vip.kuaikan"
@@ -20761,7 +20776,7 @@
       ]
     },
     {
-      "name": "360",
+      "name": "♻️360",
       "hosts": [
         "lyhuicheng"
       ],
@@ -20771,7 +20786,7 @@
       ]
     },
     {
-      "name": "开源棋牌",
+      "name": "♻️开源棋牌",
       "hosts": [
         "askzycdn",
         "jkunbf",
@@ -20784,7 +20799,7 @@
       ]
     },
     {
-      "name": "暴风",
+      "name": "♻️暴风",
       "hosts": [
         "bfengbf.com",
         "bfzy",
@@ -20796,7 +20811,7 @@
       ]
     },
     {
-      "name": "农民",
+      "name": "♻️农民",
       "hosts": [
         "toutiaovod.com"
       ],
@@ -20805,7 +20820,7 @@
       ]
     },
     {
-      "name": "火山",
+      "name": "♻️火山",
       "hosts": [
         "huoshan.com"
       ],
@@ -20814,7 +20829,7 @@
       ]
     },
     {
-      "name": "抖音",
+      "name": "♻️抖音",
       "hosts": [
         "douyin.com"
       ],
@@ -20823,7 +20838,7 @@
       ]
     },
     {
-      "name": "磁力",
+      "name": "♻️磁力",
       "hosts": [
         "magnet"
       ],
@@ -20834,7 +20849,7 @@
       ]
     },
     {
-      "name": "饭团点击",
+      "name": "♻️饭团点击",
       "hosts": [
         "dadagui",
         "freeok",
@@ -20845,7 +20860,7 @@
       ]
     },
     {
-      "name": "毛驴点击",
+      "name": "♻️毛驴点击",
       "hosts": [
         "www.maolvys.com"
       ],
@@ -21118,6 +21133,17 @@
       ]
     },
     {
+      "name": "暴风",
+      "hosts": [
+        "bfzy",
+        "bfbfvip",
+        "bfengbf"
+      ],
+      "regex": [
+        "#EXTINF.*?\\s+.*?adjump.*?\\.ts"
+      ]
+    },
+    {
       "name": "量子",
       "hosts": [
         "vip.lz",
@@ -21132,6 +21158,28 @@
         "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF.*?7\\.067,[\\s\\S]*?#EXT-X-DISCONTINUITY",
         "17.19",
         "19.63"
+      ]
+    },
+    {
+      "name": "索尼",
+      "hosts": [
+        "suonizy"
+      ],
+      "regex": [
+        "#EXT-X-DISCONTINUITY\\r*\\n*#EXTINF:1\\.000000,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+        "#EXTINF.*?\\s+.*?p1ayer.*?\\.ts",
+        "#EXTINF.*?\\s+.*?\\/video\\/original.*?\\.ts"
+      ]
+    },
+    {
+      "name": "快看",
+      "hosts": [
+        "kuaikan"
+      ],
+      "regex": [
+        "#EXT-X-KEY:METHOD=NONE\\r*\\n*#EXTINF:5,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+        "#EXT-X-KEY:METHOD=NONE\\r*\\n*#EXTINF:2\\.4,[\\s\\S]*?#EXT-X-DISCONTINUITY",
+        "#EXT-X-KEY:METHOD=NONE\\r*\\n*#EXTINF:1\\.467,[\\s\\S]*?#EXT-X-DISCONTINUITY"
       ]
     },
     {
@@ -21259,6 +21307,53 @@
         ".*propellerads\\.com.*",
         ".*adnxs\\.com.*",
         ".*ae01\\.alicdn\\.com.*"
+      ]
+    },
+    {
+      "name": "农民",
+      "hosts": [
+        "toutiaovod.com"
+      ],
+      "regex": [
+        "video/tos/cn"
+      ]
+    },
+    {
+      "name": "火山",
+      "hosts": [
+        "huoshan.com"
+      ],
+      "regex": [
+        "item_id="
+      ]
+    },
+    {
+      "name": "抖音",
+      "hosts": [
+        "douyin.com"
+      ],
+      "regex": [
+        "is_play_url="
+      ]
+    },
+    {
+      "name": "饭团点击",
+      "hosts": [
+        "dadagui",
+        "freeok",
+        "dadagui"
+      ],
+      "script": [
+        "document.querySelector(\"#playleftiframe\").contentWindow.document.querySelector(\"#start\").click();"
+      ]
+    },
+    {
+      "name": "毛驴点击",
+      "hosts": [
+        "www.maolvys.com"
+      ],
+      "script": [
+        "document.getElementsByClassName('swal-buttonswal-button--confirm')[0].click()"
       ]
     },
     {

@@ -60,7 +60,7 @@ output/             自动生成的输出文件
 本项目仅用于学习交流，聚合的接口资源来自互联网公开分享，版权归原作者所有，请勿商用。
 
 <!-- STATUS_START -->
-> 🔄 最近更新：2026-12-14 00:42:33（北京时间）
+> 🔄 最近更新：2026-12-19 15:21:18（北京时间）
 
 ### 点播源（15/19 成功）
 
@@ -68,7 +68,7 @@ output/             自动生成的输出文件
 | --- | --- | --- |
 | 影视仓内置源 | ✅ 成功 | `https://raw.githubusercontent.com/jinenge/tvbox/main/tvbox.json` |
 | 饭太硬 | ✅ 成功 | `https://qist.wyfc.qzz.io/fty.json` |
-| 肥猫 | ✅ 成功 | `https://6296.kstore.vip/facat.json` |
+| 肥猫 | ✅ 成功 | `http://肥猫.net/tv` |
 | 王二小 | ✅ 成功 | `https://d.kstore.dev/download/9280/wex.json` |
 | 老刘备 | ✅ 成功 | `https://raw.liucn.cc/box/m.json` |
 | 小马 | ✅ 成功 | `https://szyyds.cn/tv/x.json` |
@@ -90,6 +90,6 @@ output/             自动生成的输出文件
 
 可用 API 源已自动转为 TVBox site 条目合并进 tvbox.json。
 
-### 直播源（13/14 成功，4425 频道）
+### 直播源（13/14 成功，4417 频道）
 
 <!-- STATUS_END -->
