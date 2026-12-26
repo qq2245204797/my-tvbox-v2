@@ -1091,24 +1091,24 @@ https://edge.enhdtv.com/8150/index.m3u8
 https://live.enhdtv.com:8081/8150/index.m3u8
 #EXTINF:-1 tvg-name="91NRJMUSIC[1280*720]" group-title="其他频道",91NRJMUSIC[1280*720]
 http://tv.nrg91.gr:1935/onweb/live/master.m3u8
+#EXTINF:-1 tvg-name="A&E" group-title="其他频道",A&E
+http://edge02.cdn.omxx.net/live/en/us/unit/a_and_e/index.m3u8
+#EXTINF:-1 tvg-name="A&ELatinAmerica" group-title="其他频道",A&ELatinAmerica
+http://38.250.174.39:8199/play/a012/index.m3u8
 #EXTINF:-1 tvg-name="A&ELatinAmerica" group-title="其他频道",A&ELatinAmerica
 http://138.121.15.230:9002/A&E/index.m3u8
 #EXTINF:-1 tvg-name="A&ELatinAmerica" group-title="其他频道",A&ELatinAmerica
 http://190.93.224.42/AYE/index.m3u8
-#EXTINF:-1 tvg-name="A&ELatinAmerica" group-title="其他频道",A&ELatinAmerica
-https://cdnbarinas.tvzamora.com/aye/index.m3u8
-#EXTINF:-1 tvg-name="A&ELatinAmerica" group-title="其他频道",A&ELatinAmerica
-http://38.250.174.39:8199/play/a012/index.m3u8
 #EXTINF:-1 tvg-name="A&ELatinAmericaBrazil" group-title="其他频道",A&ELatinAmericaBrazil
 http://79.127.238.228:14551
 #EXTINF:-1 tvg-name="A&ELatinAmericaBrazil" group-title="其他频道",A&ELatinAmericaBrazil
 http://170.83.16.50/AeE/index.m3u8
-#EXTINF:-1 tvg-name="A&ELatinAmericaBrazil" group-title="其他频道",A&ELatinAmericaBrazil
-https://streaming.sattvgo.com.br/AE_HD/playlist.m3u8
 #EXTINF:-1 tvg-name="A&EUSEasternFeed" group-title="其他频道",A&EUSEasternFeed
 https://tvpass.org/live/AEEast/hd
 #EXTINF:-1 tvg-name="ABC" group-title="其他频道",ABC
 https://cache0.wonvt.st/live/01qdodh1lghijw0ls22qa/master.m3u8
+#EXTINF:-1 tvg-name="ABC" group-title="其他频道",ABC
+http://23.237.104.27:8080/USA_ABC/index.m3u8
 #EXTINF:-1 tvg-name="ABC2WMAR" group-title="其他频道",ABC2WMAR
 https://content.uplynk.com/channel/cf4dfec179064664ae326fa10ff4a43f.m3u8
 #EXTINF:-1 tvg-name="ABC7Denver(KMGH)" group-title="其他频道",ABC7Denver(KMGH)
@@ -1163,6 +1163,10 @@ https://abp-i.akamaihd.net/hls/live/765530/abpananda/master.m3u8
 https://abp-i.akamaihd.net/hls/live/765531/abpmajha/master.m3u8
 #EXTINF:-1 tvg-name="ACCNetwork" group-title="其他频道",ACCNetwork
 https://tvpass.org/live/ACCNetwork/hd
+#EXTINF:-1 tvg-name="ACCNetwork" group-title="其他频道",ACCNetwork
+http://23.237.104.106:8080/USA_ACCN/index.m3u8
+#EXTINF:-1 tvg-name="ACCNetwork" group-title="其他频道",ACCNetwork
+http://edge02.cdn.omxx.net/live/en/us/unit/acc_network/index.m3u8
 #EXTINF:-1 tvg-name="ACECountryRadioKPVM-LD(480p)" group-title="其他频道",ACECountryRadioKPVM-LD(480p)
 https://2-fss-1.streamhoster.com/pl_122/206858-4412960-1/playlist.m3u8
 #EXTINF:-1 tvg-name="ACLCornholeTV" group-title="其他频道",ACLCornholeTV
@@ -1190,23 +1194,19 @@ http://88.212.7.14/live/test_amc_25p/playlist.m3u8
 #EXTINF:-1 tvg-name="AMCEuropeHungary" group-title="其他频道",AMCEuropeHungary
 http://88.212.7.14/live/amc_hun/index.m3u8
 #EXTINF:-1 tvg-name="AMCEuropePoland" group-title="其他频道",AMCEuropePoland
-http://edge01.cdn.omxx.net/live/pl/pl/unit/amc_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/pl/pl/unit/amc_hd/index.m3u8
 #EXTINF:-1 tvg-name="AMCEuropeSpain" group-title="其他频道",AMCEuropeSpain
-http://edge01.cdn.omxx.net/live/es/es/unit/amc_hd/index.m3u8
-#EXTINF:-1 tvg-name="AMCLatinAmerica" group-title="其他频道",AMCLatinAmerica
-http://15.204.246.24:8080/AMCHD/index.m3u8
+http://edge02.cdn.omxx.net/live/en/us/unit/amc_hd/index.m3u8
+#EXTINF:-1 tvg-name="AMCEuropeSpain" group-title="其他频道",AMCEuropeSpain
+http://edge02.cdn.omxx.net/live/es/es/unit/amc_hd/index.m3u8
 #EXTINF:-1 tvg-name="AMCLatinAmerica" group-title="其他频道",AMCLatinAmerica
 http://138.121.15.230:9002/AMC/index.m3u8
-#EXTINF:-1 tvg-name="AMCLatinAmerica" group-title="其他频道",AMCLatinAmerica
-https://cdnbarinas.tvzamora.com/amc/index.m3u8
 #EXTINF:-1 tvg-name="AMCSeriesLatinAmerica" group-title="其他频道",AMCSeriesLatinAmerica
 http://45.171.64.30:6060/play/a005/index.m3u8
 #EXTINF:-1 tvg-name="AMCSeriesLatinAmerica" group-title="其他频道",AMCSeriesLatinAmerica
 https://streaming.onnethn.com/AMC/playlist.m3u8
 #EXTINF:-1 tvg-name="AMCSeriesLatinAmerica" group-title="其他频道",AMCSeriesLatinAmerica
 http://45.5.118.231:5001/stream/41/index.m3u8
-#EXTINF:-1 tvg-name="AMCSeriesLatinAmerica" group-title="其他频道",AMCSeriesLatinAmerica
-https://cdnbarinas.tvzamora.com/amcseries/index.m3u8
 #EXTINF:-1 tvg-name="AMCenEspanol[Geo-blocked]" group-title="其他频道",AMCenEspanol[Geo-blocked]
 https://amc-amcespanol-1-us.plex.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="AMGTV" group-title="其他频道",AMGTV
@@ -1250,17 +1250,17 @@ http://138.121.15.230:9002/AXN/index.m3u8
 #EXTINF:-1 tvg-name="AXNLatinAmerica" group-title="其他频道",AXNLatinAmerica
 http://190.93.224.42/AXN/index.m3u8
 #EXTINF:-1 tvg-name="AXNLatinAmerica" group-title="其他频道",AXNLatinAmerica
+http://200.115.96.61:9090/play/a045/index.m3u8
+#EXTINF:-1 tvg-name="AXNLatinAmerica" group-title="其他频道",AXNLatinAmerica
 https://streaming.onnethn.com/AXN_HD/playlist.m3u8
 #EXTINF:-1 tvg-name="AXNLatinAmerica" group-title="其他频道",AXNLatinAmerica
 http://45.167.1.138:8000/play/a04s
-#EXTINF:-1 tvg-name="AXNLatinAmerica" group-title="其他频道",AXNLatinAmerica
-http://200.115.96.61:9090/play/a045/index.m3u8
+#EXTINF:-1 tvg-name="AXNLatinAmericaAndes" group-title="其他频道",AXNLatinAmericaAndes
+http://38.250.174.39:8199/play/a03e/index.m3u8
 #EXTINF:-1 tvg-name="AXNLatinAmericaAndes" group-title="其他频道",AXNLatinAmericaAndes
 http://181.78.8.199:8000/play/a0cu/index.m3u8
 #EXTINF:-1 tvg-name="AXNLatinAmericaAndes" group-title="其他频道",AXNLatinAmericaAndes
-https://cdnbarinas.tvzamora.com/axn/index.m3u8
-#EXTINF:-1 tvg-name="AXNLatinAmericaAndes" group-title="其他频道",AXNLatinAmericaAndes
-http://38.250.174.39:8199/play/a03e/index.m3u8
+http://190.121.140.222:8081/AXN/index.m3u8
 #EXTINF:-1 tvg-name="AXNLatinAmericaSouth" group-title="其他频道",AXNLatinAmericaSouth
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/10.m3u8
 #EXTINF:-1 tvg-name="AXNWhite(576i)" group-title="其他频道",AXNWhite(576i)
@@ -1331,8 +1331,6 @@ https://mbningestworld-i.akamaihd.net/hls/live/586122/worldsafe/master.m3u8
 https://mbningestworld-i.akamaihd.net/hls/live/644021/iraqworldsafe/master.m3u8
 #EXTINF:-1 tvg-name="AlIraqiyaAl3ama[Not24/7]" group-title="其他频道",AlIraqiyaAl3ama[Not24/7]
 http://cdn.catiacast.video/abr/8d2ffb0aba244e8d9101a9488a7daa05/playlist.m3u8
-#EXTINF:-1 tvg-name="AlabamaWeatherNetwork" group-title="其他频道",AlabamaWeatherNetwork
-https://alwxnet-ott-proxy.cloud9streaming.com/alwxnet/live/playlist.m3u8
 #EXTINF:-1 tvg-name="AlbUKTV[Not24/7]" group-title="其他频道",AlbUKTV[Not24/7]
 http://albuk.dyndns.tv:1935/albuk/albuk.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="AlephNews" group-title="其他频道",AlephNews
@@ -1372,6 +1370,8 @@ https://hlspackager.akamaized.net/live/DB/AMAZING_FACTS/HLS/AMAZING_FACTS.m3u8
 #EXTINF:-1 tvg-name="AmericanHeroesChannel" group-title="其他频道",AmericanHeroesChannel
 https://tvpass.org/live/AmericanHeroesChannel/hd
 #EXTINF:-1 tvg-name="AmericanHeroesChannel" group-title="其他频道",AmericanHeroesChannel
+http://edge02.cdn.omxx.net/live/en/us/unit/american_heroes_channel_hd/index.m3u8
+#EXTINF:-1 tvg-name="AmericanHeroesChannel" group-title="其他频道",AmericanHeroesChannel
 http://23.237.104.106:8080/USA_AMERICAN_HEROES/index.m3u8
 #EXTINF:-1 tvg-name="AmericanHorrors(480p)" group-title="其他频道",AmericanHorrors(480p)
 http://107.167.7.162:8081/playlist/amhor/playlist.m3u8
@@ -1400,11 +1400,11 @@ http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8
 #EXTINF:-1 tvg-name="AnimalPlanet" group-title="其他频道",AnimalPlanet
 http://85.237.89.70:9590/uk-s/Animal-Planet-HD/index.m3u8
 #EXTINF:-1 tvg-name="AnimalPlanetEurope(540p)" group-title="其他频道",AnimalPlanetEurope(540p)
-http://edge01.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8
-#EXTINF:-1 tvg-name="AnimalPlanetLatinAmerica" group-title="其他频道",AnimalPlanetLatinAmerica
-https://cdnbarinas.tvzamora.com/animal_planet/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/ae/osn/animal_planet_hd/index.m3u8
 #EXTINF:-1 tvg-name="AnimalPlanetLatinAmerica" group-title="其他频道",AnimalPlanetLatinAmerica
 http://200.50.155.180:8010/play/animal/index.m3u8
+#EXTINF:-1 tvg-name="AnimalPlanetLatinAmerica" group-title="其他频道",AnimalPlanetLatinAmerica
+https://streaming.onnethn.com/ANIMAL_PLANET_HD/playlist.m3u8
 #EXTINF:-1 tvg-name="AnimalPlanetLatinAmericaHD[Geo-blocked]" group-title="其他频道",AnimalPlanetLatinAmericaHD[Geo-blocked]
 http://15.204.246.24:8080/AnimalPlanetHD/index.m3u8
 #EXTINF:-1 tvg-name="AnimalPlanetUSEast" group-title="其他频道",AnimalPlanetUSEast
@@ -1435,18 +1435,22 @@ http://amdlive.ctnd.com.edgesuite.net/arirang_3ch/smil:arirang_3ch.smil/playlist
 https://amdlive-ch02-ctnd-com.akamaized.net/arirang_3ch/smil:arirang_3ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="ArirangTV" group-title="其他频道",ArirangTV
 https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/chunklist_b2256000_sleng.m3u8
-#EXTINF:-1 tvg-name="ArirangTV" group-title="其他频道",ArirangTV
-http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="ArirangTV" group-title="其他频道",ArirangTV
-http://amdlive-ch02.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="ArirangTV" group-title="其他频道",ArirangTV
-http://amdlive-ch03.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="ArirangTV" group-title="其他频道",ArirangTV
-http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
-#EXTINF:-1 tvg-name="ArirangTV" group-title="其他频道",ArirangTV
-https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="ArirangTVKorea" group-title="其他频道",ArirangTVKorea
+https://amdlive-ch04-ctnd-com.akamaized.net/arirang_4ch/smil:arirang_4ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="ArirangTVUN" group-title="其他频道",ArirangTVUN
 https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="ArirangTVWorld" group-title="其他频道",ArirangTVWorld
+http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="ArirangTVWorld" group-title="其他频道",ArirangTVWorld
+http://amdlive-ch02.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="ArirangTVWorld" group-title="其他频道",ArirangTVWorld
+http://amdlive-ch03.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="ArirangTVWorld" group-title="其他频道",ArirangTVWorld
+http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="ArirangTVWorld" group-title="其他频道",ArirangTVWorld
+https://amdlive-ch01-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="ArirangTVWorld" group-title="其他频道",ArirangTVWorld
+https://amdlive-ch02-ctnd-com.akamaized.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="AsianDrama" group-title="其他频道",AsianDrama
 http://103.172.187.30:12000/stream/mytv/null-11/master.m3u8
 #EXTINF:-1 tvg-name="AspireTVLife" group-title="其他频道",AspireTVLife
@@ -1467,8 +1471,8 @@ https://livestream.telvue.com/billerica2/f7b44cfafd5c52223d5498196c8a2e7b.sdp/pl
 https://livestream.telvue.com/billerica3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-name="BATVPublicChannel" group-title="其他频道",BATVPublicChannel
 https://livestream.telvue.com/billerica1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
-#EXTINF:-1 tvg-name="BBCAlba" group-title="其他频道",BBCAlba
-https://cdn.stmify.com/bbc/stream/BBC_ALBA/hevc_iptv_mse_v0.mpd
+#EXTINF:-1 tvg-name="BBCAmerica" group-title="其他频道",BBCAmerica
+http://23.237.104.106:8080/USA_BBC_AMERICA/index.m3u8
 #EXTINF:-1 tvg-name="BBCAmericaEast" group-title="其他频道",BBCAmericaEast
 https://tvpass.org/live/BBCAmericaEast/hd
 #EXTINF:-1 tvg-name="BBCEarthCzechia" group-title="其他频道",BBCEarthCzechia
@@ -1476,23 +1480,15 @@ http://88.212.7.14/live/test_bbc_eartch_hevc/playlist.m3u8
 #EXTINF:-1 tvg-name="BBCEarthHungary" group-title="其他频道",BBCEarthHungary
 http://88.212.7.14/live/bbce_hun/index.m3u8
 #EXTINF:-1 tvg-name="BBCEarthMiddleEast" group-title="其他频道",BBCEarthMiddleEast
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8
-#EXTINF:-1 tvg-name="BBCEarthTurkiye" group-title="其他频道",BBCEarthTurkiye
-https://nord.ayakkabiparti.lol/bbc/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_bbc_earth_hd/index.m3u8
 #EXTINF:-1 tvg-name="BBCFirstRomania(576i)" group-title="其他频道",BBCFirstRomania(576i)
 https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/bibi1/usergendxn09l2s6cek.m3u8
 #EXTINF:-1 tvg-name="BBCFirstTurkiye" group-title="其他频道",BBCFirstTurkiye
 http://88.212.7.14/live/bbc_first/index.m3u8
-#EXTINF:-1 tvg-name="BBCFour" group-title="其他频道",BBCFour
-https://cdn.stmify.com/bbc/stream/BBC_FOUR/hevc_iptv_mse_v0.mpd
 #EXTINF:-1 tvg-name="BBCFour[Not24/7]" group-title="其他频道",BBCFour[Not24/7]
 https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_four/live.livx/playlist.m3u8
-#EXTINF:-1 tvg-name="BBCNewsEurope(576p)" group-title="其他频道",BBCNewsEurope(576p)
-http://46.32.176.50/bbcworld/index.m3u8
 #EXTINF:-1 tvg-name="BBCNewsNorthAmerica" group-title="其他频道",BBCNewsNorthAmerica
 https://tvpass.org/live/BBCWorldNewsNorthAmerica/hd
-#EXTINF:-1 tvg-name="BBCNewsNorthAmerica(576p)" group-title="其他频道",BBCNewsNorthAmerica(576p)
-https://tvsen1.aynaott.com/shn6jGTk/index.m3u8
 #EXTINF:-1 tvg-name="BBCNewsSouthAsia" group-title="其他频道",BBCNewsSouthAsia
 https://mumbai-edge.smartplaytv.in/BBCNews/index.m3u8
 #EXTINF:-1 tvg-name="BBCNewsUK" group-title="其他频道",BBCNewsUK
@@ -1503,6 +1499,8 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_one/live.livx/playlist.m3u8
 https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-name="BBSBuddhistBroadcasting" group-title="其他频道",BBSBuddhistBroadcasting
 http://bbstv.clouducs.com:1935/bbstv-live/livestream/playlist.m3u8
+#EXTINF:-1 tvg-name="BET" group-title="其他频道",BET
+http://edge02.cdn.omxx.net/live/en/us/unit/bet_hd/index.m3u8
 #EXTINF:-1 tvg-name="BETEasternFeed" group-title="其他频道",BETEasternFeed
 https://tvpass.org/live/BETEast/hd
 #EXTINF:-1 tvg-name="BETHer" group-title="其他频道",BETHer
@@ -1516,9 +1514,9 @@ https://livestream.telvue.com/belmontmedia4/f7b44cfafd5c52223d5498196c8a2e7b.sdp
 #EXTINF:-1 tvg-name="BPXTVRadio" group-title="其他频道",BPXTVRadio
 https://video1.getstreamhosting.com:1936/8212/8212/playlist.m3u8
 #EXTINF:-1 tvg-name="BRTVKakuChildrensChannel" group-title="其他频道",BRTVKakuChildrensChannel
-http://223.111.191.105/downflv.brtvcloud.com/kkkkasd/winfr.m3u8
-#EXTINF:-1 tvg-name="BRTVKakuChildrensChannel" group-title="其他频道",BRTVKakuChildrensChannel
 http://221.120.140.115:8000/play/a01f
+#EXTINF:-1 tvg-name="BRTVKakuChildrensChannel" group-title="其他频道",BRTVKakuChildrensChannel
+http://223.111.191.105/downflv.brtvcloud.com/kkkkasd/winfr.m3u8
 #EXTINF:-1 tvg-name="BRTV北京卫视" group-title="其他频道",BRTV北京卫视
 http://go.bkpcp.top/mg/bjws
 #EXTINF:-1 tvg-name="BRTV北京卫视[Not24/7]" group-title="其他频道",BRTV北京卫视[Not24/7]
@@ -1540,21 +1538,23 @@ https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
 #EXTINF:-1 tvg-name="BabyFirstSpanish" group-title="其他频道",BabyFirstSpanish
 http://168.196.127.137:6001/play/a06j/index.m3u8
 #EXTINF:-1 tvg-name="BabyFirstSpanish" group-title="其他频道",BabyFirstSpanish
-http://168.228.44.241:9997/play/a07u/index.m3u8
-#EXTINF:-1 tvg-name="BabyFirstSpanish" group-title="其他频道",BabyFirstSpanish
 http://186.33.57.100:8000/play/a1i2/index.m3u8
+#EXTINF:-1 tvg-name="BabyFirstSpanish" group-title="其他频道",BabyFirstSpanish
+http://168.228.44.241:9997/play/a07u/index.m3u8
 #EXTINF:-1 tvg-name="BabyFirstSpanish(480p)" group-title="其他频道",BabyFirstSpanish(480p)
 http://181.78.106.127:5000/play/a0sa/index.m3u8
 #EXTINF:-1 tvg-name="BabyTVLatinAmerica" group-title="其他频道",BabyTVLatinAmerica
 http://38.44.109.41:8003/play/a0eh
 #EXTINF:-1 tvg-name="BabyTVLatinAmerica" group-title="其他频道",BabyTVLatinAmerica
 http://138.121.15.230:9002/BABY-TV/index.m3u8
-#EXTINF:-1 tvg-name="BabyTVLatinAmerica" group-title="其他频道",BabyTVLatinAmerica
-https://cdnbarinas.tvzamora.com/babytv/index.m3u8
-#EXTINF:-1 tvg-name="BabyTVLatinAmerica(480p)" group-title="其他频道",BabyTVLatinAmerica(480p)
-http://181.78.12.119:16123/play/ch01/index.m3u8
 #EXTINF:-1 tvg-name="BabyTVMENA" group-title="其他频道",BabyTVMENA
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_baby/index.m3u8
+#EXTINF:-1 tvg-name="BabyTVNetherlands(480p)" group-title="其他频道",BabyTVNetherlands(480p)
+http://edge02.cdn.omxx.net/live/nl/nl/unit/baby_tv/index.m3u8
+#EXTINF:-1 tvg-name="BabyTVSpain" group-title="其他频道",BabyTVSpain
+http://edge02.cdn.omxx.net/live/fr/fr/unit/baby_tv/index.m3u8
+#EXTINF:-1 tvg-name="BabyTVTurkiye" group-title="其他频道",BabyTVTurkiye
+http://edge02.cdn.omxx.net/live/tr/tr/unit/baby_tv/index.m3u8
 #EXTINF:-1 tvg-name="BabyTVTurkiye[Geo-blocked]" group-title="其他频道",BabyTVTurkiye[Geo-blocked]
 https://saran-live.ercdn.net/babytv/index.m3u8
 #EXTINF:-1 tvg-name="BadenTV" group-title="其他频道",BadenTV
@@ -1598,6 +1598,8 @@ http://bibeltv03.iptv-playoutcenter.de/bibeltv03/bibeltv03.stream_1/playlist.m3u
 #EXTINF:-1 tvg-name="BigTenNetwork" group-title="其他频道",BigTenNetwork
 https://tvpass.org/live/BTN/hd
 #EXTINF:-1 tvg-name="BigTenNetwork" group-title="其他频道",BigTenNetwork
+http://edge02.cdn.omxx.net/live/en/us/unit/big_ten_network/index.m3u8
+#EXTINF:-1 tvg-name="BigTenNetwork" group-title="其他频道",BigTenNetwork
 http://23.237.104.106:8080/USA_BTN/index.m3u8
 #EXTINF:-1 tvg-name="Binge" group-title="其他频道",Binge
 https://videostack1.cdnstream1.com:1936/binge-tv/binge-tv/playlist.m3u8
@@ -1609,6 +1611,8 @@ https://thegateway.app/BizAndYou/BizTV/playlist.m3u8
 http://redbox-blacknewschannel-xumo.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Blaze(576p)[Geo-blocked]" group-title="其他频道",Blaze(576p)[Geo-blocked]
 https://live-blaze-ssai.simplestreamcdn.com/v1/master/774d979dd66704abea7c5b62cb34c6815fda0d35/blaze-live-broadcast-scte/index.m3u8
+#EXTINF:-1 tvg-name="Blippi&Friends" group-title="其他频道",Blippi&Friends
+http://edge02.cdn.omxx.net/live/ar/ae/osn/blippi_and_friends/index.m3u8
 #EXTINF:-1 tvg-name="BloombergAsia" group-title="其他频道",BloombergAsia
 https://epg.pw/stream/d2edf469b9079064a283f4b0811cbf6f2597ebbb3d08dcf77036a4b5a791b7cf.m3u8
 #EXTINF:-1 tvg-name="BloombergOriginals" group-title="其他频道",BloombergOriginals
@@ -1678,6 +1682,8 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-bouncexl-tabl
 #EXTINF:-1 tvg-name="BratTV" group-title="其他频道",BratTV
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/04072b68-dc6a-4d5e-98af-f356ba8d5063/playlist.m3u8
 #EXTINF:-1 tvg-name="Bravo" group-title="其他频道",Bravo
+http://edge02.cdn.omxx.net/live/en/us/unit/bravo/index.m3u8
+#EXTINF:-1 tvg-name="Bravo" group-title="其他频道",Bravo
 http://41.205.93.154/BRAVO/index.m3u8
 #EXTINF:-1 tvg-name="BravoUSAEasternFeed" group-title="其他频道",BravoUSAEasternFeed
 https://tvpass.org/live/BravoEast/hd
@@ -1689,6 +1695,8 @@ https://hls.autopo.st/hls/britasiatv/index.m3u8
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2220
 #EXTINF:-1 tvg-name="Buzzr" group-title="其他频道",Buzzr
 http://23.237.104.106:8080/USA_BUZZR/index.m3u8
+#EXTINF:-1 tvg-name="Buzzr" group-title="其他频道",Buzzr
+https://buzzrota-ono.amagi.tv/playlist720p.m3u8
 #EXTINF:-1 tvg-name="C-SPAN" group-title="其他频道",C-SPAN
 https://tvpass.org/live/CSPAN/hd
 #EXTINF:-1 tvg-name="C-SPAN2" group-title="其他频道",C-SPAN2
@@ -1707,8 +1715,8 @@ https://cantv.streamguys1.com/cantv/cantv21hls/playlist.m3u8
 https://cantv.streamguys1.com/cantv/cantv27hls/playlist.m3u8
 #EXTINF:-1 tvg-name="CANTV36" group-title="其他频道",CANTV36
 https://cantv.streamguys1.com/cantv/cantv36hls/playlist.m3u8
-#EXTINF:-1 tvg-name="CBBC" group-title="其他频道",CBBC
-https://cdn.stmify.com/bbc/stream/CBBC/hevc_iptv_mse_v0.mpd
+#EXTINF:-1 tvg-name="CBBCHD[Not24/7]" group-title="其他频道",CBBCHD[Not24/7]
+http://41.180.140.146:4202/bysid/6972
 #EXTINF:-1 tvg-name="CBNEspanol" group-title="其他频道",CBNEspanol
 https://fastly.live.brightcove.com/6383462549112/us-east-1/734546207001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiczFpM3ZpLmVncmVzcy50N2M3emwiLCJhY2NvdW50X2lkIjoiNzM0NTQ2MjA3MDAxIiwiZWhuIjoiZmFzdGx5LmxpdmUuYnJpZ2h0Y292ZS5jb20iLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjczNDU0NjIwNzAwMSJdLCJqdGkiOiI2MzgzNDYyNTQ5MTEyIn0.g04lznsvgqgIXQt2ZH0H_tWtIeTsMgGjVORsjOJ0T6U/playlist-hls.m3u8
 #EXTINF:-1 tvg-name="CBNFamily" group-title="其他频道",CBNFamily
@@ -1721,30 +1729,20 @@ https://content.uplynk.com/4a09fbea28ef4f32bce095e9eae04bd8.m3u8
 https://cbsnews.akamaized.net/hls/live/2020607/cbsnlineup_8/master.m3u8
 #EXTINF:-1 tvg-name="CBSNSacramento" group-title="其他频道",CBSNSacramento
 https://cbsnews.akamaized.net/hls/live/2020607/cbsnsac_2/master.m3u8
-#EXTINF:-1 tvg-name="CBSNewsBoston" group-title="其他频道",CBSNewsBoston
-https://dai.google.com/linear/hls/pa/event/dHA193vxQ_WqZNVoC-W5MA/stream/a5c859d1-7a36-4b61-95cc-11483d47c553:DLS/variant/690e51db471925c66012ed30bccdf901/bandwidth/416086.m3u8
-#EXTINF:-1 tvg-name="CBSNewsChicago" group-title="其他频道",CBSNewsChicago
-https://dai.google.com/linear/hls/pa/event/_xQBtL7ZSEClkNebaXzn8w/stream/355dbf8d-f7c8-48c1-bbdd-ef31a9556b27:DLS/variant/89482eec38cbebea5d44d9d4d9caa0eb/bandwidth/2121266.m3u8
-#EXTINF:-1 tvg-name="CBSNewsDetroit" group-title="其他频道",CBSNewsDetroit
-https://dai.google.com/linear/hls/pa/event/xnyAMOsfSV2J1b-A3nROFQ/stream/4ddae584-853c-44d3-991c-8fb7016445d8:ATL/variant/4a67114449d85860f85a221caebb985a/bandwidth/416204.m3u8
 #EXTINF:-1 tvg-name="CBSNewsLosAngeles" group-title="其他频道",CBSNewsLosAngeles
 https://dai.google.com/linear/hls/pa/event/K_2aA7OVRTacJJli1oSi8w/stream/42e4ec14-fe53-469b-bc85-677ed0b245f4:ATL/variant/344ab3b460bc514714f94805d600b130/bandwidth/2121247.m3u8
-#EXTINF:-1 tvg-name="CBSNewsNewYork" group-title="其他频道",CBSNewsNewYork
-https://dai.google.com/linear/hls/pa/event/jeTDC610T-OSPdiWhcl0Pg/stream/67b84198-17c3-4469-9294-92447e1ef8bf:CHS/variant/8abba06fc58700dc51d38101ab44d8fd/bandwidth/2121077.m3u8
 #EXTINF:-1 tvg-name="CBSSportsGolazoNetwork" group-title="其他频道",CBSSportsGolazoNetwork
 https://dai.google.com/linear/hls/event/7f3Wv6f7QEKfQna22jHqLQ/master.m3u8
 #EXTINF:-1 tvg-name="CBSSportsNetworkUSA" group-title="其他频道",CBSSportsNetworkUSA
 https://tvpass.org/live/CBSSportsNetworkUSA/hd
-#EXTINF:-1 tvg-name="CBeebies" group-title="其他频道",CBeebies
-https://cdn.stmify.com/bbc/stream/CBEEBIES/hevc_iptv_mse_v0.mpd
+#EXTINF:-1 tvg-name="CBSSportsNetworkUSA" group-title="其他频道",CBSSportsNetworkUSA
+http://edge02.cdn.omxx.net/live/en/us/unit/cbs_sports_network/index.m3u8
 #EXTINF:-1 tvg-name="CBeebiesAsiaVietnam" group-title="其他频道",CBeebiesAsiaVietnam
 http://antm.dynu.net:14285/rtp/232.84.3.200:11122
 #EXTINF:-1 tvg-name="CCTV-" group-title="其他频道",CCTV-
 http://198.204.240.250:82/live/cctv4k.m3u8
 #EXTINF:-1 tvg-name="CCTV-10(576i)" group-title="其他频道",CCTV-10(576i)
 https://cdn4.skygo.mn/live/disk1/CCTV-10/HLSv3-FTA/CCTV-10.m3u8
-#EXTINF:-1 tvg-name="CCTV-4America(576p)" group-title="其他频道",CCTV-4America(576p)
-https://cdnbarinas.tvzamora.com/cctv/index.m3u8
 #EXTINF:-1 tvg-name="CCTV-4Asia" group-title="其他频道",CCTV-4Asia
 http://74.91.26.218:82/live/cctv4hd.m3u8
 #EXTINF:-1 tvg-name="CCTV-4Europe" group-title="其他频道",CCTV-4Europe
@@ -1827,8 +1825,6 @@ https://hlspackager.akamaized.net/live/DB/CGTN_DOCUMENTARY/HLS/CGTN_DOCUMENTARY.
 http://45.165.82.19/test/index.m3u8
 #EXTINF:-1 tvg-name="CGTNSpanish(576p)" group-title="其他频道",CGTNSpanish(576p)
 http://45.186.106.147:8880/play/a06f/index.m3u8
-#EXTINF:-1 tvg-name="CGTNSpanish(576p)" group-title="其他频道",CGTNSpanish(576p)
-https://cdnbarinas.tvzamora.com/cgtn/index.m3u8
 #EXTINF:-1 tvg-name="CHC动作电影" group-title="其他频道",CHC动作电影
 https://t.freetv.fun/live/chcdong-zuo-dian-ying-6.m3u8
 #EXTINF:-1 tvg-name="CHC动作电影" group-title="其他频道",CHC动作电影
@@ -1876,6 +1872,8 @@ https://cmc-ono.amagi.tv/hls/amagi_hls_data_cmcAAAAAA-cmc-ono/CDN/playlist.m3u8
 #EXTINF:-1 tvg-name="CMCCaliforniaMusicChannel[Geo-blocked]" group-title="其他频道",CMCCaliforniaMusicChannel[Geo-blocked]
 https://cmc-ono.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="CMT" group-title="其他频道",CMT
+http://edge02.cdn.omxx.net/live/en/us/unit/cmt/index.m3u8
+#EXTINF:-1 tvg-name="CMT" group-title="其他频道",CMT
 http://23.237.104.106:8080/USA_CMT/index.m3u8
 #EXTINF:-1 tvg-name="CMTUSEasternFeed" group-title="其他频道",CMTUSEasternFeed
 https://tvpass.org/live/CMTEast/hd
@@ -1889,6 +1887,8 @@ https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cnbc_europe/live.livx/playlist.
 https://amg01079-nbcuuk-amg01079c2-lg-gb-2030.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="CNBCUSA" group-title="其他频道",CNBCUSA
 https://tvpass.org/live/CNBC/hd
+#EXTINF:-1 tvg-name="CNBCWorld(480p)" group-title="其他频道",CNBCWorld(480p)
+http://edge02.cdn.omxx.net/live/en/us/unit/cnbc_world/index.m3u8
 #EXTINF:-1 tvg-name="CNDFilmDiscoveryChannel" group-title="其他频道",CNDFilmDiscoveryChannel
 http://38.75.136.137:98/gslb/dsdqpub/fxzl.m3u8?auth=testpub
 #EXTINF:-1 tvg-name="CNDFilmMiddleSchoolChannel" group-title="其他频道",CNDFilmMiddleSchoolChannel
@@ -1909,8 +1909,8 @@ http://88.212.15.50/live/test_cnn_1200_atk/playlist.m3u8
 https://vid.hls.protv.ro/liveibu8/liveibu8_highw/index.m3u8?1
 #EXTINF:-1 tvg-name="CNNInternationalLatinAmerica" group-title="其他频道",CNNInternationalLatinAmerica
 http://168.228.44.241:9997/play/a073/index.m3u8
-#EXTINF:-1 tvg-name="CNNInternationalMENA(576p)" group-title="其他频道",CNNInternationalMENA(576p)
-http://edge01.cdn.omxx.net/live/ar/xx/xx/cnn/index.m3u8
+#EXTINF:-1 tvg-name="CNNInternationalMENA" group-title="其他频道",CNNInternationalMENA
+http://edge02.cdn.omxx.net/live/ar/xx/xx/cnn/index.m3u8
 #EXTINF:-1 tvg-name="CNNInternationalNorthAmerica" group-title="其他频道",CNNInternationalNorthAmerica
 https://d2sybdl23b9psq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-bocx3i7bjz0dg/CNNFAST_GB.m3u8
 #EXTINF:-1 tvg-name="CNNUS" group-title="其他频道",CNNUS
@@ -1941,6 +1941,8 @@ https://d3k5y954fiztgy.cloudfront.net/FREECAST/CTN-2b0dd347-f7b0-e7ed-9096-68966
 rtmp://59.124.75.138:1935/sat/tv111
 #EXTINF:-1 tvg-name="CTSNews(華視新聞資訊)[Geo-blocked]" group-title="其他频道",CTSNews(華視新聞資訊)[Geo-blocked]
 http://seb.sason.top/sc/hsxw_fhd.m3u8
+#EXTINF:-1 tvg-name="CTiEntertainment" group-title="其他频道",CTiEntertainment
+http://70.39.201.210/gatt?id=gat%3A%3Acti-yule
 #EXTINF:-1 tvg-name="CTiVariety(中天綜合台)" group-title="其他频道",CTiVariety(中天綜合台)
 http://23.237.10.66:16372
 #EXTINF:-1 tvg-name="CVTVChannel192" group-title="其他频道",CVTVChannel192
@@ -1979,78 +1981,88 @@ https://cdn-cloudfront.us-east-1.prod.ingest.aws-infra.dacast.com/live/dad6a736-
 http://wms.shared.streamshow.it/canale7/canale7/playlist.m3u8
 #EXTINF:-1 tvg-name="Canale8(480p)" group-title="其他频道",Canale8(480p)
 http://wms.shared.streamshow.it/canale8/canale8/playlist.m3u8
+#EXTINF:-1 tvg-name="CarChase" group-title="其他频道",CarChase
+https://dai.google.com/linear/hls/pa/event/RjvF1cd0Qx-65Dz14THpPA/stream/cf7f8205-55a7-40a2-8ca7-4738939275aa:MRN2/variant/cb3c5924b3340b99a76a07ebf3295cbe/bandwidth/4143876.m3u8
 #EXTINF:-1 tvg-name="CartoonCartoons" group-title="其他频道",CartoonCartoons
 https://cartooncartoons.thatsoretro.com/hls/stream.m3u8
 #EXTINF:-1 tvg-name="CartoonNetwork" group-title="其他频道",CartoonNetwork
-http://85.237.89.70:9590/uk-s/Cartoon-Network/index.m3u8
+http://edge02.cdn.omxx.net/live/en/us/unit/cartoon_network/index.m3u8
 #EXTINF:-1 tvg-name="CartoonNetwork" group-title="其他频道",CartoonNetwork
-http://103.255.250.188:5002/cs25.m3u8?channel=zhongying&gid=cs25&token=guoziyun
+http://85.237.89.70:9590/uk-s/Cartoon-Network/index.m3u8
+#EXTINF:-1 tvg-name="CartoonNetworkCEE" group-title="其他频道",CartoonNetworkCEE
+http://edge02.cdn.omxx.net/live/hu/hu/cartoon_network/cartoon_network/index.m3u8
 #EXTINF:-1 tvg-name="CartoonNetworkCEEBulgary" group-title="其他频道",CartoonNetworkCEEBulgary
 http://213.91.179.28:8000/play/a08g
 #EXTINF:-1 tvg-name="CartoonNetworkCEECzechRepublic" group-title="其他频道",CartoonNetworkCEECzechRepublic
 http://88.212.7.14/live/test_cartoon_network_tizen/playlist.m3u8
+#EXTINF:-1 tvg-name="CartoonNetworkCEEFrance" group-title="其他频道",CartoonNetworkCEEFrance
+http://edge02.cdn.omxx.net/live/no/no/cartoon_network/cartoon_network_hd/index.m3u8
 #EXTINF:-1 tvg-name="CartoonNetworkCEEGermany" group-title="其他频道",CartoonNetworkCEEGermany
 http://94.130.48.67:8042/stream/109/index.m3u8
 #EXTINF:-1 tvg-name="CartoonNetworkCEEPoland" group-title="其他频道",CartoonNetworkCEEPoland
-http://92.114.85.87:8007/play/a009
+http://edge02.cdn.omxx.net/live/pl/pl/cartoon_network/cartoon_network_hd/index.m3u8
 #EXTINF:-1 tvg-name="CartoonNetworkCEEUkraine(576p)" group-title="其他频道",CartoonNetworkCEEUkraine(576p)
 http://45.132.87.69:8080/cartoon_network/index.m3u8
 #EXTINF:-1 tvg-name="CartoonNetworkLatinAmerica" group-title="其他频道",CartoonNetworkLatinAmerica
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/cartoonnetwork.stream/chunks.m3u8
 #EXTINF:-1 tvg-name="CartoonNetworkLatinAmericaBrazil" group-title="其他频道",CartoonNetworkLatinAmericaBrazil
+https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8
+#EXTINF:-1 tvg-name="CartoonNetworkLatinAmericaBrazil" group-title="其他频道",CartoonNetworkLatinAmericaBrazil
 https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="CartoonNetworkLatinAmericaBrazil" group-title="其他频道",CartoonNetworkLatinAmericaBrazil
 https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a3/mono.m3u8
-#EXTINF:-1 tvg-name="CartoonNetworkLatinAmericaBrazil" group-title="其他频道",CartoonNetworkLatinAmericaBrazil
-https://streaming.sattvgo.com.br/CARTOON_HD/playlist.m3u8
-#EXTINF:-1 tvg-name="CartoonNetworkLatinAmericaBrazil" group-title="其他频道",CartoonNetworkLatinAmericaBrazil
-https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/playlist.m3u8
 #EXTINF:-1 tvg-name="CartoonNetworkLatinAmericaBrazil[Geo-blocked]" group-title="其他频道",CartoonNetworkLatinAmericaBrazil[Geo-blocked]
 http://15.204.246.24:8080/CartoonNetworkHD/index.m3u8
 #EXTINF:-1 tvg-name="CartoonNetworkLatinAmericaNorthAtlantic" group-title="其他频道",CartoonNetworkLatinAmericaNorthAtlantic
 http://45.173.12.70:8000/play/a0fj
 #EXTINF:-1 tvg-name="CartoonNetworkLatinAmericaSouthAtlantic" group-title="其他频道",CartoonNetworkLatinAmericaSouthAtlantic
 http://158.172.217.18:8000/play/a03a/index.m3u8
-#EXTINF:-1 tvg-name="CartoonNetworkLatinAmericaSouthPacific" group-title="其他频道",CartoonNetworkLatinAmericaSouthPacific
-https://cdnbarinas.tvzamora.com/cartoon_network/index.m3u8
 #EXTINF:-1 tvg-name="CartoonNetworkLatinAmericaSouthPacific(576p)" group-title="其他频道",CartoonNetworkLatinAmericaSouthPacific(576p)
 http://45.167.1.138:8000/play/a00w
 #EXTINF:-1 tvg-name="CartoonNetworkMENA" group-title="其他频道",CartoonNetworkMENA
-http://edge01.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/ae/osn/cartoon_network/index.m3u8
+#EXTINF:-1 tvg-name="CartoonNetworkMENA" group-title="其他频道",CartoonNetworkMENA
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_cartoon_network_hd/index.m3u8
 #EXTINF:-1 tvg-name="CartoonNetworkUSAEasternFeed" group-title="其他频道",CartoonNetworkUSAEasternFeed
 https://tvpass.org/live/CartoonNetworkEast/hd
 #EXTINF:-1 tvg-name="CartoonNetworkWest[Geo-blocked]" group-title="其他频道",CartoonNetworkWest[Geo-blocked]
 http://212.5.144.156:8080/cartoon/index.m3u8
+#EXTINF:-1 tvg-name="CartoonNetworkWesternEuropeSweden" group-title="其他频道",CartoonNetworkWesternEuropeSweden
+http://edge02.cdn.omxx.net/live/se/se/cartoon_network/cartoon_network/index.m3u8
 #EXTINF:-1 tvg-name="Cartoonito(576p)" group-title="其他频道",Cartoonito(576p)
 http://85.237.89.70:9590/uk-s/Cartoonito-HD/index.m3u8
 #EXTINF:-1 tvg-name="CartoonitoCEEBulgary" group-title="其他频道",CartoonitoCEEBulgary
 http://213.91.179.28:8000/play/a0c7
 #EXTINF:-1 tvg-name="CartoonitoCEECzechia" group-title="其他频道",CartoonitoCEECzechia
 http://88.212.7.14/live/test_boomerang_tizen/playlist.m3u8
-#EXTINF:-1 tvg-name="CartoonitoCEEPoland" group-title="其他频道",CartoonitoCEEPoland
-http://92.114.85.87:8007/play/a008
+#EXTINF:-1 tvg-name="CartoonitoCEEGermany(576p)" group-title="其他频道",CartoonitoCEEGermany(576p)
+http://edge02.cdn.omxx.net/live/de/de/unit/cartoonito/index.m3u8
 #EXTINF:-1 tvg-name="CartoonitoCEERomania(576i)" group-title="其他频道",CartoonitoCEERomania(576i)
 https://rundle.tv/proxy5.php?src=https://flash1.bogulus1.cfd/bomer/usergenrx2c86jey.m3u8
 #EXTINF:-1 tvg-name="CartoonitoLatinAmerica" group-title="其他频道",CartoonitoLatinAmerica
 http://45.173.12.70:8000/play/a0hh
 #EXTINF:-1 tvg-name="CartoonitoLatinAmerica" group-title="其他频道",CartoonitoLatinAmerica
-https://cdnbarinas.tvzamora.com/cartoonito/index.m3u8
-#EXTINF:-1 tvg-name="CartoonitoLatinAmerica" group-title="其他频道",CartoonitoLatinAmerica
 http://200.50.155.180:8010/play/cartoonito/index.m3u8
 #EXTINF:-1 tvg-name="CartoonitoLatinAmericaBrazil" group-title="其他频道",CartoonitoLatinAmericaBrazil
-https://streaming.sattvgo.com.br/BOOMERANG_HD/playlist.m3u8
-#EXTINF:-1 tvg-name="CartoonitoLatinAmericaBrazil" group-title="其他频道",CartoonitoLatinAmericaBrazil
 https://cdn-1.netplaygo.com.br/CARTOONITO/playlist.m3u8
+#EXTINF:-1 tvg-name="CartoonitoLatinAmericaMexico" group-title="其他频道",CartoonitoLatinAmericaMexico
+https://streaming.onnethn.com/CARTOONITO/playlist.m3u8
 #EXTINF:-1 tvg-name="CartoonitoMENA" group-title="其他频道",CartoonitoMENA
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_boomerang_hd/index.m3u8
+#EXTINF:-1 tvg-name="CartoonitoWesternEuropeNorway" group-title="其他频道",CartoonitoWesternEuropeNorway
+http://edge02.cdn.omxx.net/live/no/no/unit/cartoonito_hd/index.m3u8
 #EXTINF:-1 tvg-name="CatholicTV" group-title="其他频道",CatholicTV
 https://catholictvhd-lh.akamaized.net/hls/live/2043390/CTVLiveHD/master.m3u8
 #EXTINF:-1 tvg-name="CelebTVUK" group-title="其他频道",CelebTVUK
 https://tv.phil.rocks/live/stream.m3u8
 #EXTINF:-1 tvg-name="CelebritySceneTV" group-title="其他频道",CelebritySceneTV
 https://rpn.bozztv.com/gusa/gusa-celebrityscene/index.m3u8
+#EXTINF:-1 tvg-name="CelestialClassicMovies" group-title="其他频道",CelestialClassicMovies
+http://70.39.201.210/gatt?id=gat%3A%3Acccm
 #EXTINF:-1 tvg-name="CelestialMovies(576i)" group-title="其他频道",CelestialMovies(576i)
 http://103.58.160.157:8278/720-CELESTIALMOVIES/playlist.m3u8
+#EXTINF:-1 tvg-name="ChangshaNewsChannel" group-title="其他频道",ChangshaNewsChannel
+https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_346.m3u8?auth_key=1827562249-0-0-3d20ddee1ec840d7460ac6e3a9cb32e2&extra_key=fOKBT4wd6Ly9yyWc2DnUZK9Ki3jOG8lMk2JyW3IB3Vw2Qz0n2GmuEDSAwOXwT1MQep7g8bjXc48HDDQRGQYbrCBTwhc3JvN3RvVVvNll6R0V0XR8XapWcdErfz_T8Oen711krdRrOjqh-TsA5tzmoGXmgSo1mGkqM6UUtZsAilo
 #EXTINF:-1 tvg-name="Channel18GAC(480p)" group-title="其他频道",Channel18GAC(480p)
 https://reflect-channel18vod-springfield-il-us.cablecast.tv/live-13/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-name="Channel4(576p)" group-title="其他频道",Channel4(576p)
@@ -2093,14 +2105,10 @@ https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2223
 http://186.148.196.82:8001/play/a0a4
 #EXTINF:-1 tvg-name="Cinecanal" group-title="其他频道",Cinecanal
 http://15.204.246.24:8080/CinecanalHD/index.m3u8
-#EXTINF:-1 tvg-name="Cinecanal" group-title="其他频道",Cinecanal
-https://barinaslive1.boldmss.com/CINECANAL/CINECANAL.isml/CINECANAL.m3u8
-#EXTINF:-1 tvg-name="Cinecanal" group-title="其他频道",Cinecanal
-https://cdnbarinas.tvzamora.com/cinecanal/index.m3u8
-#EXTINF:-1 tvg-name="CinecanalPacific" group-title="其他频道",CinecanalPacific
-http://138.121.15.230:9002/CINECANAL/index.m3u8
 #EXTINF:-1 tvg-name="CinecanalPacific" group-title="其他频道",CinecanalPacific
 http://38.250.174.39:8199/play/a03c/index.m3u8
+#EXTINF:-1 tvg-name="CinecanalPacific" group-title="其他频道",CinecanalPacific
+http://138.121.15.230:9002/CINECANAL/index.m3u8
 #EXTINF:-1 tvg-name="CinecanalSouth" group-title="其他频道",CinecanalSouth
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/17.m3u8
 #EXTINF:-1 tvg-name="CinemaxClassics" group-title="其他频道",CinemaxClassics
@@ -2111,8 +2119,6 @@ https://tvpass.org/live/CinemaxEast/hd
 http://23.237.104.106:8080/USA_MOREMAX/index.m3u8
 #EXTINF:-1 tvg-name="CinemaxLatinAmerica" group-title="其他频道",CinemaxLatinAmerica
 https://streaming.onnethn.com/CINEMAX/playlist.m3u8
-#EXTINF:-1 tvg-name="CinemaxLatinAmerica" group-title="其他频道",CinemaxLatinAmerica
-https://cdnbarinas.tvzamora.com/cinemax/index.m3u8
 #EXTINF:-1 tvg-name="CinemaxWest" group-title="其他频道",CinemaxWest
 http://23.237.104.106:8080/USA_CINEMAX_WEST/index.m3u8
 #EXTINF:-1 tvg-name="Circle" group-title="其他频道",Circle
@@ -2125,22 +2131,18 @@ https://classicarts.akamaized.net/hls/live/1024257/CAS/master.m3u8
 https://rpn.bozztv.com/gusa/gusa-classiccinema/index.m3u8
 #EXTINF:-1 tvg-name="CloudflareTV" group-title="其他频道",CloudflareTV
 https://cloudflare.tv/hls/live.m3u8
-#EXTINF:-1 tvg-name="ClubbingTVFrance" group-title="其他频道",ClubbingTVFrance
-https://d1j2csarxnwazk.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-uze1m6xh4fiyr-ssai-prd/master.m3u8
-#EXTINF:-1 tvg-name="ClublandTV(576i)" group-title="其他频道",ClublandTV(576i)
-http://xu3echurojl5ncfywtv3g6bmzi.srv.us/play/a001
 #EXTINF:-1 tvg-name="ComedyCentral" group-title="其他频道",ComedyCentral
 http://23.237.104.27:8080/USA_COMEDY_CENTRAL/index.m3u8
+#EXTINF:-1 tvg-name="ComedyCentral" group-title="其他频道",ComedyCentral
+http://edge02.cdn.omxx.net/live/en/us/unit/comedy_central/index.m3u8
 #EXTINF:-1 tvg-name="ComedyCentral" group-title="其他频道",ComedyCentral
 http://85.237.89.70:9590/uk-s/Comedy-Central-HD/index.m3u8
 #EXTINF:-1 tvg-name="ComedyCentral(US)EasternFeed" group-title="其他频道",ComedyCentral(US)EasternFeed
 https://tvpass.org/live/ComedyCentralEast/hd
 #EXTINF:-1 tvg-name="ComedyCentralLatinAmerica" group-title="其他频道",ComedyCentralLatinAmerica
-http://190.93.224.42/COMEDY-CENTRAL/index.m3u8
-#EXTINF:-1 tvg-name="ComedyCentralLatinAmerica" group-title="其他频道",ComedyCentralLatinAmerica
-https://cdnbarinas.tvzamora.com/comedy_central/index.m3u8
-#EXTINF:-1 tvg-name="ComedyCentralLatinAmerica" group-title="其他频道",ComedyCentralLatinAmerica
 http://38.250.174.39:8199/play/a01d/index.m3u8
+#EXTINF:-1 tvg-name="ComedyCentralLatinAmerica" group-title="其他频道",ComedyCentralLatinAmerica
+http://190.93.224.42/COMEDY-CENTRAL/index.m3u8
 #EXTINF:-1 tvg-name="ComercioTV" group-title="其他频道",ComercioTV
 http://45.70.201.81:8000/play/a014/index.m3u8
 #EXTINF:-1 tvg-name="ComercioTV" group-title="其他频道",ComercioTV
@@ -2171,14 +2173,12 @@ https://tvpass.org/live/CrimePlusInvestigation/hd
 http://23.237.104.106:8080/USA_CRIME_INVESTIGATION/index.m3u8
 #EXTINF:-1 tvg-name="Crime+InvestigationCEE" group-title="其他频道",Crime+InvestigationCEE
 http://88.212.7.14/live/test_cai_hevc/playlist.m3u8
-#EXTINF:-1 tvg-name="DAZN1Germany" group-title="其他频道",DAZN1Germany
-http://45.142.104.86/stream/25/index.m3u8
-#EXTINF:-1 tvg-name="DAZN1Portugal" group-title="其他频道",DAZN1Portugal
-http://50.7.120.34:8080/DAZN1/index.m3u8
-#EXTINF:-1 tvg-name="DAZN2Germany" group-title="其他频道",DAZN2Germany
-http://45.142.104.86/stream/15/index.m3u8
+#EXTINF:-1 tvg-name="DAZN1Spain" group-title="其他频道",DAZN1Spain
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_1_fhd/index.m3u8
+#EXTINF:-1 tvg-name="DAZN3Spain" group-title="其他频道",DAZN3Spain
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_3/index.m3u8
 #EXTINF:-1 tvg-name="DAZNF1" group-title="其他频道",DAZNF1
-https://tvorb.net/ZTV/6918-live.m3u8
+http://edge02.cdn.omxx.net/live/es/es/unit/dazn_f1_fhd/index.m3u8
 #EXTINF:-1 tvg-name="DHE" group-title="其他频道",DHE
 http://15.204.246.24:8080/DHEHD/index.m3u8
 #EXTINF:-1 tvg-name="DHE" group-title="其他频道",DHE
@@ -2213,8 +2213,6 @@ http://170.254.17.2/DAYSTAR/index.m3u8
 http://138.121.15.230:9002/DEPELICULA/index.m3u8
 #EXTINF:-1 tvg-name="DeenTV(576p)" group-title="其他频道",DeenTV(576p)
 https://cd198.anystream.uk:9092/iqapp/d33ntv/playlist.m3u8
-#EXTINF:-1 tvg-name="DerTV" group-title="其他频道",DerTV
-https://stream.berosat.live/hls/der-tv/der-tv.m3u8
 #EXTINF:-1 tvg-name="DerryTV17" group-title="其他频道",DerryTV17
 https://livestream.telvue.com/derrynh1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-name="DerryTV23" group-title="其他频道",DerryTV23
@@ -2245,28 +2243,22 @@ http://85.237.89.70:9590/uk-s/Discovery-Channel/index.m3u8
 https://tvpass.org/live/DiscoveryChannelEast/hd
 #EXTINF:-1 tvg-name="DiscoveryChannelLatinAmerica" group-title="其他频道",DiscoveryChannelLatinAmerica
 http://45.171.64.30:6060/play/a032/index.m3u8
-#EXTINF:-1 tvg-name="DiscoveryChannelLatinAmerica" group-title="其他频道",DiscoveryChannelLatinAmerica
-https://cdnbarinas.tvzamora.com/discoverychannel/index.m3u8
-#EXTINF:-1 tvg-name="DiscoveryChannelLatinAmericaBrazil" group-title="其他频道",DiscoveryChannelLatinAmericaBrazil
-https://streaming.sattvgo.com.br/DISCOVERY_HD/playlist.m3u8
 #EXTINF:-1 tvg-name="DiscoveryChannelLatinAmericaSouth" group-title="其他频道",DiscoveryChannelLatinAmericaSouth
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/20.m3u8
 #EXTINF:-1 tvg-name="DiscoveryChannelMiddleEast&Africa" group-title="其他频道",DiscoveryChannelMiddleEast&Africa
 http://85.237.89.159:3342/ar-s/Discovery-HD/index.m3u8
 #EXTINF:-1 tvg-name="DiscoveryChannel[Geo-blocked]" group-title="其他频道",DiscoveryChannel[Geo-blocked]
 http://212.5.144.156:8080/discovery/index.m3u8
+#EXTINF:-1 tvg-name="DiscoveryChannel[Not24/7]" group-title="其他频道",DiscoveryChannel[Not24/7]
+http://edge02.cdn.omxx.net/live/en/us/unit/discovery_channel/index.m3u8
 #EXTINF:-1 tvg-name="DiscoveryFamily" group-title="其他频道",DiscoveryFamily
 https://tvsen5.aynaott.com/discoveryfamily/index.m3u8
 #EXTINF:-1 tvg-name="DiscoveryFamilyChannel" group-title="其他频道",DiscoveryFamilyChannel
 https://tvpass.org/live/DiscoveryFamily/hd
 #EXTINF:-1 tvg-name="DiscoveryFamilyMiddleEast" group-title="其他频道",DiscoveryFamilyMiddleEast
-http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_discovery_family/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/ae/osn/osn_discovery_family/index.m3u8
 #EXTINF:-1 tvg-name="DiscoveryKidsLatinAmerica" group-title="其他频道",DiscoveryKidsLatinAmerica
 http://181.224.200.5:2277/play/a00o/index.m3u8
-#EXTINF:-1 tvg-name="DiscoveryKidsLatinAmerica" group-title="其他频道",DiscoveryKidsLatinAmerica
-https://cdnbarinas.tvzamora.com/discoverykids/index.m3u8
-#EXTINF:-1 tvg-name="DiscoveryKidsLatinAmericaBrazil" group-title="其他频道",DiscoveryKidsLatinAmericaBrazil
-https://streaming.sattvgo.com.br/DISCOVERY_KIDS_HD/playlist.m3u8
 #EXTINF:-1 tvg-name="DiscoveryKidsLatinAmericaBrazil" group-title="其他频道",DiscoveryKidsLatinAmericaBrazil
 https://cdn-1.netplaygo.com.br/DISCOVERY_KIDS/playlist.m3u8
 #EXTINF:-1 tvg-name="DiscoveryKidsLatinAmericaBrazil[Geo-blocked]" group-title="其他频道",DiscoveryKidsLatinAmericaBrazil[Geo-blocked]
@@ -2277,58 +2269,48 @@ http://38.224.231.176:8000/play/a01j/index.m3u8
 http://38.134.250.110:8000/play/a003/index.m3u8
 #EXTINF:-1 tvg-name="DiscoveryLifeChannel" group-title="其他频道",DiscoveryLifeChannel
 https://tvpass.org/live/DiscoveryLife/hd
+#EXTINF:-1 tvg-name="DiscoveryScience" group-title="其他频道",DiscoveryScience
+http://23.237.104.106:8080/USA_SCIENCE/index.m3u8
+#EXTINF:-1 tvg-name="DiscoveryScience" group-title="其他频道",DiscoveryScience
+http://edge02.cdn.omxx.net/live/en/us/unit/science/index.m3u8
 #EXTINF:-1 tvg-name="DiscoveryScienceLatinAmerica" group-title="其他频道",DiscoveryScienceLatinAmerica
 http://45.171.64.30:6060/play/a007/index.m3u8
-#EXTINF:-1 tvg-name="DiscoveryScienceLatinAmerica" group-title="其他频道",DiscoveryScienceLatinAmerica
-https://cdnbarinas.tvzamora.com/dscience/index.m3u8
-#EXTINF:-1 tvg-name="DiscoveryScienceLatinAmericaBrazil" group-title="其他频道",DiscoveryScienceLatinAmericaBrazil
-https://streaming.sattvgo.com.br/DISCOVERY_SCIENCE_HD/playlist.m3u8
 #EXTINF:-1 tvg-name="DiscoveryTheaterLatinAmerica" group-title="其他频道",DiscoveryTheaterLatinAmerica
 http://181.224.200.5:2277/play/a0bj/index.m3u8
 #EXTINF:-1 tvg-name="DiscoveryTurbo" group-title="其他频道",DiscoveryTurbo
 http://41.205.93.154/ESPNNEWS/index.m3u8
 #EXTINF:-1 tvg-name="DiscoveryTurboLatinAmerica" group-title="其他频道",DiscoveryTurboLatinAmerica
 http://38.134.250.110:8000/play/a01y/index.m3u8
-#EXTINF:-1 tvg-name="DiscoveryTurboLatinAmerica" group-title="其他频道",DiscoveryTurboLatinAmerica
-https://cdnbarinas.tvzamora.com/dturbo/index.m3u8
-#EXTINF:-1 tvg-name="DiscoveryTurboLatinAmericaBrazil" group-title="其他频道",DiscoveryTurboLatinAmericaBrazil
-https://streaming.sattvgo.com.br/DISCOVERY_TURBO_HD/playlist.m3u8
+#EXTINF:-1 tvg-name="DiscoveryWorld" group-title="其他频道",DiscoveryWorld
+http://38.250.174.39:8199/play/a01i/index.m3u8
 #EXTINF:-1 tvg-name="DiscoveryWorld" group-title="其他频道",DiscoveryWorld
 http://168.196.127.137:6001/play/a097/index.m3u8
 #EXTINF:-1 tvg-name="DiscoveryWorld" group-title="其他频道",DiscoveryWorld
 http://209.61.12.77:9000/play/a08v/index.m3u8
-#EXTINF:-1 tvg-name="DiscoveryWorld" group-title="其他频道",DiscoveryWorld
-http://38.250.174.39:8199/play/a01i/index.m3u8
-#EXTINF:-1 tvg-name="DiscoveryWorldBrazil" group-title="其他频道",DiscoveryWorldBrazil
-https://streaming.sattvgo.com.br/DISCOVERY_WORLD_HD/playlist.m3u8
 #EXTINF:-1 tvg-name="DiscoveryWorldBrazil[Geo-blocked]" group-title="其他频道",DiscoveryWorldBrazil[Geo-blocked]
 http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8
+#EXTINF:-1 tvg-name="DisneyChannel" group-title="其他频道",DisneyChannel
+http://edge02.cdn.omxx.net/live/en/us/unit/disney_channel/index.m3u8
 #EXTINF:-1 tvg-name="DisneyChannel" group-title="其他频道",DisneyChannel
 http://103.255.250.188:5002/bs24.m3u8?channel=zhongying&gid=bs24&token=guoziyun
 #EXTINF:-1 tvg-name="DisneyChannelEMEA(576p)" group-title="其他频道",DisneyChannelEMEA(576p)
 http://5.57.74.130/Disney/index.m3u8
 #EXTINF:-1 tvg-name="DisneyChannelLatinAmerica" group-title="其他频道",DisneyChannelLatinAmerica
 http://190.14.10.19:16000/play/a06z/index.m3u8
+#EXTINF:-1 tvg-name="DisneyChannelScandinavia(360p)" group-title="其他频道",DisneyChannelScandinavia(360p)
+http://edge02.cdn.omxx.net/live/se/se/disney/disney_channel/index.m3u8
 #EXTINF:-1 tvg-name="DisneyEasternFeed" group-title="其他频道",DisneyEasternFeed
 https://tvpass.org/live/DisneyChannelEast/hd
 #EXTINF:-1 tvg-name="DisneyJr.LatinAmerica" group-title="其他频道",DisneyJr.LatinAmerica
 http://190.14.10.19:16000/play/a02d/index.m3u8
-#EXTINF:-1 tvg-name="DisneyJunior(480p)" group-title="其他频道",DisneyJunior(480p)
-http://tvsen5.aynascope.net/disney/index.m3u8
-#EXTINF:-1 tvg-name="DisneyJunior(480p)" group-title="其他频道",DisneyJunior(480p)
-http://tvsen7.aynascope.net/disney/index.m3u8
-#EXTINF:-1 tvg-name="DisneyJunior(480p)" group-title="其他频道",DisneyJunior(480p)
-http://tvsen7.aynascope.net/disneyjr/index.m3u8
+#EXTINF:-1 tvg-name="DisneyJunior" group-title="其他频道",DisneyJunior
+http://edge02.cdn.omxx.net/live/en/us/unit/disney_junior/index.m3u8
 #EXTINF:-1 tvg-name="DisneyJunior(576p)[Geo-blocked]" group-title="其他频道",DisneyJunior(576p)[Geo-blocked]
 http://212.5.144.156/disneyjr/index.m3u8
 #EXTINF:-1 tvg-name="DisneyJuniorUSAEast" group-title="其他频道",DisneyJuniorUSAEast
 https://tvpass.org/live/DisneyJuniorEast/hd
-#EXTINF:-1 tvg-name="DisneyJunior[Not24/7]" group-title="其他频道",DisneyJunior[Not24/7]
-https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NTIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTQ4Njc4ODI0MDR9
 #EXTINF:-1 tvg-name="DisneyXD" group-title="其他频道",DisneyXD
-https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMTQiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTY5MjgzNDQ3OTB9
-#EXTINF:-1 tvg-name="DisneyXD" group-title="其他频道",DisneyXD
-https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMTQiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTY5Mjg0MjkzMDB9
+http://edge02.cdn.omxx.net/live/en/us/unit/disney_xd/index.m3u8
 #EXTINF:-1 tvg-name="DisneyXDUSAEasternFeed" group-title="其他频道",DisneyXDUSAEasternFeed
 https://tvpass.org/live/DisneyXDEast/hd
 #EXTINF:-1 tvg-name="DiyaTV" group-title="其他频道",DiyaTV
@@ -2351,10 +2333,6 @@ https://restream.pdtvhd.com/memfs/0b1b95c9-3543-4af9-9fdb-cf45f1602f17.m3u8
 https://cdn12.178.indevs.in/163189/dreamworks
 #EXTINF:-1 tvg-name="DreamWorksChannelLatinAmerica" group-title="其他频道",DreamWorksChannelLatinAmerica
 http://138.121.15.230:9002/DREAMWORKS/index.m3u8
-#EXTINF:-1 tvg-name="DreamWorksChannelLatinAmerica" group-title="其他频道",DreamWorksChannelLatinAmerica
-https://barinaslive1.boldmss.com/DREAMWORKS/DREAMWORKS.isml/index.m3u8
-#EXTINF:-1 tvg-name="DreamWorksChannelLatinAmerica" group-title="其他频道",DreamWorksChannelLatinAmerica
-https://live.nxplay.com.br/DREAMWORKS/index.m3u8
 #EXTINF:-1 tvg-name="DreamWorksChannelLatinAmerica(576p)" group-title="其他频道",DreamWorksChannelLatinAmerica(576p)
 https://cdn-5.nxplay.com.br/DREAMWORKS/index.m3u8
 #EXTINF:-1 tvg-name="DreamWorksChannelLatinAmericaBrazil" group-title="其他频道",DreamWorksChannelLatinAmericaBrazil
@@ -2373,12 +2351,14 @@ https://main.duckhunting.playout.vju.tv/duckhuntingtv/main.m3u8
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2226
 #EXTINF:-1 tvg-name="E!" group-title="其他频道",E!
 http://23.237.104.106:8080/USA_E/index.m3u8
+#EXTINF:-1 tvg-name="E!East" group-title="其他频道",E!East
+http://edge02.cdn.omxx.net/live/en/us/unit/e/index.m3u8
 #EXTINF:-1 tvg-name="E!EntertainmentUSAEasternFeed" group-title="其他频道",E!EntertainmentUSAEasternFeed
 https://tvpass.org/live/EEast/hd
 #EXTINF:-1 tvg-name="E!LatinAmerica" group-title="其他频道",E!LatinAmerica
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/entertainment.stream/playlist.m3u8
-#EXTINF:-1 tvg-name="E!LatinAmerica" group-title="其他频道",E!LatinAmerica
-https://cdnbarinas.tvzamora.com/entertainment/index.m3u8
+#EXTINF:-1 tvg-name="E!LatinAmericaAndes" group-title="其他频道",E!LatinAmericaAndes
+https://streaming.onnethn.com/E_ENTERTAINMENT/playlist.m3u8
 #EXTINF:-1 tvg-name="E!LatinAmericaColombia" group-title="其他频道",E!LatinAmericaColombia
 http://38.134.250.110:8000/play/a00x/index.m3u8
 #EXTINF:-1 tvg-name="E!LatinAmericaMexico" group-title="其他频道",E!LatinAmericaMexico
@@ -2387,8 +2367,12 @@ http://72.1.184.5:8089/play/a05d/index.m3u8
 http://seb.sason.top/sc/dscjxw_fhd.m3u8
 #EXTINF:-1 tvg-name="EBCForeignMovie" group-title="其他频道",EBCForeignMovie
 http://111.59.139.85:11888/tsfile/live/1217_1.m3u8?key=txiptv
+#EXTINF:-1 tvg-name="EBCMovie" group-title="其他频道",EBCMovie
+http://70.39.201.210/gatt?id=gat%3A%3Aebc-movie
 #EXTINF:-1 tvg-name="EBCNews(東森新聞台)[Not24/7]" group-title="其他频道",EBCNews(東森新聞台)[Not24/7]
 http://seb.sason.top/sc/dsxw_fhd.m3u8
+#EXTINF:-1 tvg-name="EBCVariety" group-title="其他频道",EBCVariety
+http://70.39.201.210/gatt?id=gat%3A%3Aebc-metro
 #EXTINF:-1 tvg-name="EBS+1(400p)" group-title="其他频道",EBS+1(400p)
 https://ebsonair.ebs.co.kr/plus1familypc/familypc1m/playlist.m3u8
 #EXTINF:-1 tvg-name="EBS+2(400p)" group-title="其他频道",EBS+2(400p)
@@ -2412,11 +2396,17 @@ http://168.196.127.137:6001/play/a071/index.m3u8
 #EXTINF:-1 tvg-name="ESPN" group-title="其他频道",ESPN
 https://tvpass.org/live/ESPN/hd
 #EXTINF:-1 tvg-name="ESPN" group-title="其他频道",ESPN
+http://23.237.104.27:8080/USA_ESPN1/index.m3u8
+#EXTINF:-1 tvg-name="ESPN" group-title="其他频道",ESPN
+http://edge02.cdn.omxx.net/live/en/us/unit/espn/index.m3u8
+#EXTINF:-1 tvg-name="ESPN" group-title="其他频道",ESPN
 http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8
-#EXTINF:-1 tvg-name="ESPN(432p)" group-title="其他频道",ESPN(432p)
-http://tvsen7.aynascope.net/espn/index.m3u8
 #EXTINF:-1 tvg-name="ESPN2" group-title="其他频道",ESPN2
 https://tvpass.org/live/ESPN2/hd
+#EXTINF:-1 tvg-name="ESPN2" group-title="其他频道",ESPN2
+http://23.237.104.27:8080/USA_ESPN2/index.m3u8
+#EXTINF:-1 tvg-name="ESPN2" group-title="其他频道",ESPN2
+http://edge02.cdn.omxx.net/live/en/us/unit/espn2/index.m3u8
 #EXTINF:-1 tvg-name="ESPN2" group-title="其他频道",ESPN2
 http://85.237.89.160:9590/usa-s/ESPN-2-HD/index.m3u8
 #EXTINF:-1 tvg-name="ESPN2LatinAmericaArgentina" group-title="其他频道",ESPN2LatinAmericaArgentina
@@ -2424,31 +2414,19 @@ https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn2-mux/playlist.m3u8
 #EXTINF:-1 tvg-name="ESPN2LatinAmericaColombia" group-title="其他频道",ESPN2LatinAmericaColombia
 http://38.211.118.56:50002/play/a0fa/index.m3u8
 #EXTINF:-1 tvg-name="ESPN3LatinAmerica" group-title="其他频道",ESPN3LatinAmerica
-https://360tv-live1.boldmss.com/ESPN_3/ESPN_3.isml/ESPN_3.m3u8
-#EXTINF:-1 tvg-name="ESPN3LatinAmerica" group-title="其他频道",ESPN3LatinAmerica
 http://38.250.174.39:8199/play/a01l/index.m3u8
 #EXTINF:-1 tvg-name="ESPN3LatinAmericaArgentina" group-title="其他频道",ESPN3LatinAmericaArgentina
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn3-mux/playlist.m3u8
 #EXTINF:-1 tvg-name="ESPN4LatinAmerica" group-title="其他频道",ESPN4LatinAmerica
-https://360tv-live1.boldmss.com/ESPN_4/ESPN_4.isml/ESPN_4.m3u8
-#EXTINF:-1 tvg-name="ESPN4LatinAmerica" group-title="其他频道",ESPN4LatinAmerica
 http://38.250.174.39:8199/play/a03i/index.m3u8
 #EXTINF:-1 tvg-name="ESPN5LatinAmerica" group-title="其他频道",ESPN5LatinAmerica
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn5-mux/playlist.m3u8
-#EXTINF:-1 tvg-name="ESPN5LatinAmerica" group-title="其他频道",ESPN5LatinAmerica
-https://360tv-live1.boldmss.com/ESPN_5/ESPN_5.isml/ESPN_5.m3u8
 #EXTINF:-1 tvg-name="ESPN6LatinAmerica" group-title="其他频道",ESPN6LatinAmerica
 http://38.250.174.39:8199/play/a01a/index.m3u8
-#EXTINF:-1 tvg-name="ESPN7LatinAmerica" group-title="其他频道",ESPN7LatinAmerica
-https://barinaslive1.boldmss.com/ESPN_7/ESPN_7.isml/ESPN_7.m3u8
-#EXTINF:-1 tvg-name="ESPN7LatinAmerica" group-title="其他频道",ESPN7LatinAmerica
-https://360tv-live1.boldmss.com/ESPN_7/ESPN_7.isml/ESPN_7.m3u8
 #EXTINF:-1 tvg-name="ESPNDeportes" group-title="其他频道",ESPNDeportes
 https://tvpass.org/live/espn-deportes/hd
 #EXTINF:-1 tvg-name="ESPNDeportes" group-title="其他频道",ESPNDeportes
-http://168.228.44.241:9998/play/a0dz/index.m3u8
-#EXTINF:-1 tvg-name="ESPNLatinAmerica" group-title="其他频道",ESPNLatinAmerica
-https://360tv-live1.boldmss.com/ESPN/ESPN.isml/ESPN.m3u8
+http://168.228.194.242:48002/play/a0of/index.m3u8
 #EXTINF:-1 tvg-name="ESPNLatinAmericaArgentina" group-title="其他频道",ESPNLatinAmericaArgentina
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/espn-mux/chunks.m3u8
 #EXTINF:-1 tvg-name="ESPNLatinAmericaColombia" group-title="其他频道",ESPNLatinAmericaColombia
@@ -2459,6 +2437,8 @@ https://lilac19.pontiscloud.com/live/gt/ESPN/index.m3u8
 https://tvpass.org/live/ESPNews/hd
 #EXTINF:-1 tvg-name="ESPNU" group-title="其他频道",ESPNU
 https://tvpass.org/live/ESPNU/hd
+#EXTINF:-1 tvg-name="ESPNU" group-title="其他频道",ESPNU
+http://edge02.cdn.omxx.net/live/en/us/unit/espnu/index.m3u8
 #EXTINF:-1 tvg-name="ESPNU" group-title="其他频道",ESPNU
 http://85.237.89.160:9590/usa-s/ESPN-U-HD/index.m3u8
 #EXTINF:-1 tvg-name="ESPN[Geo-blocked]" group-title="其他频道",ESPN[Geo-blocked]
@@ -2471,10 +2451,6 @@ https://samitaorigin.tangotv.in/EWTN/SAMITAORIGIN/index.m3u8
 http://38.250.174.39:8199/play/a02y/index.m3u8
 #EXTINF:-1 tvg-name="EWTNLatinAmerica(480p)" group-title="其他频道",EWTNLatinAmerica(480p)
 http://45.167.1.138:8000/play/a01m
-#EXTINF:-1 tvg-name="EWTNLatinAmerica(480p)" group-title="其他频道",EWTNLatinAmerica(480p)
-http://45.228.234.9:8000/play/a06v/index.m3u8
-#EXTINF:-1 tvg-name="EWTNLatinAmerica(480p)" group-title="其他频道",EWTNLatinAmerica(480p)
-https://streaming.sattvgo.com.br/EWTN/playlist.m3u8
 #EXTINF:-1 tvg-name="EWTNLatinAmerica(576p)" group-title="其他频道",EWTNLatinAmerica(576p)
 http://186.33.57.100:8000/play/a20k/index.m3u8
 #EXTINF:-1 tvg-name="EdgeSport" group-title="其他频道",EdgeSport
@@ -2485,12 +2461,8 @@ http://167.114.133.205:1935/live/pinguinotv_720p/playlist.m3u8
 http://media3.smc-host.com:1935/elbesharagtv.com/gtv.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="EntrepreneurTV" group-title="其他频道",EntrepreneurTV
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2506
-#EXTINF:-1 tvg-name="EpicDrama" group-title="其他频道",EpicDrama
-http://82.78.243.219:45739/play/a01p/index.m3u8
 #EXTINF:-1 tvg-name="Eurochannel" group-title="其他频道",Eurochannel
 http://45.186.240.164:9000/stream/54/index.m3u8
-#EXTINF:-1 tvg-name="EuropeanRacingChannel" group-title="其他频道",EuropeanRacingChannel
-http://144.2.90.144:8001/1:0:19:1F0E:2E:55:300000:0:0:0
 #EXTINF:-1 tvg-name="EurovisionSport" group-title="其他频道",EurovisionSport
 https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8
 #EXTINF:-1 tvg-name="EverydayRefresh" group-title="其他频道",EverydayRefresh
@@ -2546,19 +2518,17 @@ http://seb.sason.top/ptv/ftv.php?id=tw
 #EXTINF:-1 tvg-name="FUSETVEasternfeed" group-title="其他频道",FUSETVEasternfeed
 https://tvpass.org/live/FuseEast/hd
 #EXTINF:-1 tvg-name="FX" group-title="其他频道",FX
-https://tvsen7.aynascope.net/fx/index.m3u8
+http://23.237.104.27:8080/USA_FX/index.m3u8
+#EXTINF:-1 tvg-name="FX" group-title="其他频道",FX
+http://edge02.cdn.omxx.net/live/en/us/unit/fxx_hd/index.m3u8
 #EXTINF:-1 tvg-name="FXLatinAmerica" group-title="其他频道",FXLatinAmerica
 http://15.204.246.24:8080/FXHD/index.m3u8
+#EXTINF:-1 tvg-name="FXLatinAmerica" group-title="其他频道",FXLatinAmerica
+http://38.250.174.39:8199/play/a03j/index.m3u8
 #EXTINF:-1 tvg-name="FXLatinAmerica" group-title="其他频道",FXLatinAmerica
 http://168.196.127.137:6001/play/a05u/index.m3u8
 #EXTINF:-1 tvg-name="FXLatinAmerica" group-title="其他频道",FXLatinAmerica
 http://190.93.224.42/FX/index.m3u8
-#EXTINF:-1 tvg-name="FXLatinAmerica" group-title="其他频道",FXLatinAmerica
-https://barinaslive1.boldmss.com/FX/FX.isml/FX.m3u8
-#EXTINF:-1 tvg-name="FXLatinAmerica" group-title="其他频道",FXLatinAmerica
-https://cdnbarinas.tvzamora.com/fx/index.m3u8
-#EXTINF:-1 tvg-name="FXLatinAmerica" group-title="其他频道",FXLatinAmerica
-http://38.250.174.39:8199/play/a03j/index.m3u8
 #EXTINF:-1 tvg-name="FXLatinAmericaSouth" group-title="其他频道",FXLatinAmericaSouth
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/fx-key/chunks.m3u8
 #EXTINF:-1 tvg-name="FXM" group-title="其他频道",FXM
@@ -2568,7 +2538,7 @@ https://tvpass.org/live/FXMovieChannel/hd
 #EXTINF:-1 tvg-name="FXNetworksEastCoast" group-title="其他频道",FXNetworksEastCoast
 https://tvpass.org/live/FXEast/hd
 #EXTINF:-1 tvg-name="FXX" group-title="其他频道",FXX
-https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIyOTgiLCJjaGFpbiI6InIyIiwiZWdyZXNzSWQiOiIxOTVfNjNfMTlfMjUwXzEzMzkiLCJ0cyI6MTc5NjkzMzAxOTc3NH0
+http://23.237.104.27:8080/USA_FXX/index.m3u8
 #EXTINF:-1 tvg-name="FXXUSAEastern" group-title="其他频道",FXXUSAEastern
 https://tvpass.org/live/FXXEast/hd
 #EXTINF:-1 tvg-name="FYI" group-title="其他频道",FYI
@@ -2583,6 +2553,8 @@ https://faithnow-hls.secdn.net/faithnow-holland-channel/play/FaithTV.smil/playli
 https://faithnow-hls.secdn.net/faithnow-c-channel/play/FaithUK.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="FaithWorldTV" group-title="其他频道",FaithWorldTV
 https://faithworldtv.abs.tv/1826926230/index.m3u8
+#EXTINF:-1 tvg-name="FanDuelTV" group-title="其他频道",FanDuelTV
+http://edge02.cdn.omxx.net/live/en/us/unit/fox_sports_racing/index.m3u8
 #EXTINF:-1 tvg-name="FanduelSportsIndiana" group-title="其他频道",FanduelSportsIndiana
 https://tvpass.org/live/fanduel-sports-indiana/hd
 #EXTINF:-1 tvg-name="FanduelSportsNetworkDetroit" group-title="其他频道",FanduelSportsNetworkDetroit
@@ -2633,12 +2605,12 @@ https://d2tv4k5moji5m7.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccdaae76cb1/flowers_nim_https/050522/flowers/playlist.m3u8
 #EXTINF:-1 tvg-name="FoodNetwork" group-title="其他频道",FoodNetwork
 http://23.237.104.106:8080/USA_FOOD_NETWORK/index.m3u8
+#EXTINF:-1 tvg-name="FoodNetwork(480p)" group-title="其他频道",FoodNetwork(480p)
+http://edge02.cdn.omxx.net/live/en/us/unit/food_network/index.m3u8
 #EXTINF:-1 tvg-name="FoodNetworkEMEA" group-title="其他频道",FoodNetworkEMEA
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_food_network_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_food_network_hd/index.m3u8
 #EXTINF:-1 tvg-name="FoodNetworkLatinAmerica" group-title="其他频道",FoodNetworkLatinAmerica
 http://168.196.127.137:6001/play/a09v/index.m3u8
-#EXTINF:-1 tvg-name="FoodNetworkLatinAmerica" group-title="其他频道",FoodNetworkLatinAmerica
-https://cdnbarinas.tvzamora.com/food_network/index.m3u8
 #EXTINF:-1 tvg-name="FoodNetworkLatinAmericaBrazil" group-title="其他频道",FoodNetworkLatinAmericaBrazil
 https://cdn-6.nxplay.com.br/FOOD_NETWORK/index.m3u8
 #EXTINF:-1 tvg-name="FoodNetworkUSAEasternFeed" group-title="其他频道",FoodNetworkUSAEasternFeed
@@ -2649,6 +2621,8 @@ http://212.5.144.156:8080/foodnetwork/index.m3u8
 https://techtraveleat.in/stream.m3u8?id=foodxp
 #EXTINF:-1 tvg-name="FoshanNewsTV" group-title="其他频道",FoshanNewsTV
 http://dslive.grtn.cn/fszh/sd/live.m3u8
+#EXTINF:-1 tvg-name="Fox" group-title="其他频道",Fox
+http://23.237.104.27:8080/USA_FOX/index.m3u8
 #EXTINF:-1 tvg-name="FoxBusiness" group-title="其他频道",FoxBusiness
 https://tvpass.org/live/FoxBusiness/hd
 #EXTINF:-1 tvg-name="FoxBusinessNetwork(480p)" group-title="其他频道",FoxBusinessNetwork(480p)
@@ -2658,9 +2632,9 @@ https://tvsen6.aynaott.com/foxbusiness/index.m3u8
 #EXTINF:-1 tvg-name="FoxNews" group-title="其他频道",FoxNews
 https://tvpass.org/live/FoxNewsChannel/hd
 #EXTINF:-1 tvg-name="FoxNewsChannel" group-title="其他频道",FoxNewsChannel
-https://tvsen6.aynaott.com/foxnews/index.m3u8
-#EXTINF:-1 tvg-name="FoxNewsChannel" group-title="其他频道",FoxNewsChannel
 https://p14.usnlive.com/stream/foxnews.m3u8
+#EXTINF:-1 tvg-name="FoxNewsInternational" group-title="其他频道",FoxNewsInternational
+http://138.59.177.78:9999/play/a0fx/index.m3u8
 #EXTINF:-1 tvg-name="FoxNewsRadio" group-title="其他频道",FoxNewsRadio
 https://radiovid.foxnews.com/hls/live/661547/RADIOVID/index.m3u8
 #EXTINF:-1 tvg-name="FoxSoul" group-title="其他频道",FoxSoul
@@ -2669,12 +2643,10 @@ https://fox-foxsoul-samsungus.amagi.tv/playlist.m3u8
 https://tvpass.org/live/FoxSports1/hd
 #EXTINF:-1 tvg-name="FoxSports1" group-title="其他频道",FoxSports1
 http://85.237.89.160:9590/usa-s/FOX-SPORTS-1/index.m3u8
-#EXTINF:-1 tvg-name="FoxSports1" group-title="其他频道",FoxSports1
-https://tvsen7.aynascope.net/foxsports1/index.m3u8
 #EXTINF:-1 tvg-name="FoxSports2" group-title="其他频道",FoxSports2
 https://tvpass.org/live/FoxSports2/hd
 #EXTINF:-1 tvg-name="FoxSports2" group-title="其他频道",FoxSports2
-https://tvsen7.aynascope.net/foxsports2/index.m3u8
+http://23.237.104.27:8080/USA_FS1/index.m3u8
 #EXTINF:-1 tvg-name="FoxWeather" group-title="其他频道",FoxWeather
 https://aka-live1050.delivery.roku.com/2ff50939-341e-4fa8-becf-718769322f14/t2-origin/out/v1/live.m3u8
 #EXTINF:-1 tvg-name="FoxWeather" group-title="其他频道",FoxWeather
@@ -2701,16 +2673,14 @@ https://static.france24.com/live/F24_FR_HI_HLS/live_tv.m3u8
 https://static.france24.com/live/F24_FR_HI_HLS/live_web.m3u8
 #EXTINF:-1 tvg-name="France24|French" group-title="其他频道",France24|French
 http://static.france24.com:80/live/F24_FR_HI_HLS/live_tv.m3u8
-#EXTINF:-1 tvg-name="FrecuenciaMusicalTV[Not24/7]" group-title="其他频道",FrecuenciaMusicalTV[Not24/7]
-https://s2.tvdatta.com:3307/hybrid/play.m3u8
 #EXTINF:-1 tvg-name="FreeSpeechTV" group-title="其他频道",FreeSpeechTV
 https://na.linear.zype.com/f2f02a72-71d0-45f3-829f-4ae51f721102/86ef0177-697d-41c4-be57-c4d1a2b83cad-hls4/live.m3u8
 #EXTINF:-1 tvg-name="FreeStuff(576p)[Not24/7]" group-title="其他频道",FreeStuff(576p)[Not24/7]
 https://31u.duckdns.org/hls/stream.m3u8
-#EXTINF:-1 tvg-name="Freeform" group-title="其他频道",Freeform
-https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTUzODk4NjYzODB9
 #EXTINF:-1 tvg-name="FreeformEastFeed" group-title="其他频道",FreeformEastFeed
 https://tvpass.org/live/FreeformEast/hd
+#EXTINF:-1 tvg-name="FreeformWest(480p)" group-title="其他频道",FreeformWest(480p)
+http://edge02.cdn.omxx.net/live/en/us/unit/freeform/index.m3u8
 #EXTINF:-1 tvg-name="FrightFlix" group-title="其他频道",FrightFlix
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2229
 #EXTINF:-1 tvg-name="FuboSportsNetwork" group-title="其他频道",FuboSportsNetwork
@@ -2751,14 +2721,14 @@ https://live-gbnews.simplestreamcdn.com/s3/gbnews_subs/index.m3u8
 http://liveko24-manminglobal3.ktcdn.co.kr/liveko24/gcnko_1300k.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="GMTV" group-title="其他频道",GMTV
 https://livechannel.mdc.akamaized.net/stitch/livechannel/1341/master1400000.m3u8;session=live_stream_1341
-#EXTINF:-1 tvg-name="GODTV" group-title="其他频道",GODTV
-https://ott.god.tv/live/us/master.m3u8
-#EXTINF:-1 tvg-name="GODTV(396p)" group-title="其他频道",GODTV(396p)
+#EXTINF:-1 tvg-name="GODTVAsia(396p)" group-title="其他频道",GODTVAsia(396p)
 https://d1msejlow1t3l4.cloudfront.net/211125/godtv/chunks.m3u8
-#EXTINF:-1 tvg-name="GODTV(576p)" group-title="其他频道",GODTV(576p)
+#EXTINF:-1 tvg-name="GODTVAsia(576p)" group-title="其他频道",GODTVAsia(576p)
 https://cdn.pishow.tv/ott/live/1391/master.m3u8
 #EXTINF:-1 tvg-name="GODTVAsia(576p)" group-title="其他频道",GODTVAsia(576p)
 https://d1msejlow1t3l4.cloudfront.net/211125/godtv/playlist.m3u8
+#EXTINF:-1 tvg-name="GODTVUSA" group-title="其他频道",GODTVUSA
+https://ott.god.tv/live/us/master.m3u8
 #EXTINF:-1 tvg-name="GOODTVCH12維他命施" group-title="其他频道",GOODTVCH12維他命施
 https://live.streamingfast.net/osmflivech12.m3u8
 #EXTINF:-1 tvg-name="GOODTVCH14真情部落格[Not24/7]" group-title="其他频道",GOODTVCH14真情部落格[Not24/7]
@@ -2817,9 +2787,9 @@ https://live.streamingfast.net/osmflivech6.m3u8
 https://live.streamingfast.net/osmflivech7.m3u8
 #EXTINF:-1 tvg-name="GOODTVCH9愛+好醫生短版" group-title="其他频道",GOODTVCH9愛+好醫生短版
 https://live.streamingfast.net/osmflivech9.m3u8
-#EXTINF:-1 tvg-name="GREAT!movies" group-title="其他频道",GREAT!movies
+#EXTINF:-1 tvg-name="GREAT!movies[Geo-blocked]" group-title="其他频道",GREAT!movies[Geo-blocked]
 https://amg01753-narrativeuk-amg01753c3-lg-gb-1833.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-greatmovies-lggb/playlist.m3u8
-#EXTINF:-1 tvg-name="GREAT!romance" group-title="其他频道",GREAT!romance
+#EXTINF:-1 tvg-name="GREAT!romance[Geo-blocked]" group-title="其他频道",GREAT!romance[Geo-blocked]
 https://amg01753-narrativeuk-amg01753c2-lg-gb-1832.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-greatchristmas-lggb/playlist.m3u8
 #EXTINF:-1 tvg-name="GSMyShop" group-title="其他频道",GSMyShop
 https://gstv-myshop.gsshop.com/myshop_hd/myshop_hd.stream/playlist.m3u8
@@ -2837,6 +2807,8 @@ http://200.115.120.1:8000/play/ca128/index.m3u8
 https://streaming-live-fcdn.api.prd.univisionnow.com/galawest/galawest.isml/hls/galawest.m3u8
 #EXTINF:-1 tvg-name="GalxyTV" group-title="其他频道",GalxyTV
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2230
+#EXTINF:-1 tvg-name="GameShowNetwork" group-title="其他频道",GameShowNetwork
+http://edge02.cdn.omxx.net/live/en/us/unit/game_show_network/index.m3u8
 #EXTINF:-1 tvg-name="GameShowNetworkEast" group-title="其他频道",GameShowNetworkEast
 https://tvpass.org/live/game-show-network-east/hd
 #EXTINF:-1 tvg-name="GanjeHozourTV" group-title="其他频道",GanjeHozourTV
@@ -2873,6 +2845,8 @@ http://1.24.190.98:10080/hls/51/index.m3u8
 http://103.172.187.30:12000/stream/mytv/null-12/master.m3u8
 #EXTINF:-1 tvg-name="GoldenTV(240p)[Not24/7]" group-title="其他频道",GoldenTV(240p)[Not24/7]
 https://rpn.bozztv.com/gusa/gusa-goldentv/index.m3u8
+#EXTINF:-1 tvg-name="GolfChannel" group-title="其他频道",GolfChannel
+http://edge02.cdn.omxx.net/live/en/us/unit/golf_channel/index.m3u8
 #EXTINF:-1 tvg-name="GolfChannel(576p)" group-title="其他频道",GolfChannel(576p)
 https://tvsen6.aynaott.com/golfchannel/index.m3u8
 #EXTINF:-1 tvg-name="GolfChannelLatinAmerica" group-title="其他频道",GolfChannelLatinAmerica
@@ -2905,10 +2879,8 @@ https://tencentplaybusiness.gztv.com/live/zonghes.m3u8
 https://mgugaklive.nowcdn.co.kr/gugakvideo/gugakvideo.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="GugbangTV[Not24/7]" group-title="其他频道",GugbangTV[Not24/7]
 http://mediaworks.dema.mil.kr:1935/live_edge/cudo.sdp/playlist.m3u8
-#EXTINF:-1 tvg-name="HBO" group-title="其他频道",HBO
-http://tvsen7.aynascope.net/hbo/index.m3u8
-#EXTINF:-1 tvg-name="HBO+LatinAmerica" group-title="其他频道",HBO+LatinAmerica
-https://cdnbarinas.tvzamora.com/hbomas/index.m3u8
+#EXTINF:-1 tvg-name="GuizhouTV" group-title="其他频道",GuizhouTV
+https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8
 #EXTINF:-1 tvg-name="HBO+LatinAmerica[Geo-blocked]" group-title="其他频道",HBO+LatinAmerica[Geo-blocked]
 http://15.204.246.24:8080/HBOPlusHD/index.m3u8
 #EXTINF:-1 tvg-name="HBO2EasternFeed" group-title="其他频道",HBO2EasternFeed
@@ -2917,10 +2889,10 @@ https://tvpass.org/live/HBO2East/hd
 http://45.171.64.30:6060/play/a00i/index.m3u8
 #EXTINF:-1 tvg-name="HBO2LatinAmerica" group-title="其他频道",HBO2LatinAmerica
 https://bantel-cdn1.iptvperu.tv:1936/Bantel_new/hbo2/chunks.m3u8
-#EXTINF:-1 tvg-name="HBO2LatinAmerica" group-title="其他频道",HBO2LatinAmerica
-https://cdnbarinas.tvzamora.com/hbo2/index.m3u8
 #EXTINF:-1 tvg-name="HBO2LatinAmericaHD[Geo-blocked]" group-title="其他频道",HBO2LatinAmericaHD[Geo-blocked]
 http://15.204.246.24:8080/HBO2HD/index.m3u8
+#EXTINF:-1 tvg-name="HBOComedy" group-title="其他频道",HBOComedy
+http://edge02.cdn.omxx.net/live/en/us/unit/hbo_comedy/index.m3u8
 #EXTINF:-1 tvg-name="HBOComedyEast" group-title="其他频道",HBOComedyEast
 https://tvpass.org/live/HBOComedyEast/hd
 #EXTINF:-1 tvg-name="HBOEasternFeed" group-title="其他频道",HBOEasternFeed
@@ -2931,38 +2903,26 @@ https://tvpass.org/live/HBOFamilyEast/hd
 http://45.171.64.30:6060/play/a00k/index.m3u8
 #EXTINF:-1 tvg-name="HBOFamilyLatinAmerica" group-title="其他频道",HBOFamilyLatinAmerica
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/HBO_Family/chunks.m3u8
-#EXTINF:-1 tvg-name="HBOFamilyLatinAmerica" group-title="其他频道",HBOFamilyLatinAmerica
-https://cdnbarinas.tvzamora.com/hbofamily/index.m3u8
 #EXTINF:-1 tvg-name="HBOFamilyLatinAmerica[Geo-blocked]" group-title="其他频道",HBOFamilyLatinAmerica[Geo-blocked]
 http://15.204.246.24:8080/HBOFamilyHD/index.m3u8
-#EXTINF:-1 tvg-name="HBOHits" group-title="其他频道",HBOHits
-http://tvsen7.aynascope.net/hbo2/index.m3u8
 #EXTINF:-1 tvg-name="HBOLatinAmerica" group-title="其他频道",HBOLatinAmerica
 https://streaming.onnethn.com/HBO/playlist.m3u8
 #EXTINF:-1 tvg-name="HBOLatinAmerica" group-title="其他频道",HBOLatinAmerica
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/HBO/chunks.m3u8
-#EXTINF:-1 tvg-name="HBOLatinAmerica" group-title="其他频道",HBOLatinAmerica
-https://cdnbarinas.tvzamora.com/hbohd/index.m3u8
 #EXTINF:-1 tvg-name="HBOLatinAmerica[Geo-blocked]" group-title="其他频道",HBOLatinAmerica[Geo-blocked]
 http://15.204.246.24:8080/HBOHD/index.m3u8
 #EXTINF:-1 tvg-name="HBOMundiLatinAmerica" group-title="其他频道",HBOMundiLatinAmerica
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/cinemax.stream/chunks.m3u8
-#EXTINF:-1 tvg-name="HBOPopLatinAmerica" group-title="其他频道",HBOPopLatinAmerica
-https://cdnbarinas.tvzamora.com/hbopop/index.m3u8
 #EXTINF:-1 tvg-name="HBOPopLatinAmerica[Geo-blocked]" group-title="其他频道",HBOPopLatinAmerica[Geo-blocked]
 http://15.204.246.24:8080/HBOPOPHD/index.m3u8
 #EXTINF:-1 tvg-name="HBOSignature(HBO3)Eastern" group-title="其他频道",HBOSignature(HBO3)Eastern
 https://tvpass.org/live/HBOSignatureEast/hd
 #EXTINF:-1 tvg-name="HBOSignatureLatinAmerica" group-title="其他频道",HBOSignatureLatinAmerica
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/hbosignature.stream/chunks.m3u8
-#EXTINF:-1 tvg-name="HBOSignatureLatinAmerica" group-title="其他频道",HBOSignatureLatinAmerica
-https://cdnbarinas.tvzamora.com/hbosignature/index.m3u8
 #EXTINF:-1 tvg-name="HBOXtremeLatinAmerica" group-title="其他频道",HBOXtremeLatinAmerica
 http://181.78.61.202:8000/play/a02a
 #EXTINF:-1 tvg-name="HBOXtremeLatinAmerica" group-title="其他频道",HBOXtremeLatinAmerica
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/HBO_Xtreme/chunks.m3u8
-#EXTINF:-1 tvg-name="HBOXtremeLatinAmerica" group-title="其他频道",HBOXtremeLatinAmerica
-https://cdnbarinas.tvzamora.com/hboxtreme/index.m3u8
 #EXTINF:-1 tvg-name="HBOXtremeLatinAmerica[Geo-blocked]" group-title="其他频道",HBOXtremeLatinAmerica[Geo-blocked]
 http://15.204.246.24:8080/HBOXTREMEHD/index.m3u8
 #EXTINF:-1 tvg-name="HBOZoneEast" group-title="其他频道",HBOZoneEast
@@ -2975,22 +2935,16 @@ https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-1/live.m3u8
 https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-2/live.m3u8
 #EXTINF:-1 tvg-name="HCTVPublicAccessChannel" group-title="其他频道",HCTVPublicAccessChannel
 https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-5/live.m3u8
-#EXTINF:-1 tvg-name="HGTV" group-title="其他频道",HGTV
-http://tvsen7.aynascope.net/hgtv/index.m3u8
 #EXTINF:-1 tvg-name="HGTVArabia" group-title="其他频道",HGTVArabia
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_hg_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_hg_hd/index.m3u8
 #EXTINF:-1 tvg-name="HGTVAsia" group-title="其他频道",HGTVAsia
 https://freem3u.xyz/api/live/play.m3u8?vid=99
 #EXTINF:-1 tvg-name="HGTVLatinAmerica" group-title="其他频道",HGTVLatinAmerica
 http://38.87.224.19:2220/play/a01p/index.m3u8
 #EXTINF:-1 tvg-name="HGTVLatinAmerica" group-title="其他频道",HGTVLatinAmerica
-https://streaming.onnethn.com/HGTV/index.m3u8
-#EXTINF:-1 tvg-name="HGTVLatinAmerica" group-title="其他频道",HGTVLatinAmerica
-https://cdnbarinas.tvzamora.com/hgtv/index.m3u8
-#EXTINF:-1 tvg-name="HGTVLatinAmerica" group-title="其他频道",HGTVLatinAmerica
 http://38.250.174.39:8199/play/a02w/index.m3u8
-#EXTINF:-1 tvg-name="HGTVLatinAmericaBrazil" group-title="其他频道",HGTVLatinAmericaBrazil
-https://streaming.sattvgo.com.br/HGTV_HD/playlist.m3u8
+#EXTINF:-1 tvg-name="HGTVLatinAmerica" group-title="其他频道",HGTVLatinAmerica
+https://streaming.onnethn.com/HGTV/index.m3u8
 #EXTINF:-1 tvg-name="HGTVUSAEasternFeed" group-title="其他频道",HGTVUSAEasternFeed
 https://tvpass.org/live/HGTVEast/hd
 #EXTINF:-1 tvg-name="HLAO-DTV" group-title="其他频道",HLAO-DTV
@@ -3003,8 +2957,16 @@ https://media.jibs.co.kr/stream/1/play.m3u8
 https://tvpass.org/live/HLN/hd
 #EXTINF:-1 tvg-name="HLN" group-title="其他频道",HLN
 http://23.237.104.106:8080/USA_HLN/index.m3u8
+#EXTINF:-1 tvg-name="HLN" group-title="其他频道",HLN
+http://edge02.cdn.omxx.net/live/en/us/unit/hln/index.m3u8
 #EXTINF:-1 tvg-name="HMIPROMZNEWS" group-title="其他频道",HMIPROMZNEWS
 https://video1.getstreamhosting.com:1936/8326/8326/playlist.m3u8
+#EXTINF:-1 tvg-name="HOY76" group-title="其他频道",HOY76
+http://70.39.201.210/gatt?id=gat%3A%3Ahoy76
+#EXTINF:-1 tvg-name="HOY77" group-title="其他频道",HOY77
+http://70.39.201.210/gatt?id=gat%3A%3Ahoy77
+#EXTINF:-1 tvg-name="HOY78" group-title="其他频道",HOY78
+http://70.39.201.210/gatt?id=gat%3A%3Ahoy78
 #EXTINF:-1 tvg-name="HOYInfotainment[Geo-blocked]" group-title="其他频道",HOYInfotainment[Geo-blocked]
 https://hoytv-live-stream.hoy.tv/ch78/index.m3u8
 #EXTINF:-1 tvg-name="HOYInternationalBusinessChannel[Geo-blocked]" group-title="其他频道",HOYInternationalBusinessChannel[Geo-blocked]
@@ -3020,11 +2982,15 @@ https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn2us/master.m3u8
 #EXTINF:-1 tvg-name="HSNWest" group-title="其他频道",HSNWest
 https://qvc-amd-live.akamaized.net/hls/live/2034113/lshsn1uswest/master.m3u8
 #EXTINF:-1 tvg-name="HTV" group-title="其他频道",HTV
+http://190.121.140.222:8081/HTV/index.m3u8
+#EXTINF:-1 tvg-name="HTV" group-title="其他频道",HTV
 http://45.171.64.30:6060/play/a012/index.m3u8
 #EXTINF:-1 tvg-name="HTV" group-title="其他频道",HTV
 https://streaming.onnethn.com/HTV/playlist.m3u8
 #EXTINF:-1 tvg-name="HalaLondon" group-title="其他频道",HalaLondon
 https://halalondon-live.ercdn.net/halalondon/halalondon.m3u8
+#EXTINF:-1 tvg-name="HallmarkChannel" group-title="其他频道",HallmarkChannel
+http://23.237.104.27:8080/USA_HALLMARK/index.m3u8
 #EXTINF:-1 tvg-name="HallmarkEasternFeed" group-title="其他频道",HallmarkEasternFeed
 https://tvpass.org/live/HallmarkChannelEast/hd
 #EXTINF:-1 tvg-name="HallmarkFamily" group-title="其他频道",HallmarkFamily
@@ -3038,9 +3004,11 @@ http://41.205.93.154/HALLMARK/index.m3u8
 #EXTINF:-1 tvg-name="HappyKids(576p)" group-title="其他频道",HappyKids(576p)
 https://mumbai-edge.smartplaytv.in/HappyKids/index.m3u8
 #EXTINF:-1 tvg-name="HarbinComprehensiveNewsChannel" group-title="其他频道",HarbinComprehensiveNewsChannel
+http://livenew.bingchengxinwen.cn/xwzh_sd/sd/live.m3u8
+#EXTINF:-1 tvg-name="HarbinComprehensiveNewsChannel" group-title="其他频道",HarbinComprehensiveNewsChannel
 https://stream.hrbtv.net/xwzh/playlist.m3u8?_upt=ef41dd531755913594
 #EXTINF:-1 tvg-name="HarbinMovieChannel" group-title="其他频道",HarbinMovieChannel
-https://stream.hrbtv.net/yspd/playlist.m3u8
+http://livenew.bingchengxinwen.cn/yspd_sd/sd/live.m3u8
 #EXTINF:-1 tvg-name="HarmonyGospelMusicTV" group-title="其他频道",HarmonyGospelMusicTV
 https://tgn.bozztv.com/watc57/watc57-harmony/watc57-harmony/index.m3u8
 #EXTINF:-1 tvg-name="HasbroLegends[Geo-blocked]" group-title="其他频道",HasbroLegends[Geo-blocked]
@@ -3069,14 +3037,14 @@ http://vod.tv7.fi:1935/tv7-se/tv7-se.stream_720p/playlist.m3u8
 https://customer-6itfaqopbksp5p0q.cloudflarestream.com/3972e89fb79bf6d6dd2a16c75455087a/manifest/video.m3u8
 #EXTINF:-1 tvg-name="History" group-title="其他频道",History
 http://212.5.144.156:8080/history/index.m3u8
+#EXTINF:-1 tvg-name="History(360p)" group-title="其他频道",History(360p)
+http://edge02.cdn.omxx.net/live/en/us/unit/history/index.m3u8
 #EXTINF:-1 tvg-name="History2LatinAmerica" group-title="其他频道",History2LatinAmerica
 http://138.121.15.230:9002/HISTORY-2/index.m3u8
 #EXTINF:-1 tvg-name="History2LatinAmerica" group-title="其他频道",History2LatinAmerica
 http://181.225.190.242:8000/play/a023
 #EXTINF:-1 tvg-name="History2LatinAmerica" group-title="其他频道",History2LatinAmerica
 http://190.93.224.42/HISTORY-2/index.m3u8
-#EXTINF:-1 tvg-name="History2LatinAmerica" group-title="其他频道",History2LatinAmerica
-https://cdnbarinas.tvzamora.com/history2/index.m3u8
 #EXTINF:-1 tvg-name="History2LatinAmericaBrazil" group-title="其他频道",History2LatinAmericaBrazil
 http://45.177.114.114/HISTORY_2/index.m3u8
 #EXTINF:-1 tvg-name="History2LatinAmericaBrazil" group-title="其他频道",History2LatinAmericaBrazil
@@ -3091,8 +3059,6 @@ http://15.204.246.24:8080/HistoryHD/index.m3u8
 http://138.121.15.230:9002/HISTORY-CHANNEL/index.m3u8
 #EXTINF:-1 tvg-name="HistoryLatinAmerica" group-title="其他频道",HistoryLatinAmerica
 http://190.93.224.42/HISTORY/index.m3u8
-#EXTINF:-1 tvg-name="HistoryLatinAmerica" group-title="其他频道",HistoryLatinAmerica
-https://cdnbarinas.tvzamora.com/history/index.m3u8
 #EXTINF:-1 tvg-name="HistoryLatinAmericaSouth" group-title="其他频道",HistoryLatinAmericaSouth
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/37.m3u8
 #EXTINF:-1 tvg-name="HobbyMaker" group-title="其他频道",HobbyMaker
@@ -3101,6 +3067,8 @@ https://lo3.gemporia.com/abrhobbymakerukgfx/smil:livestreamFullHD.smil/playlist.
 http://15.204.246.24:8080/HOLATVHD/index.m3u8
 #EXTINF:-1 tvg-name="Hola!TVLatinAmerica" group-title="其他频道",Hola!TVLatinAmerica
 http://168.196.127.137:6001/play/a03q/index.m3u8
+#EXTINF:-1 tvg-name="Hola!TVLatinAmerica" group-title="其他频道",Hola!TVLatinAmerica
+https://streaming.onnethn.com/HOLA_TV/playlist.m3u8
 #EXTINF:-1 tvg-name="HollyWire" group-title="其他频道",HollyWire
 https://bozztv.com/hwotta/playlist/playlist.m3u8
 #EXTINF:-1 tvg-name="Home&Shopping" group-title="其他频道",Home&Shopping
@@ -3121,6 +3089,8 @@ https://hnc-free-viewlift.amagi.tv/HNC_AUSTRALIA.m3u8
 https://p8.vzan.com/slowlive/415983998730568937/live.m3u8
 #EXTINF:-1 tvg-name="HunanEntertainmentChannel" group-title="其他频道",HunanEntertainmentChannel
 http://192.151.150.154/live/hnyl.m3u8
+#EXTINF:-1 tvg-name="HunanPolitics&LawChannel" group-title="其他频道",HunanPolitics&LawChannel
+https://35848-live.hlsplay.aodianyun.com/guangdianyun_35848/tv_channel_348.m3u8?auth_key=1827562234-0-0-3a3362dd1bca568e5559d54214246b2d&extra_key=L5knV2eac1t9qWpBm7xrAnivXAkS6PPtFET3cVPD1uJ9CNJVagjyqkbvFCi261BeJL1hcFhLqBQSMyYb6-cXhEUTjcnI21o0QsWJpQeCib2FBvBy8ArTooN5Pn5uwsYRXNN8MmQtxmjGfTQI24x69QMi3zE3YhoxAOaz5nWy8GA
 #EXTINF:-1 tvg-name="HunanTV" group-title="其他频道",HunanTV
 http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 #EXTINF:-1 tvg-name="HyundaiHomeShopping" group-title="其他频道",HyundaiHomeShopping
@@ -3139,6 +3109,8 @@ https://sima-i.akamaihd.net/hls/live/624111/sima/index.m3u8
 https://tvpass.org/live/IONTVEast/hd
 #EXTINF:-1 tvg-name="IONPlus" group-title="其他频道",IONPlus
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionplus-tablo/playlist.m3u8
+#EXTINF:-1 tvg-name="IONTV" group-title="其他频道",IONTV
+http://edge02.cdn.omxx.net/live/en/us/unit/ion_tv/index.m3u8
 #EXTINF:-1 tvg-name="IONTV" group-title="其他频道",IONTV
 http://23.237.104.106:8080/USA_ION/index.m3u8
 #EXTINF:-1 tvg-name="ITV1" group-title="其他频道",ITV1
@@ -3180,7 +3152,7 @@ https://insighttv-samsung-canada.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Inthekitchen" group-title="其他频道",Inthekitchen
 https://qvc-amd-live.akamaized.net/hls/live/2034113/lsqvc4us/master.m3u8
 #EXTINF:-1 tvg-name="InvestigationDiscoveryEurope" group-title="其他频道",InvestigationDiscoveryEurope
-http://edge01.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/ae/osn/discovery_idx/index.m3u8
 #EXTINF:-1 tvg-name="InvestigationDiscoveryLatinAmerica" group-title="其他频道",InvestigationDiscoveryLatinAmerica
 http://38.250.174.39:8199/play/a03f/index.m3u8
 #EXTINF:-1 tvg-name="InvestigationDiscoveryLatinAmericaSouth" group-title="其他频道",InvestigationDiscoveryLatinAmericaSouth
@@ -3243,10 +3215,8 @@ https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/0a76740c72b74fabae611845aa21e06a/i
 https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/906341e6f19b4c4bacdc89941eb85d12/index.m3u8
 #EXTINF:-1 tvg-name="JilinRuralChannel" group-title="其他频道",JilinRuralChannel
 https://lsfb.avap.jilintv.cn/zqvk7vpj/channel/3ffc4824dce54b92be185555923ce382/index.m3u8
-#EXTINF:-1 tvg-name="JimJamEurope" group-title="其他频道",JimJamEurope
+#EXTINF:-1 tvg-name="JimJamEurope[Geo-blocked]" group-title="其他频道",JimJamEurope[Geo-blocked]
 http://212.5.144.156:8080/jimjam/index.m3u8
-#EXTINF:-1 tvg-name="JimJamEurope(576p)" group-title="其他频道",JimJamEurope(576p)
-http://158.160.149.81:8080/269/index.m3u8
 #EXTINF:-1 tvg-name="JingmenComprehensiveNewsChannel" group-title="其他频道",JingmenComprehensiveNewsChannel
 https://stream.jmtv.com.cn/xwzh/sd/live.m3u8?_upt=341f4b8e1791883036
 #EXTINF:-1 tvg-name="JusHindi" group-title="其他频道",JusHindi
@@ -3335,10 +3305,6 @@ https://hlspackager.akamaized.net/live/DB/KARTOON_CHANNEL/HLS/KARTOON_CHANNEL.m3
 https://rarelivetv8080.neocities.org/USA_KARTOON_CHANNEL/index.m3u8
 #EXTINF:-1 tvg-name="KecskemetiTV" group-title="其他频道",KecskemetiTV
 http://rtmp1.40e.hu:8000/live/ktv.m3u8
-#EXTINF:-1 tvg-name="KetchupTV" group-title="其他频道",KetchupTV
-https://stream.ads.ottera.tv/playlist.m3u8?network_id=13171
-#EXTINF:-1 tvg-name="KidOO[Geo-blocked]" group-title="其他频道",KidOO[Geo-blocked]
-http://15.204.246.24:8080/KidooHD/index.m3u8
 #EXTINF:-1 tvg-name="KidsStreet" group-title="其他频道",KidsStreet
 http://181.78.121.15:8000/play/a00a/index.m3u8
 #EXTINF:-1 tvg-name="KoreaTV" group-title="其他频道",KoreaTV
@@ -3352,8 +3318,6 @@ https://streamyes.alsolnet.com/quebuenaatlanta/live/index.m3u8
 #EXTINF:-1 tvg-name="LaRosadeGuadalupe(576p)[Not24/7]" group-title="其他频道",LaRosadeGuadalupe(576p)[Not24/7]
 http://192.168.1.36:8080/canal.m3u8
 #EXTINF:-1 tvg-name="Laff(576p)" group-title="其他频道",Laff(576p)
-http://tvsen7.aynascope.net/laff/index.m3u8
-#EXTINF:-1 tvg-name="Laff(576p)" group-title="其他频道",Laff(576p)
 https://tvsen3.aynaott.com/UC6a8nsf/index.m3u8
 #EXTINF:-1 tvg-name="LanzhouComprehensiveNewsChannel" group-title="其他频道",LanzhouComprehensiveNewsChannel
 https://liveplus.lzr.com.cn/xwzh/HD/live.m3u8
@@ -3366,17 +3330,15 @@ https://5a0e89631aa14.streamlock.net/live/LatestTelevision/playlist.m3u8
 #EXTINF:-1 tvg-name="LiangshanTV[Not24/7]" group-title="其他频道",LiangshanTV[Not24/7]
 http://118.122.2.29:9999/hls/47/index.m3u8
 #EXTINF:-1 tvg-name="Lifetime" group-title="其他频道",Lifetime
-https://tvsen7.aynascope.net/lifetime/index.m3u8
+http://edge02.cdn.omxx.net/live/en/us/unit/lifetime/index.m3u8
 #EXTINF:-1 tvg-name="LifetimeLatinAmerica" group-title="其他频道",LifetimeLatinAmerica
 http://138.121.15.230:9002/LIFETIME/index.m3u8
-#EXTINF:-1 tvg-name="LifetimeLatinAmerica" group-title="其他频道",LifetimeLatinAmerica
-https://cdnbarinas.tvzamora.com/lifetime/index.m3u8
 #EXTINF:-1 tvg-name="LifetimeLatinAmericaBrazil" group-title="其他频道",LifetimeLatinAmericaBrazil
 http://170.83.16.50/LIFETIME/index.m3u8
 #EXTINF:-1 tvg-name="LifetimeLatinAmericaMexico" group-title="其他频道",LifetimeLatinAmericaMexico
 https://streaming.onnethn.com/LIFETIME/index.m3u8
 #EXTINF:-1 tvg-name="LifetimeMovies" group-title="其他频道",LifetimeMovies
-https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzODkiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5NV82M18zXzYzXzEzMzkiLCJ0cyI6MTc5NjkzMzY5NTk4MX0
+http://23.237.104.27:8080/USA_LMN/index.m3u8
 #EXTINF:-1 tvg-name="LifetimeMoviesEast" group-title="其他频道",LifetimeMoviesEast
 https://tvpass.org/live/LifetimeMoviesEast/hd
 #EXTINF:-1 tvg-name="LifetimeNetworkUSEasternFeed" group-title="其他频道",LifetimeNetworkUSEasternFeed
@@ -3419,6 +3381,8 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-livenowbyfox-lgus/
 https://livestream.liveone.com/lc1/p1.m3u8
 #EXTINF:-1 tvg-name="LivingFaithTV(540p)" group-title="其他频道",LivingFaithTV(540p)
 https://cdn-unified-hls.streamspot.com/ingest1/0b5c0f18e9/playlist.m3u8?origin=1
+#EXTINF:-1 tvg-name="LocalNow" group-title="其他频道",LocalNow
+https://3d09ae6be3ae489c9c7886da2331f0a5.mediatailor.us-east-1.amazonaws.com/v1/manifest/385c85a93929f94966d0fb186fc33b431e6f1eb9/DIST_LocalNow_SelectTV/4a923a6e-b992-41f0-9dd0-aa780f95d0c3/0.m3u8
 #EXTINF:-1 tvg-name="LogosTVEnglish[Not24/7]" group-title="其他频道",LogosTVEnglish[Not24/7]
 https://5aafcc5de91f1.streamlock.net/logoschannel.com/logoseng/playlist.m3u8
 #EXTINF:-1 tvg-name="LogosTV[Not24/7]" group-title="其他频道",LogosTV[Not24/7]
@@ -3436,13 +3400,11 @@ https://play-sh.quklive.com/live/1780907795235397.m3u8
 #EXTINF:-1 tvg-name="LoveNatureenEspanol" group-title="其他频道",LoveNatureenEspanol
 https://bantel-cdn1.iptvperu.tv:1936/ZyphraCast/love-nature/chunks.m3u8
 #EXTINF:-1 tvg-name="LuaLuaTV" group-title="其他频道",LuaLuaTV
-http://edge01.cdn.omxx.net/live/ar/bh/xx/lualua/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/bh/xx/lualua/index.m3u8
 #EXTINF:-1 tvg-name="Lucas&Friends" group-title="其他频道",Lucas&Friends
 https://app.viloud.tv/hls/channel/01e3b17a3605b7c0389411ae3d5dfd6e.m3u8
 #EXTINF:-1 tvg-name="M1" group-title="其他频道",M1
 http://live.m2.tv/hls2/stream.m3u8
-#EXTINF:-1 tvg-name="MBC" group-title="其他频道",MBC
-https://cdn8.fntvchannel.com/v1/master/02eeb1726c343dc9c30c32e93dee82013e157021/FNTV-CHANNEL_CDN77/index.m3u8
 #EXTINF:-1 tvg-name="MBC1USA[Geo-blocked]" group-title="其他频道",MBC1USA[Geo-blocked]
 https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-1-usa/fdac3a4fc0473f1f56e07ec1d63a4b7b/index.m3u8
 #EXTINF:-1 tvg-name="MBC3USA[Geo-blocked]" group-title="其他频道",MBC3USA[Geo-blocked]
@@ -3485,6 +3447,8 @@ http://mytv.dothome.co.kr/ch/catv/28.php
 https://5c3639aa99149.streamlock.net/live_TV/tv/playlist.m3u8
 #EXTINF:-1 tvg-name="MLBNetwork" group-title="其他频道",MLBNetwork
 https://tvpass.org/live/MLBNetwork/hd
+#EXTINF:-1 tvg-name="MLBNetwork" group-title="其他频道",MLBNetwork
+http://edge02.cdn.omxx.net/live/en/us/unit/mlb_network/index.m3u8
 #EXTINF:-1 tvg-name="MNTWOIO" group-title="其他频道",MNTWOIO
 https://live-streaming-mcdn.api.graylive.quickplay.com/woio-xos1-input-1/woio-xos1-input-1.isml/woio-xos1-input-1-audio_eng=96000-video=388000.m3u8
 #EXTINF:-1 tvg-name="MRVTVChannel44" group-title="其他频道",MRVTVChannel44
@@ -3524,23 +3488,21 @@ http://content.uplynk.com/channel/328d1434fb51476cb6567c74d5b2cc70.m3u8
 #EXTINF:-1 tvg-name="MTV" group-title="其他频道",MTV
 http://23.237.104.106:8080/USA_MTV/index.m3u8
 #EXTINF:-1 tvg-name="MTV" group-title="其他频道",MTV
+http://edge02.cdn.omxx.net/live/en/us/unit/mtv/index.m3u8
+#EXTINF:-1 tvg-name="MTV" group-title="其他频道",MTV
 http://85.237.89.70:9590/uk-s/MTV-Music/index.m3u8
 #EXTINF:-1 tvg-name="MTV" group-title="其他频道",MTV
 http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun
 #EXTINF:-1 tvg-name="MTV2East" group-title="其他频道",MTV2East
 https://tvpass.org/live/mtv-2-east/hd
-#EXTINF:-1 tvg-name="MTVGlobal" group-title="其他频道",MTVGlobal
-http://85.14.32.26:8800/udp/239.100.10.67:5000
 #EXTINF:-1 tvg-name="MTVLatinAmerica" group-title="其他频道",MTVLatinAmerica
 http://15.204.246.24:8080/MTVHD/index.m3u8
+#EXTINF:-1 tvg-name="MTVLatinAmerica" group-title="其他频道",MTVLatinAmerica
+http://38.250.174.39:8199/play/a01m/index.m3u8
 #EXTINF:-1 tvg-name="MTVLatinAmerica" group-title="其他频道",MTVLatinAmerica
 https://streaming.onnethn.com/MTV/playlist.m3u8
 #EXTINF:-1 tvg-name="MTVLatinAmerica" group-title="其他频道",MTVLatinAmerica
 http://181.78.79.131:8000/play/a0nc
-#EXTINF:-1 tvg-name="MTVLatinAmerica" group-title="其他频道",MTVLatinAmerica
-https://cdnbarinas.tvzamora.com/mtv/index.m3u8
-#EXTINF:-1 tvg-name="MTVLatinAmerica" group-title="其他频道",MTVLatinAmerica
-http://38.250.174.39:8199/play/a01m/index.m3u8
 #EXTINF:-1 tvg-name="MTVLive" group-title="其他频道",MTVLive
 http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
 #EXTINF:-1 tvg-name="MTVUSAEasternFeed" group-title="其他频道",MTVUSAEasternFeed
@@ -3575,6 +3537,8 @@ https://183.giatvcdn.com/giatvplayout7/giatv-208730/playlist.m3u8
 https://183.giatvcdn.com/giatvplayout7/giatv-208817/playlist.m3u8
 #EXTINF:-1 tvg-name="MaxcineKids" group-title="其他频道",MaxcineKids
 https://183.giatvcdn.com/giatvplayout7/giatv-209909/playlist.m3u8
+#EXTINF:-1 tvg-name="MeTV" group-title="其他频道",MeTV
+https://sr-live-weigel1.akamaized.net/out/v1/ec1a82ca1e6b438daf35445bfbec9ad8/index_5.m3u8
 #EXTINF:-1 tvg-name="MeTVToons" group-title="其他频道",MeTVToons
 https://sr-live-weigel1.akamaized.net/out/v1/0d1dbf29e64e47bc991796cc24fbeb97/index_2.m3u8
 #EXTINF:-1 tvg-name="MegaExtreno" group-title="其他频道",MegaExtreno
@@ -3591,16 +3555,10 @@ https://vs20.live.opencaster.com/metaleitortv_423d3342/index.m3u8
 http://38.188.186.47:4000/play/a04n/index.m3u8
 #EXTINF:-1 tvg-name="MiMusicaPopular" group-title="其他频道",MiMusicaPopular
 http://45.226.205.96:48000/play/a0f8/index.m3u8
-#EXTINF:-1 tvg-name="MiMusicaReggaeton" group-title="其他频道",MiMusicaReggaeton
-http://181.78.12.119:16123/play/ch53/index.m3u8
 #EXTINF:-1 tvg-name="MiMusicaRomantica" group-title="其他频道",MiMusicaRomantica
 http://168.228.44.241:9999/play/a054/index.m3u8
-#EXTINF:-1 tvg-name="MiMusicaRomantica" group-title="其他频道",MiMusicaRomantica
-http://181.78.12.119:16123/play/ch54/index.m3u8
 #EXTINF:-1 tvg-name="MiMusicaSalsa" group-title="其他频道",MiMusicaSalsa
 http://38.134.250.110:8000/play/a02m/index.m3u8
-#EXTINF:-1 tvg-name="MiMusicaSalsa" group-title="其他频道",MiMusicaSalsa
-http://181.78.12.119:16123/play/ch55/index.m3u8
 #EXTINF:-1 tvg-name="MidatlanticSportsNetwork" group-title="其他频道",MidatlanticSportsNetwork
 https://tvpass.org/live/midatlantic-sports-network/hd
 #EXTINF:-1 tvg-name="MilitaryHistory" group-title="其他频道",MilitaryHistory
@@ -3615,14 +3573,16 @@ https://6096a9cf11ae5.streamlock.net:1943/live/missiontv/playlist.m3u8
 http://stream.missiontv.com:1935/live/missiontv_720p/playlist.m3u8
 #EXTINF:-1 tvg-name="MohabatTV(540p)" group-title="其他频道",MohabatTV(540p)
 http://media.mohabat.tv:1935/live_transcoder/ngrp:mohabat.stream_all/playlist.m3u8
-#EXTINF:-1 tvg-name="MonroeCommunityMediaEducationChannel(1920p)" group-title="其他频道",MonroeCommunityMediaEducationChannel(1920p)
-https://reflect-monroe-public-access.cablecast.tv/live-4/live/live.m3u8
-#EXTINF:-1 tvg-name="MonroeCommunityMediaPublicAccessChannel(1920p)" group-title="其他频道",MonroeCommunityMediaPublicAccessChannel(1920p)
-https://reflect-monroe-public-access.cablecast.tv/live-3/live/live.m3u8
+#EXTINF:-1 tvg-name="MonroeCommunityMediaEducationChannel" group-title="其他频道",MonroeCommunityMediaEducationChannel
+https://reflect-monroe-public-access.cablecast.tv/live-4/live/stream-2/live.m3u8
+#EXTINF:-1 tvg-name="MonroeCommunityMediaPublicAccessChannel" group-title="其他频道",MonroeCommunityMediaPublicAccessChannel
+https://reflect-monroe-public-access.cablecast.tv/live-3/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-name="MontgomeryChannel" group-title="其他频道",MontgomeryChannel
 https://reflect-montgomerycommunitymedia.cablecast.tv/live-11/live/stream-4/live.m3u8
 #EXTINF:-1 tvg-name="MonumentalSportsNetwork" group-title="其他频道",MonumentalSportsNetwork
 https://tvpass.org/live/monumental-sports-network/hd
+#EXTINF:-1 tvg-name="MoonbugKids" group-title="其他频道",MoonbugKids
+http://edge02.cdn.omxx.net/live/ar/ae/osn/moonbug_kids/index.m3u8
 #EXTINF:-1 tvg-name="MoonbugKids" group-title="其他频道",MoonbugKids
 https://mumbai-edge.smartplaytv.in/Moonbug/index.m3u8
 #EXTINF:-1 tvg-name="MoonbugKids(576p)" group-title="其他频道",MoonbugKids(576p)
@@ -3687,8 +3647,12 @@ https://nbcnewshls-i.akamaihd.net/hls/live/1005206-b/nnn_live2/master.m3u8
 https://tvpass.org/live/nbc-sports-bay-area/hd
 #EXTINF:-1 tvg-name="NBCSportsBoston" group-title="其他频道",NBCSportsBoston
 https://tvpass.org/live/nbc-sports-boston/hd
+#EXTINF:-1 tvg-name="NBCSportsBoston" group-title="其他频道",NBCSportsBoston
+http://edge02.cdn.omxx.net/live/en/us/unit/nbc_sports_boston/index.m3u8
 #EXTINF:-1 tvg-name="NBCSportsCalifornia" group-title="其他频道",NBCSportsCalifornia
 https://tvpass.org/live/nbc-sports-california/hd
+#EXTINF:-1 tvg-name="NBCSportsCaliforniaPlus[Not24/7]" group-title="其他频道",NBCSportsCaliforniaPlus[Not24/7]
+http://edge02.cdn.omxx.net/live/en/us/unit/nbc_sports_california/index.m3u8
 #EXTINF:-1 tvg-name="NBCSportsNOW" group-title="其他频道",NBCSportsNOW
 https://d4whmvwm0rdvi.cloudfront.net/10007/99993008/hls/master.m3u8?ads.xumo_channelId=99993008
 #EXTINF:-1 tvg-name="NBCSportsPhiladelphia" group-title="其他频道",NBCSportsPhiladelphia
@@ -3701,12 +3665,22 @@ https://content.uplynk.com/channel/50bb38f57f0547319060274f3b94db4e.m3u8
 http://stream.cammonitorplus.net/1800/index.m3u8
 #EXTINF:-1 tvg-name="NBSKoreaAgriculturalBroadcasting" group-title="其他频道",NBSKoreaAgriculturalBroadcasting
 https://media.joycorp.co.kr:4443/live/ngrp:live_all/playlist.m3u8
+#EXTINF:-1 tvg-name="NESN" group-title="其他频道",NESN
+http://23.237.104.106:8080/USA_NESN/index.m3u8
+#EXTINF:-1 tvg-name="NESN" group-title="其他频道",NESN
+http://edge02.cdn.omxx.net/live/en/us/unit/nesn/index.m3u8
 #EXTINF:-1 tvg-name="NEWSNOW" group-title="其他频道",NEWSNOW
 https://fox-foxnewsnow-samsungus.amagi.tv/playlist720p.m3u8
 #EXTINF:-1 tvg-name="NFLNetwork" group-title="其他频道",NFLNetwork
 https://tvpass.org/live/NFLNetwork/hd
+#EXTINF:-1 tvg-name="NFLNetwork" group-title="其他频道",NFLNetwork
+http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
+#EXTINF:-1 tvg-name="NFLNetwork" group-title="其他频道",NFLNetwork
+http://edge02.cdn.omxx.net/live/en/us/unit/nfl_network/index.m3u8
 #EXTINF:-1 tvg-name="NFLRedZone" group-title="其他频道",NFLRedZone
 https://tvpass.org/live/NFLRedZone/hd
+#EXTINF:-1 tvg-name="NFLRedZone[Not24/7]" group-title="其他频道",NFLRedZone[Not24/7]
+http://edge02.cdn.omxx.net/live/en/us/unit/nfl_redzone/index.m3u8
 #EXTINF:-1 tvg-name="NHKGeneralTVJOJG-DTV(1080i)" group-title="其他频道",NHKGeneralTVJOJG-DTV(1080i)
 https://tv-stream-test.daydreamer-json.cc/fe8bf835820fb530467f75a9cb761504/master.m3u8
 #EXTINF:-1 tvg-name="NHKWorld-Japan" group-title="其他频道",NHKWorld-Japan
@@ -3729,6 +3703,8 @@ https://mumt07.tangotv.in/zHjX9OFlNHKWORLD/index.m3u8
 https://nhk.lls.pbs.org/index.m3u8
 #EXTINF:-1 tvg-name="NHKWorldPremium" group-title="其他频道",NHKWorldPremium
 https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
+#EXTINF:-1 tvg-name="NHLNetwork" group-title="其他频道",NHLNetwork
+http://edge02.cdn.omxx.net/live/en/us/unit/nhl_network/index.m3u8
 #EXTINF:-1 tvg-name="NHLNetworkUSA" group-title="其他频道",NHLNetworkUSA
 https://tvpass.org/live/NHLNetwork/hd
 #EXTINF:-1 tvg-name="NHTV" group-title="其他频道",NHTV
@@ -3741,15 +3717,13 @@ https://nowhls.wns.live/hls/stream.m3u8
 https://live.nowtelly.com/now_spanish/live/playlist.m3u8
 #EXTINF:-1 tvg-name="NOWNewsUSA" group-title="其他频道",NOWNewsUSA
 https://live.nowtelly.com/now_usa/live_usa/playlist.m3u8
-#EXTINF:-1 tvg-name="NOWRock(576i)" group-title="其他频道",NOWRock(576i)
-http://xu3echurojl5ncfywtv3g6bmzi.srv.us/play/a007
 #EXTINF:-1 tvg-name="NRBTV" group-title="其他频道",NRBTV
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=15811
 #EXTINF:-1 tvg-name="NRBTV(480p)" group-title="其他频道",NRBTV(480p)
 https://uni6rtmp.tulix.tv/nrbnetwork/myStream.sdp/playlist.m3u8
 #EXTINF:-1 tvg-name="NSHomeShopping" group-title="其他频道",NSHomeShopping
 https://livestream.nsmall.com/IPHONE/nsmallMobile.m3u8
-#EXTINF:-1 tvg-name="NSShopPlus" group-title="其他频道",NSShopPlus
+#EXTINF:-1 tvg-name="NSShop+[Geo-blocked]" group-title="其他频道",NSShop+[Geo-blocked]
 https://shoppstream.nsmall.com/IPHONE/mobile.m3u8
 #EXTINF:-1 tvg-name="NTDTV" group-title="其他频道",NTDTV
 https://ntd02.akamaized.net/HD-NY/index.m3u8
@@ -3794,17 +3768,13 @@ http://212.5.144.156:8080/natgeo/index.m3u8
 #EXTINF:-1 tvg-name="NationalGeographicLatinAmerica" group-title="其他频道",NationalGeographicLatinAmerica
 http://15.204.246.24:8080/NatGeoHD/index.m3u8
 #EXTINF:-1 tvg-name="NationalGeographicLatinAmerica" group-title="其他频道",NationalGeographicLatinAmerica
-http://181.78.12.119:16123/play/ch30
+http://38.250.174.39:8199/play/a03a/index.m3u8
 #EXTINF:-1 tvg-name="NationalGeographicLatinAmerica" group-title="其他频道",NationalGeographicLatinAmerica
 http://190.93.224.42/NAT-GEO/index.m3u8
 #EXTINF:-1 tvg-name="NationalGeographicLatinAmerica" group-title="其他频道",NationalGeographicLatinAmerica
-https://barinaslive1.boldmss.com/NATGEO/NATGEO.isml/NATGEO.m3u8
-#EXTINF:-1 tvg-name="NationalGeographicLatinAmerica" group-title="其他频道",NationalGeographicLatinAmerica
 http://181.78.79.131:8000/play/a0pt
-#EXTINF:-1 tvg-name="NationalGeographicLatinAmerica" group-title="其他频道",NationalGeographicLatinAmerica
-http://38.250.174.39:8199/play/a03a/index.m3u8
 #EXTINF:-1 tvg-name="NationalGeographicMiddleEast(540p)" group-title="其他频道",NationalGeographicMiddleEast(540p)
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_nat_geographic_hd/index.m3u8
 #EXTINF:-1 tvg-name="NationalGeographicUSEastern" group-title="其他频道",NationalGeographicUSEastern
 https://tvpass.org/live/NationalGeographicEast/hd
 #EXTINF:-1 tvg-name="NationalGeographicWild" group-title="其他频道",NationalGeographicWild
@@ -3812,7 +3782,7 @@ https://tvpass.org/live/NationalGeographicWildEast/hd
 #EXTINF:-1 tvg-name="NationalGeographicWild" group-title="其他频道",NationalGeographicWild
 http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8
 #EXTINF:-1 tvg-name="NationalGeographicWildMiddleEast" group-title="其他频道",NationalGeographicWildMiddleEast
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_nat_geo_wild_hd/index.m3u8
 #EXTINF:-1 tvg-name="NeiMonggolTV" group-title="其他频道",NeiMonggolTV
 http://1.24.190.98:10080/hls/39/index.m3u8
 #EXTINF:-1 tvg-name="NeiMonggolTV" group-title="其他频道",NeiMonggolTV
@@ -3866,17 +3836,21 @@ https://nmx1ota.akamaized.net/hls/live/2107010/Live_1/index.m3u8
 #EXTINF:-1 tvg-name="Newsy" group-title="其他频道",Newsy
 https://547f72e6652371c3.mediapackage.us-east-1.amazonaws.com/out/v1/e3e6e29095844c4ba7d887f01e44a5ef/index.m3u8
 #EXTINF:-1 tvg-name="NickJr." group-title="其他频道",NickJr.
+http://edge02.cdn.omxx.net/live/en/us/unit/nick_jr/index.m3u8
+#EXTINF:-1 tvg-name="NickJr." group-title="其他频道",NickJr.
 http://212.5.144.156:8080/nickjr/index.m3u8
 #EXTINF:-1 tvg-name="NickJr." group-title="其他频道",NickJr.
-http://tvsen7.aynascope.net/nickjr/index.m3u8
+http://edge02.cdn.omxx.net/live/en/uk/unit/nick_jr/index.m3u8
 #EXTINF:-1 tvg-name="NickJr.East" group-title="其他频道",NickJr.East
 https://tvpass.org/live/NickJrEast/hd
 #EXTINF:-1 tvg-name="NickJr.LatinAmerica" group-title="其他频道",NickJr.LatinAmerica
 https://streaming.onnethn.com/NICK_JR/playlist.m3u8
-#EXTINF:-1 tvg-name="NickJr.LatinAmerica" group-title="其他频道",NickJr.LatinAmerica
-https://cdnbarinas.tvzamora.com/nickjr/index.m3u8
+#EXTINF:-1 tvg-name="NickJr.Too(540p)" group-title="其他频道",NickJr.Too(540p)
+http://edge02.cdn.omxx.net/live/en/uk/unit/nick_jr_too/index.m3u8
 #EXTINF:-1 tvg-name="Nickelodeon" group-title="其他频道",Nickelodeon
 http://85.237.89.70:9590/uk-s/Nickelodeon/index.m3u8
+#EXTINF:-1 tvg-name="Nickelodeon(576p)" group-title="其他频道",Nickelodeon(576p)
+http://edge02.cdn.omxx.net/live/en/uk/unit/nickelodeon/index.m3u8
 #EXTINF:-1 tvg-name="NickelodeonGlobal(576p)" group-title="其他频道",NickelodeonGlobal(576p)
 http://62.210.114.45:4321/stream/nickelodeonruslithuania/master.m3u8
 #EXTINF:-1 tvg-name="NickelodeonLatinAmerica" group-title="其他频道",NickelodeonLatinAmerica
@@ -3885,16 +3859,14 @@ http://181.78.79.131:8000/play/a0qm
 http://181.224.255.210:8001/play/a0fm
 #EXTINF:-1 tvg-name="NickelodeonLatinAmerica" group-title="其他频道",NickelodeonLatinAmerica
 http://190.93.224.42/NICK/index.m3u8
-#EXTINF:-1 tvg-name="NickelodeonLatinAmerica" group-title="其他频道",NickelodeonLatinAmerica
-https://barinaslive1.boldmss.com/NICK/NICK.isml/NICK.m3u8
-#EXTINF:-1 tvg-name="NickelodeonLatinAmerica" group-title="其他频道",NickelodeonLatinAmerica
-https://cdnbarinas.tvzamora.com/nickelodeon/index.m3u8
 #EXTINF:-1 tvg-name="NickelodeonUSAEastFeed" group-title="其他频道",NickelodeonUSAEastFeed
 https://tvpass.org/live/NickelodeonEast/hd
+#EXTINF:-1 tvg-name="Nickelodeon[Not24/7]" group-title="其他频道",Nickelodeon[Not24/7]
+http://23.237.104.27:8080/USA_NICKELODEON/index.m3u8
 #EXTINF:-1 tvg-name="Nicktoons" group-title="其他频道",Nicktoons
 http://41.205.93.154/NICKTOONS/index.m3u8
 #EXTINF:-1 tvg-name="Nicktoons" group-title="其他频道",Nicktoons
-https://tvsen7.aynascope.net/nicktoons/index.m3u8
+http://edge02.cdn.omxx.net/live/en/us/unit/nicktoons/index.m3u8
 #EXTINF:-1 tvg-name="NicktoonsEast" group-title="其他频道",NicktoonsEast
 https://tvpass.org/live/NicktoonsEast/hd
 #EXTINF:-1 tvg-name="NipponTV" group-title="其他频道",NipponTV
@@ -3907,18 +3879,10 @@ https://norcast-weather.streamology.live/api/v1/streams/c1b5b114698e1ad4687153c4
 https://30a-tv.com/NothingScripted.m3u8
 #EXTINF:-1 tvg-name="Novelisima" group-title="其他频道",Novelisima
 http://138.59.177.78:9999/play/a0gg/index.m3u8
-#EXTINF:-1 tvg-name="Now70s(576i)" group-title="其他频道",Now70s(576i)
-http://xu3echurojl5ncfywtv3g6bmzi.srv.us/play/a006
 #EXTINF:-1 tvg-name="Now80s" group-title="其他频道",Now80s
 https://lightning-now80s-samsungnz.amagi.tv/playlist720p.m3u8
-#EXTINF:-1 tvg-name="Now80s(576i)" group-title="其他频道",Now80s(576i)
-http://xu3echurojl5ncfywtv3g6bmzi.srv.us/play/a005
 #EXTINF:-1 tvg-name="Now90s00s" group-title="其他频道",Now90s00s
 https://amg01076-amg01076c19-rakuten-gb-8653.playouts.now.amagi.tv/ts-eu-w1-n2/playlist/amg01076-lightning-now90s00s-rakutengb/cb513f19657460909bce2167d0d334dd844c3bdd0b61cb3071aa448f049f4b1bdae5a5d3ec4ae47821c04d873d5f66411f21c118dc7c1fc7c76adf046727486b9b9ab265d9896450f08d597562ac7b1c51e00e07c47100238ebb4e5dd670e7295243a5583f5063c0bf5fab704fc1d50bd8767dd8a9d963317c383ea57e657305d692dfd07777ae0eb3876a0ac47116b2a063f3e669dea0488f5371ac408451dfcdb0def92098b6937091938145c78e2062208d51b3b0e4ebc3a2a1ecfe51622a3b40f4ac83fb010c87554a4fc219aad541d21cd480298d6178ee4ec80fcc11846fb806aee50ef1fce09f6f4e3badc85e3a67b2f3fadba9657ded2fbb85ecde7873d6a7462809992dfe2b393d96f2d35bd59145d8e651e8de0e3c36c4834a9299c0e1bee1f705f642ffc9ff963255401972258353a78864d869fc76acdc1c28580d69a2985cc8839b321d6d4d8f8c5b942313b6d58e89bd566e2a01dfdb52cdbf8ef6cea6a54bcf99790ab8c7b3a23d0c/85/1920x1080_4716800/index.m3u8
-#EXTINF:-1 tvg-name="Now90s00s(576i)" group-title="其他频道",Now90s00s(576i)
-http://xu3echurojl5ncfywtv3g6bmzi.srv.us/play/a002
-#EXTINF:-1 tvg-name="Now90s00s(576p)" group-title="其他频道",Now90s00s(576p)
-https://web-primeprimetv2026.onrender.com/playlist.m3u8
 #EXTINF:-1 tvg-name="Now90s00s[Geo-blocked]" group-title="其他频道",Now90s00s[Geo-blocked]
 https://amg01076-amg01076c19-samsung-gb-6683.playouts.now.amagi.tv/playlist/amg01076-lightning-now90s00s-samsunggb/playlist.m3u8
 #EXTINF:-1 tvg-name="NowMediaTelevision" group-title="其他频道",NowMediaTelevision
@@ -3959,6 +3923,8 @@ https://glorystartv.live/Overcomers/index.m3u8
 https://rumble.com/live-hls/79qjh2/playlist.m3u8
 #EXTINF:-1 tvg-name="OxygenEasternFeed" group-title="其他频道",OxygenEasternFeed
 https://tvpass.org/live/OxygenEast/hd
+#EXTINF:-1 tvg-name="OxygenTrueCrime" group-title="其他频道",OxygenTrueCrime
+http://edge02.cdn.omxx.net/live/en/us/unit/oxygen/index.m3u8
 #EXTINF:-1 tvg-name="PBC" group-title="其他频道",PBC
 https://144.21.55.147/live/pbc/index.m3u8
 #EXTINF:-1 tvg-name="PBCTapeshTV" group-title="其他频道",PBCTapeshTV
@@ -3969,8 +3935,6 @@ http://185.19.191.2:8090/PBS/index.m3u8
 https://kcetdt.lls.pbs.org/kcetdt-hls_720p.m3u8
 #EXTINF:-1 tvg-name="PBSKids" group-title="其他频道",PBSKids
 https://livestream.pbskids.org/out/v1/14507d931bbe48a69287e4850e53443c/est.m3u8
-#EXTINF:-1 tvg-name="PBSKids" group-title="其他频道",PBSKids
-https://tvsen7.aynascope.net/pbskids/index.m3u8
 #EXTINF:-1 tvg-name="PBSKidsHawaii" group-title="其他频道",PBSKidsHawaii
 https://livestream.pbskids.org/out/v1/aa31792fee094b24b09045483f04d150/hast.m3u8
 #EXTINF:-1 tvg-name="PHLgovTV" group-title="其他频道",PHLgovTV
@@ -3990,9 +3954,11 @@ http://45.224.97.181:9999/Pasiones/index.m3u8
 #EXTINF:-1 tvg-name="PasionesLatinAmerica" group-title="其他频道",PasionesLatinAmerica
 http://190.93.224.42/PASIONES/index.m3u8
 #EXTINF:-1 tvg-name="PasionesLatinAmerica" group-title="其他频道",PasionesLatinAmerica
-https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/pasiones/chunks.m3u8
+http://190.121.140.222:8081/PASIONES/index.m3u8
 #EXTINF:-1 tvg-name="PasionesLatinAmerica" group-title="其他频道",PasionesLatinAmerica
-https://cdnbarinas.tvzamora.com/pasiones/index.m3u8
+https://streaming.onnethn.com/PASIONES/playlist.m3u8
+#EXTINF:-1 tvg-name="PasionesLatinAmerica" group-title="其他频道",PasionesLatinAmerica
+https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/pasiones/chunks.m3u8
 #EXTINF:-1 tvg-name="Payam-e-AfghanTV(480p)[Not24/7]" group-title="其他频道",Payam-e-AfghanTV(480p)[Not24/7]
 https://g5nl6xx5lpq6-hls-live.5centscdn.com/live1234/2621b29e501b445fabf227b086123b70.sdp/mono.m3u8
 #EXTINF:-1 tvg-name="PayamJavanTV[Not24/7]" group-title="其他频道",PayamJavanTV[Not24/7]
@@ -4126,6 +4092,8 @@ https://livestream.telvue.com/roguevalleycmttv1/f7b44cfafd5c52223d5498196c8a2e7b
 #EXTINF:-1 tvg-name="RVTVVoices" group-title="其他频道",RVTVVoices
 https://livestream.telvue.com/roguevalleycmttv3/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-name="RacerNetwork" group-title="其他频道",RacerNetwork
+http://23.237.104.106:8080/USA_MAV_TV/index.m3u8
+#EXTINF:-1 tvg-name="RacerNetwork" group-title="其他频道",RacerNetwork
 https://amg00378-mavtv-amg00378c3-sportstribal-emea-1325.playouts.now.amagi.tv/mavtv-smn-xm/playlist.m3u8
 #EXTINF:-1 tvg-name="RacerSelect" group-title="其他频道",RacerSelect
 https://amg00378-amg00378c4-freelivesports-emea-5637.playouts.now.amagi.tv/playlist.m3u8
@@ -4151,6 +4119,8 @@ https://rally-tv-live.akamaized.net/hls/live/2117704/RallyTV-Pri/master.m3u8
 https://2-fss-2.streamhoster.com/pl_118/206858-4404454-1/playlist.m3u8
 #EXTINF:-1 tvg-name="RealLifeNetwork" group-title="其他频道",RealLifeNetwork
 https://300abc84139140e9b7942f8bfa6edc1a.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-1170-REALLIFENETWORK-FREECAST/mt/freecast/1170/hls/master/playlist.m3u8
+#EXTINF:-1 tvg-name="Reelz" group-title="其他频道",Reelz
+http://edge02.cdn.omxx.net/live/en/us/unit/reelz/index.m3u8
 #EXTINF:-1 tvg-name="ReelzChannel" group-title="其他频道",ReelzChannel
 https://tvpass.org/live/Reelz/hd
 #EXTINF:-1 tvg-name="ReloadRadioMusicPower" group-title="其他频道",ReloadRadioMusicPower
@@ -4207,6 +4177,8 @@ https://stream.ubc.co.kr/hls/ubctvstream/index.m3u8
 https://tvpass.org/live/SECN/hd
 #EXTINF:-1 tvg-name="SECNetwork" group-title="其他频道",SECNetwork
 http://23.237.104.106:8080/USA_SEC_NETWORK/index.m3u8
+#EXTINF:-1 tvg-name="SECNetwork" group-title="其他频道",SECNetwork
+http://edge02.cdn.omxx.net/live/en/us/unit/sec_network/index.m3u8
 #EXTINF:-1 tvg-name="SETNews(三立新聞)[Geo-blocked]" group-title="其他频道",SETNews(三立新聞)[Geo-blocked]
 http://seb.sason.top/sc/sllive_fhd.m3u8
 #EXTINF:-1 tvg-name="SJTV" group-title="其他频道",SJTV
@@ -4219,6 +4191,8 @@ https://d4whmvwm0rdvi.cloudfront.net/10007/99993017/hls/master.m3u8?ads.xumo_cha
 https://xumo-xumoent-vc-103-d3uqt.fast.nbcuni.com/live/master.m3u8
 #EXTINF:-1 tvg-name="SNYSportsnetNewYorkComcast" group-title="其他频道",SNYSportsnetNewYorkComcast
 https://tvpass.org/live/sny-sportsnet-new-york-comcast/hd
+#EXTINF:-1 tvg-name="STARRADIOSHOWTV" group-title="其他频道",STARRADIOSHOWTV
+https://novacasthd.com/hls/straradioshowtv/index.m3u8
 #EXTINF:-1 tvg-name="STARTV" group-title="其他频道",STARTV
 http://live.azstartv.com/azstar/smil:azstar.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="SUMtvEnglish" group-title="其他频道",SUMtvEnglish
@@ -4230,9 +4204,9 @@ https://bozztv.com/uni10rtmp/ssstv2-cdn/smil:ssstv2web.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="SUMtvLatino" group-title="其他频道",SUMtvLatino
 https://rpn.bozztv.com/ssstv/ssstv2-cdn/smil:ssstv2web.smil/playlist.m3u8
 #EXTINF:-1 tvg-name="SYFY" group-title="其他频道",SYFY
-http://23.237.104.106:8080/USA_SYFY/index.m3u8
+http://edge02.cdn.omxx.net/live/en/us/unit/syfy/index.m3u8
 #EXTINF:-1 tvg-name="SYFY" group-title="其他频道",SYFY
-http://tvsen7.aynascope.net/syfy/index.m3u8
+http://23.237.104.106:8080/USA_SYFY/index.m3u8
 #EXTINF:-1 tvg-name="SakuranboTV(1080i)" group-title="其他频道",SakuranboTV(1080i)
 https://tv-stream-test.daydreamer-json.cc/stream/bd2dd29080c36c9b01338d329156febe/master.m3u8
 #EXTINF:-1 tvg-name="SalemNewsChannel" group-title="其他频道",SalemNewsChannel
@@ -4261,6 +4235,8 @@ https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2240
 https://aka-live1050.delivery.roku.com/a48b72c9-5755-4ede-9dac-9e51e4ca5cc8/t2-origin/out/v1/live.m3u8
 #EXTINF:-1 tvg-name="SemillitasTV" group-title="其他频道",SemillitasTV
 http://168.196.127.137:6001/play/a04y/index.m3u8
+#EXTINF:-1 tvg-name="SemillitasTV(480p)" group-title="其他频道",SemillitasTV(480p)
+https://streaming.onnethn.com/SEMILLITAS/index.m3u8
 #EXTINF:-1 tvg-name="SemillitasTV(576p)" group-title="其他频道",SemillitasTV(576p)
 http://45.5.117.99:8000/play/a0g3/index.m3u8
 #EXTINF:-1 tvg-name="ShalomTV[Not24/7]" group-title="其他频道",ShalomTV[Not24/7]
@@ -4273,8 +4249,6 @@ https://broadcaster-1.cclouds.in/srt-3/channel3_abr/playlist.m3u8
 https://broadcaster-1.cclouds.in/srt/channel1_abr/playlist.m3u8
 #EXTINF:-1 tvg-name="ShalomWorldPrayer" group-title="其他频道",ShalomWorldPrayer
 https://broadcaster-1.cclouds.in/srt-4/channel4_abr/playlist.m3u8
-#EXTINF:-1 tvg-name="SheffieldLiveTV(360p)[Not24/7]" group-title="其他频道",SheffieldLiveTV(360p)[Not24/7]
-http://tv.sheffieldlive.org/hls/main.m3u8
 #EXTINF:-1 tvg-name="ShemarooBollywood" group-title="其他频道",ShemarooBollywood
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00864-shemarooenterta-shemabollywood-ono/playlist.m3u8
 #EXTINF:-1 tvg-name="ShemarooBollywood" group-title="其他频道",ShemarooBollywood
@@ -4292,17 +4266,23 @@ https://stream3.shopch.jp/HLS/master.m3u8
 #EXTINF:-1 tvg-name="ShopLC" group-title="其他频道",ShopLC
 https://cdn-shop-lc-01.akamaized.net/Content/DASH_DASH/Live/channel(ott)/master.mpd
 #EXTINF:-1 tvg-name="ShopLC" group-title="其他频道",ShopLC
+https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(ott)/index.m3u8
+#EXTINF:-1 tvg-name="ShopLC" group-title="其他频道",ShopLC
 https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(ott)/master.m3u8
 #EXTINF:-1 tvg-name="ShopLC(576p)" group-title="其他频道",ShopLC(576p)
 https://tvsen3.aynaott.com/zZ6EndAn/index.m3u8
 #EXTINF:-1 tvg-name="ShoppingNT" group-title="其他频道",ShoppingNT
 https://live.shoppingntmall.com/live/10011.m3u8
+#EXTINF:-1 tvg-name="Showtime2(480p)" group-title="其他频道",Showtime2(480p)
+http://edge02.cdn.omxx.net/live/en/us/unit/showtime_2/index.m3u8
 #EXTINF:-1 tvg-name="Showtime2Eastern" group-title="其他频道",Showtime2Eastern
 https://tvpass.org/live/Showtime2East/hd
 #EXTINF:-1 tvg-name="ShowtimeEasternFeed" group-title="其他频道",ShowtimeEasternFeed
 https://tvpass.org/live/ShowtimeEast/hd
 #EXTINF:-1 tvg-name="ShowtimeFamilyZone" group-title="其他频道",ShowtimeFamilyZone
 http://23.237.104.106:8080/USA_SHOWTIME_FAMILY/index.m3u8
+#EXTINF:-1 tvg-name="ShowtimeShowcase(480p)" group-title="其他频道",ShowtimeShowcase(480p)
+http://edge02.cdn.omxx.net/live/en/us/unit/showtime_showcase/index.m3u8
 #EXTINF:-1 tvg-name="ShuozhouNewsComprehensiveChannel" group-title="其他频道",ShuozhouNewsComprehensiveChannel
 rtmp://124.167.237.85:9935/live/xwzh2_sb
 #EXTINF:-1 tvg-name="SimayeAzadi" group-title="其他频道",SimayeAzadi
@@ -4323,12 +4303,6 @@ https://skynewsau-live.akamaized.net/hls/live/2002689/skynewsau-extra1/master.m3
 https://skynewsau-live.akamaized.net/hls/live/2002690/skynewsau-extra2/master.m3u8
 #EXTINF:-1 tvg-name="SkyNewsExtra3(540p)" group-title="其他频道",SkyNewsExtra3(540p)
 https://skynewsau-live.akamaized.net/hls/live/2002691/skynewsau-extra3/master.m3u8
-#EXTINF:-1 tvg-name="SkySportsF1" group-title="其他频道",SkySportsF1
-https://cdn.stmify.com/out/v1/SKY_SPORTS_F1/index.m3u8
-#EXTINF:-1 tvg-name="SkySportsNFL" group-title="其他频道",SkySportsNFL
-https://cdn.stmify.com/out/v1/SKY_SPORTS_ACTION/index.m3u8
-#EXTINF:-1 tvg-name="SkySportsNews(576p)" group-title="其他频道",SkySportsNews(576p)
-https://cdn.stmify.com/out/v1/SKY_SPORTS_PREMIER_LEAGUE/index.m3u8
 #EXTINF:-1 tvg-name="SlopesTV" group-title="其他频道",SlopesTV
 https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2241
 #EXTINF:-1 tvg-name="SmurfTV" group-title="其他频道",SmurfTV
@@ -4351,16 +4325,12 @@ http://15.204.246.24:8080/SonyHD/index.m3u8
 http://190.93.224.42/SONY-CHANNEL/index.m3u8
 #EXTINF:-1 tvg-name="SonyChannelAndes" group-title="其他频道",SonyChannelAndes
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/sonychannel.stream/playlist.m3u8
-#EXTINF:-1 tvg-name="SonyChannelAndes" group-title="其他频道",SonyChannelAndes
-https://cdnbarinas.tvzamora.com/sony/index.m3u8
 #EXTINF:-1 tvg-name="SonyKALHindi" group-title="其他频道",SonyKALHindi
 https://wurlsonypicturestv.global.transmit.live/hls/68deeb1c0238cda82df543dd/v1/spt_sonykal_1/lg_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-name="SonyMoviesLatinAmerica" group-title="其他频道",SonyMoviesLatinAmerica
 http://15.204.246.24:8080/SonyMoviesHD/index.m3u8
 #EXTINF:-1 tvg-name="SonyMoviesLatinAmerica" group-title="其他频道",SonyMoviesLatinAmerica
 https://cdn-5.nxplay.com.br/SONY_MOVIES/index.m3u8
-#EXTINF:-1 tvg-name="SonyMoviesLatinAmerica" group-title="其他频道",SonyMoviesLatinAmerica
-https://cdnbarinas.tvzamora.com/sonymovies/index.m3u8
 #EXTINF:-1 tvg-name="SonyMoviesLatinAmerica" group-title="其他频道",SonyMoviesLatinAmerica
 https://cdn-6.nxplay.com.br/SONY_MOVIES/index.m3u8
 #EXTINF:-1 tvg-name="SpaceCityHomeNetwork" group-title="其他频道",SpaceCityHomeNetwork
@@ -4395,12 +4365,12 @@ https://tvpass.org/live/sportsnet-west/hd
 https://reflect-stlucie-ps-fl.cablecast.tv/live-1/live/stream-1/WIFI-1896k-720p.m3u8
 #EXTINF:-1 tvg-name="StarAction" group-title="其他频道",StarAction
 http://85.237.89.159:3342/ar-s/STAR-Action-HD/index.m3u8
+#EXTINF:-1 tvg-name="StarAction" group-title="其他频道",StarAction
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_star_action_hd/index.m3u8
 #EXTINF:-1 tvg-name="StarBharat(576p)" group-title="其他频道",StarBharat(576p)
 https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/UtsavBharat.m3u8
 #EXTINF:-1 tvg-name="StarChannelLatinAmerica" group-title="其他频道",StarChannelLatinAmerica
 http://15.204.246.24:8080/STARCHANNELHD/index.m3u8
-#EXTINF:-1 tvg-name="StarChannelLatinAmerica" group-title="其他频道",StarChannelLatinAmerica
-https://cdnbarinas.tvzamora.com/starchannel/index.m3u8
 #EXTINF:-1 tvg-name="StarChannelLatinAmerica" group-title="其他频道",StarChannelLatinAmerica
 http://38.250.174.39:8199/play/a03k/index.m3u8
 #EXTINF:-1 tvg-name="StarChannelLatinAmerica(1080i)" group-title="其他频道",StarChannelLatinAmerica(1080i)
@@ -4409,10 +4379,18 @@ http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/StarChannel.stream/playlist.m3u8
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/51.m3u8
 #EXTINF:-1 tvg-name="StarPlus(576p)" group-title="其他频道",StarPlus(576p)
 https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunks.m3u8
+#EXTINF:-1 tvg-name="Starz" group-title="其他频道",Starz
+http://23.237.104.27:8080/USA_STARZ/index.m3u8
 #EXTINF:-1 tvg-name="StarzComedy" group-title="其他频道",StarzComedy
 http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8
+#EXTINF:-1 tvg-name="StarzComedy(480p)" group-title="其他频道",StarzComedy(480p)
+http://edge02.cdn.omxx.net/live/en/us/unit/starz_comedy/index.m3u8
 #EXTINF:-1 tvg-name="StarzEastern" group-title="其他频道",StarzEastern
 https://tvpass.org/live/StarzEast/hd
+#EXTINF:-1 tvg-name="StarzEdge(480p)" group-title="其他频道",StarzEdge(480p)
+http://edge02.cdn.omxx.net/live/en/us/unit/starz_edge/index.m3u8
+#EXTINF:-1 tvg-name="StarzEncore" group-title="其他频道",StarzEncore
+http://edge02.cdn.omxx.net/live/en/us/unit/starz_encore/index.m3u8
 #EXTINF:-1 tvg-name="StarzEncoreSpanish" group-title="其他频道",StarzEncoreSpanish
 http://168.228.44.241:9998/play/a0e1/index.m3u8
 #EXTINF:-1 tvg-name="StarzKids&Family" group-title="其他频道",StarzKids&Family
@@ -4428,13 +4406,11 @@ https://2-fss-1.streamhoster.com/pl_122/206858-4412976-1/playlist.m3u8
 #EXTINF:-1 tvg-name="StrykTV" group-title="其他频道",StrykTV
 https://fffffff110156200.tvustream.com:8298/ryfy.m3u8
 #EXTINF:-1 tvg-name="StudioUniversalLatinAmerica" group-title="其他频道",StudioUniversalLatinAmerica
+http://38.250.174.39:8199/play/a010/index.m3u8
+#EXTINF:-1 tvg-name="StudioUniversalLatinAmerica" group-title="其他频道",StudioUniversalLatinAmerica
 http://138.121.15.230:9002/STUDIO-UNIVERSAL/index.m3u8
 #EXTINF:-1 tvg-name="StudioUniversalLatinAmerica" group-title="其他频道",StudioUniversalLatinAmerica
 http://190.93.224.42/STUDIO-UNIVERSAL/index.m3u8
-#EXTINF:-1 tvg-name="StudioUniversalLatinAmerica" group-title="其他频道",StudioUniversalLatinAmerica
-https://cdnbarinas.tvzamora.com/studiouniversal/index.m3u8
-#EXTINF:-1 tvg-name="StudioUniversalLatinAmerica" group-title="其他频道",StudioUniversalLatinAmerica
-http://38.250.174.39:8199/play/a010/index.m3u8
 #EXTINF:-1 tvg-name="StudioUniversalLatinAmericaBrazil" group-title="其他频道",StudioUniversalLatinAmericaBrazil
 http://187.102.210.46/universo/index.m3u8
 #EXTINF:-1 tvg-name="StudioUniversalLatinAmericaColombia" group-title="其他频道",StudioUniversalLatinAmericaColombia
@@ -4443,6 +4419,8 @@ http://45.171.64.30:2000/play/a04o/index.m3u8
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/53.m3u8
 #EXTINF:-1 tvg-name="SundanceTVUSAEast" group-title="其他频道",SundanceTVUSAEast
 https://tvpass.org/live/SundanceTVEast/hd
+#EXTINF:-1 tvg-name="SundanceTV[Not24/7]" group-title="其他频道",SundanceTV[Not24/7]
+http://edge02.cdn.omxx.net/live/en/us/unit/sundance_hd/index.m3u8
 #EXTINF:-1 tvg-name="SyfyEasternFeed" group-title="其他频道",SyfyEasternFeed
 https://tvpass.org/live/SyfyEast/hd
 #EXTINF:-1 tvg-name="TBN" group-title="其他频道",TBN
@@ -4463,30 +4441,28 @@ http://143.244.60.30/TBS/index.m3u8
 https://tvpass.org/live/TBSEast/hd
 #EXTINF:-1 tvg-name="TBSSeoul" group-title="其他频道",TBSSeoul
 https://cdntv.tbs.seoul.kr/tbs/tbs_tv_web.smil/playlist.m3u8
+#EXTINF:-1 tvg-name="TCM" group-title="其他频道",TCM
+http://edge02.cdn.omxx.net/live/en/us/unit/tcm/index.m3u8
 #EXTINF:-1 tvg-name="TCMLatinAmerica" group-title="其他频道",TCMLatinAmerica
 http://181.78.14.26:4000/play/a04d/index.m3u8
 #EXTINF:-1 tvg-name="TCMLatinAmerica" group-title="其他频道",TCMLatinAmerica
-https://cdnbarinas.tvzamora.com/tcm/index.m3u8
+http://190.121.140.222:8081/TCM/index.m3u8
 #EXTINF:-1 tvg-name="TCMLatinAmerica" group-title="其他频道",TCMLatinAmerica
 https://tinyurl.com/COLtcm
-#EXTINF:-1 tvg-name="TCMLatinAmericaBrazil" group-title="其他频道",TCMLatinAmericaBrazil
-https://streaming.sattvgo.com.br/TCM_HD/playlist.m3u8
 #EXTINF:-1 tvg-name="TCMLatinAmericaChile" group-title="其他频道",TCMLatinAmericaChile
 https://streaming.onnethn.com/TCM_HD/playlist.m3u8
 #EXTINF:-1 tvg-name="TCMLatinAmericaSouth" group-title="其他频道",TCMLatinAmericaSouth
 http://45.171.64.30:6060/play/a014/index.m3u8
 #EXTINF:-1 tvg-name="TCMMiddleEast" group-title="其他频道",TCMMiddleEast
-http://edge01.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/ae/osn/osn_tcm/index.m3u8
 #EXTINF:-1 tvg-name="TCMMiddleEast" group-title="其他频道",TCMMiddleEast
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_tcm_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_tcm_hd/index.m3u8
 #EXTINF:-1 tvg-name="TCT" group-title="其他频道",TCT
 https://cdn.jwplayer.com/live/broadcast/frRD2nUK.m3u8
 #EXTINF:-1 tvg-name="TCT" group-title="其他频道",TCT
 https://d16yptpbiuldtt.cloudfront.net/0b4ebb8be00f40ee83c024f661a85dcd/index.m3u8
 #EXTINF:-1 tvg-name="TDMEntertainmentCh.95" group-title="其他频道",TDMEntertainmentCh.95
 https://live3.tdm.com.mo/ch6/hd_ch6.live/playlist.m3u8
-#EXTINF:-1 tvg-name="TDMInfo.Macau[Not24/7]" group-title="其他频道",TDMInfo.Macau[Not24/7]
-https://live3.tdm.com.mo/ch5/info_ch5.live/playlist.m3u8
 #EXTINF:-1 tvg-name="TDMOuMunMacauCh.91" group-title="其他频道",TDMOuMunMacauCh.91
 http://61.244.22.4/ch1/ch1.live/playlist.m3u8
 #EXTINF:-1 tvg-name="TDMOuMunMacauCh.91" group-title="其他频道",TDMOuMunMacauCh.91
@@ -4497,18 +4473,18 @@ https://live3.tdm.com.mo/ch4/sport_ch4.live/playlist.m3u8
 https://cdn-shop-lc-01.akamaized.net/Content/HLS_HLS/Live/channel(TJCOTT)/index.m3u8
 #EXTINF:-1 tvg-name="TJC" group-title="其他频道",TJC
 https://cdn-shop-lc-01.vos360.video/Content/HLS_HLS/Live/channel(HDTJCcustomGFX)/master.m3u8
+#EXTINF:-1 tvg-name="TLC" group-title="其他频道",TLC
+http://edge02.cdn.omxx.net/live/en/us/unit/tlc/index.m3u8
 #EXTINF:-1 tvg-name="TLCArabia" group-title="其他频道",TLCArabia
-http://edge01.cdn.omxx.net/live/ar/ae/osn/tlc/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/ae/osn/tlc/index.m3u8
 #EXTINF:-1 tvg-name="TLCLatinAmerica" group-title="其他频道",TLCLatinAmerica
 http://38.134.250.110:8000/play/a00n/index.m3u8
-#EXTINF:-1 tvg-name="TLCLatinAmerica" group-title="其他频道",TLCLatinAmerica
-https://cdnbarinas.tvzamora.com/tlc/index.m3u8
 #EXTINF:-1 tvg-name="TLCLatinAmerica" group-title="其他频道",TLCLatinAmerica
 http://38.250.174.39:8199/play/a02r/index.m3u8
 #EXTINF:-1 tvg-name="TLCLatinAmericaBrazil" group-title="其他频道",TLCLatinAmericaBrazil
 http://79.127.238.228:14433
-#EXTINF:-1 tvg-name="TLCLatinAmericaBrazil" group-title="其他频道",TLCLatinAmericaBrazil
-https://streaming.sattvgo.com.br/TLC_HD/playlist.m3u8
+#EXTINF:-1 tvg-name="TLCLatinAmericaMexico" group-title="其他频道",TLCLatinAmericaMexico
+https://streaming.onnethn.com/TLC/playlist.m3u8
 #EXTINF:-1 tvg-name="TLCUSAEastern" group-title="其他频道",TLCUSAEastern
 https://tvpass.org/live/TLCEast/hd
 #EXTINF:-1 tvg-name="TLNMediaChicago" group-title="其他频道",TLNMediaChicago
@@ -4523,34 +4499,26 @@ https://hls.tmtv.live/hls/stream.m3u8
 https://tvpass.org/live/TNTEast/hd
 #EXTINF:-1 tvg-name="TNTLatinAmerica" group-title="其他频道",TNTLatinAmerica
 http://45.171.64.30:6060/play/a03i/index.m3u8
-#EXTINF:-1 tvg-name="TNTLatinAmericaBrazil" group-title="其他频道",TNTLatinAmericaBrazil
-https://streaming.sattvgo.com.br/TNT_HD/playlist.m3u8
 #EXTINF:-1 tvg-name="TNTLatinAmericaBrazil[Geo-blocked]" group-title="其他频道",TNTLatinAmericaBrazil[Geo-blocked]
 http://15.204.246.24:8080/TNTHD/index.m3u8
 #EXTINF:-1 tvg-name="TNTLatinAmericaColombia" group-title="其他频道",TNTLatinAmericaColombia
 http://181.78.211.244:8005/play/a09g/index.m3u8
 #EXTINF:-1 tvg-name="TNTLatinAmericaPacific" group-title="其他频道",TNTLatinAmericaPacific
-https://cdnbarinas.tvzamora.com/tnthd/index.m3u8
-#EXTINF:-1 tvg-name="TNTLatinAmericaPacific" group-title="其他频道",TNTLatinAmericaPacific
 http://38.250.174.39:8199/play/a03b/index.m3u8
+#EXTINF:-1 tvg-name="TNTLatinAmericaPacific" group-title="其他频道",TNTLatinAmericaPacific
+http://190.121.140.222:8081/TNT/index.m3u8
 #EXTINF:-1 tvg-name="TNTLatinAmericaSouth" group-title="其他频道",TNTLatinAmericaSouth
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/tnt/chunks.m3u8
+#EXTINF:-1 tvg-name="TNTNovelas" group-title="其他频道",TNTNovelas
+http://38.250.174.39:8199/play/a01k/index.m3u8
 #EXTINF:-1 tvg-name="TNTNovelas" group-title="其他频道",TNTNovelas
 http://190.93.224.42/TNT-NOVELAS/index.m3u8
 #EXTINF:-1 tvg-name="TNTNovelas" group-title="其他频道",TNTNovelas
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/tntnovelas.stream/chunks.m3u8
-#EXTINF:-1 tvg-name="TNTNovelas" group-title="其他频道",TNTNovelas
-http://38.250.174.39:8199/play/a01k/index.m3u8
-#EXTINF:-1 tvg-name="TNTNovelasBrazil" group-title="其他频道",TNTNovelasBrazil
-https://streaming.sattvgo.com.br/TNT_NOVELAS/playlist.m3u8
 #EXTINF:-1 tvg-name="TNTNovelasColombia" group-title="其他频道",TNTNovelasColombia
 http://181.78.79.131:8000/play/a0na
 #EXTINF:-1 tvg-name="TNTSeriesLatinAmerica" group-title="其他频道",TNTSeriesLatinAmerica
 http://168.196.127.137:6001/play/a095/index.m3u8
-#EXTINF:-1 tvg-name="TNTSeriesLatinAmerica" group-title="其他频道",TNTSeriesLatinAmerica
-https://cdnbarinas.tvzamora.com/tntseries/index.m3u8
-#EXTINF:-1 tvg-name="TNTSeriesLatinAmericaBrazil" group-title="其他频道",TNTSeriesLatinAmericaBrazil
-https://streaming.sattvgo.com.br/TNT_SERIES/playlist.m3u8
 #EXTINF:-1 tvg-name="TNTSeriesLatinAmericaSouth" group-title="其他频道",TNTSeriesLatinAmericaSouth
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/TNTseries.stream/chunks.m3u8
 #EXTINF:-1 tvg-name="TNT[Geo-blocked]" group-title="其他频道",TNT[Geo-blocked]
@@ -4663,8 +4631,6 @@ https://rpn.bozztv.com/gusa/gusa-tvswesternmovies/index.m3u8
 https://rpn.bozztv.com/gusa/gusa-tvswsn/index.m3u8
 #EXTINF:-1 tvg-name="TVTokyo" group-title="其他频道",TVTokyo
 https://tvtokyo.mov3.co/hls/tvtokyo.m3u8
-#EXTINF:-1 tvg-name="TVWarehouse" group-title="其他频道",TVWarehouse
-https://tvwarehouse.r.worldssl.net/mystream.m3u8
 #EXTINF:-1 tvg-name="TaiwanIndigenousTV" group-title="其他频道",TaiwanIndigenousTV
 https://streamipcfapp.akamaized.net/live/_definst_/live_720/key_b1500.m3u8
 #EXTINF:-1 tvg-name="TaiwanPlus" group-title="其他频道",TaiwanPlus
@@ -4675,8 +4641,6 @@ https://cd198.anystream.uk:9092/iqapp/t5kb86tv/playlist.m3u8
 https://488f4ce4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfVGFsa19ITFM/playlist.m3u8
 #EXTINF:-1 tvg-name="TalkinLiveClassicsTV(480p)" group-title="其他频道",TalkinLiveClassicsTV(480p)
 https://2-fss-1.streamhoster.com/pl_122/206338-3120682-1/playlist.m3u8
-#EXTINF:-1 tvg-name="TeenNick(432p)" group-title="其他频道",TeenNick(432p)
-http://tvsen7.aynascope.net/teennick/index.m3u8
 #EXTINF:-1 tvg-name="TeenNickEastern" group-title="其他频道",TeenNickEastern
 https://tvpass.org/live/TeenNickEast/hd
 #EXTINF:-1 tvg-name="Tele1" group-title="其他频道",Tele1
@@ -4687,10 +4651,6 @@ https://tv2.fastcast4u.com:3238/live/radiotelebostonlive.m3u8
 https://cdnapisec.kaltura.com/p/1719221/sp/171922100/playManifest/entryId/1_ljzy3evp/format/applehttp/protocol/https/a.m3u8
 #EXTINF:-1 tvg-name="Telecyan" group-title="其他频道",Telecyan
 https://183.giatvcdn.com/giatvplayout7/giatv-211227/playlist.m3u8
-#EXTINF:-1 tvg-name="TelemundoAlDia" group-title="其他频道",TelemundoAlDia
-https://d3f4oii5n0oeqi.cloudfront.net/11701/88814573/hls/master.m3u8?ads.xumo_channelId=88814573
-#EXTINF:-1 tvg-name="TelemundoAlDia" group-title="其他频道",TelemundoAlDia
-https://d1rqgw5gocwo9i.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-nbcu-stitched/10a44c37-f976-4d2b-ab23-8637a7a094ca/3.m3u8
 #EXTINF:-1 tvg-name="TelemundoEasternFeed" group-title="其他频道",TelemundoEasternFeed
 https://tvpass.org/live/TelemundoEast/hd
 #EXTINF:-1 tvg-name="TelemundoInternacional" group-title="其他频道",TelemundoInternacional
@@ -4701,16 +4661,18 @@ http://168.196.127.137:6001/play/a05t/index.m3u8
 http://190.93.224.42/TELEMUNDO/index.m3u8
 #EXTINF:-1 tvg-name="TelemundoInternacional" group-title="其他频道",TelemundoInternacional
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/54.m3u8
-#EXTINF:-1 tvg-name="TelemundoInternacional" group-title="其他频道",TelemundoInternacional
-https://cdnbarinas.tvzamora.com/telemundo/index.m3u8
 #EXTINF:-1 tvg-name="TelemundoInternacionalCentralAmerica" group-title="其他频道",TelemundoInternacionalCentralAmerica
 http://190.60.46.156:8089/TELEMUNDO/index.m3u8
+#EXTINF:-1 tvg-name="TelemundoInternacionalCentralAmerica" group-title="其他频道",TelemundoInternacionalCentralAmerica
+https://streaming.onnethn.com/TELEMUNDO/index.m3u8
 #EXTINF:-1 tvg-name="TelevisionCaribe" group-title="其他频道",TelevisionCaribe
 https://televisioncaribe.com/index.m3u8
 #EXTINF:-1 tvg-name="TennisChannel" group-title="其他频道",TennisChannel
 http://23.237.104.106:8080/USA_TENNIS/index.m3u8
 #EXTINF:-1 tvg-name="TennisChannel" group-title="其他频道",TennisChannel
 http://138.59.177.78:9999/play/a0gl/index.m3u8
+#EXTINF:-1 tvg-name="TennisChannel" group-title="其他频道",TennisChannel
+http://edge02.cdn.omxx.net/live/en/us/unit/tennis_channel/index.m3u8
 #EXTINF:-1 tvg-name="TennisChannel" group-title="其他频道",TennisChannel
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01444-tennischannelth-tennischnlintl-lggb/playlist.m3u8
 #EXTINF:-1 tvg-name="TennisChannel" group-title="其他频道",TennisChannel
@@ -4723,18 +4685,18 @@ https://5bf8041cb3fed.streamlock.net/Tevevida/Tevevida/.m3u8
 https://tvpass.org/live/CookingChannel/hd
 #EXTINF:-1 tvg-name="TheCountryNetwork" group-title="其他频道",TheCountryNetwork
 https://amg00600-amg00600c1-thecountrynetwork-us-5497.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-name="TheCyclingChannel" group-title="其他频道",TheCyclingChannel
-https://cyclingtv.playout.vju.tv/cyclingtv/main.m3u8
 #EXTINF:-1 tvg-name="TheDoctors[Geo-blocked]" group-title="其他频道",TheDoctors[Geo-blocked]
 https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/Doctors/index.m3u8
-#EXTINF:-1 tvg-name="TheFilipinoChannelMiddleEast" group-title="其他频道",TheFilipinoChannelMiddleEast
-http://edge01.cdn.omxx.net/live/ar/ae/osn/tfc/index.m3u8
 #EXTINF:-1 tvg-name="TheFirstTV" group-title="其他频道",TheFirstTV
 https://thefirst-oando.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="TheGrahamNortonShow" group-title="其他频道",TheGrahamNortonShow
 https://amg00654-itv-amg00654c35-rakuten-gb-7598.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="TheIndieBeatTelevision" group-title="其他频道",TheIndieBeatTelevision
+https://tv.theindiebeat.fm/hls/stream.m3u8
 #EXTINF:-1 tvg-name="TheLoop" group-title="其他频道",TheLoop
 https://tgn.bozztv.com/watc57/watc57-theloop/watc57-theloop/index.m3u8
+#EXTINF:-1 tvg-name="TheMovieChannel" group-title="其他频道",TheMovieChannel
+http://edge02.cdn.omxx.net/live/en/us/unit/the_movie_channel/index.m3u8
 #EXTINF:-1 tvg-name="TheNest" group-title="其他频道",TheNest
 https://fast-channels.sinclairstoryline.com/THENEST/index.m3u8
 #EXTINF:-1 tvg-name="TheNowNetwork(480p)[Not24/7]" group-title="其他频道",TheNowNetwork(480p)[Not24/7]
@@ -4752,6 +4714,8 @@ https://wggstv16.ddns.net:9953/hls/walk1.m3u8
 #EXTINF:-1 tvg-name="TheWeatherChannel" group-title="其他频道",TheWeatherChannel
 https://tvpass.org/live/TheWeatherChannel/hd
 #EXTINF:-1 tvg-name="TheWeatherChannel" group-title="其他频道",TheWeatherChannel
+http://edge02.cdn.omxx.net/live/en/us/unit/cw_hd/index.m3u8
+#EXTINF:-1 tvg-name="TheWeatherChannel" group-title="其他频道",TheWeatherChannel
 https://twcprod-live.twc-tv.com/v1/manifest/b4d4d63a49309cc5140171fb2e92485c31be1e9e/DSP_6228e4760505741a116f1ba2_twcprod-live/6bf09ce5-366b-463c-b67e-c4b799f73c3f/4.m3u8
 #EXTINF:-1 tvg-name="TheWordNetwork" group-title="其他频道",TheWordNetwork
 https://clouditize.piksel.tech/hls/live/2043070/ClouditizeStream1/playlist.m3u8
@@ -4764,11 +4728,11 @@ https://tulixcdn.akamaized.net/tintv6/tintv/tintv/playlist.m3u8
 #EXTINF:-1 tvg-name="TinTV[Not24/7]" group-title="其他频道",TinTV[Not24/7]
 https://bozztv.com/1gbw5/tintv/tintv/playlist.m3u8
 #EXTINF:-1 tvg-name="TinyPop" group-title="其他频道",TinyPop
-https://amg01753-narrativeuk-amg01753c1-lg-gb-1830.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-tinypop-lggb/playlist.m3u8
-#EXTINF:-1 tvg-name="TinyPop" group-title="其他频道",TinyPop
-https://amg01753-narrativeuk-amg01753c1-lg-gb-1830.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg01753-narrativeuk-tinypop-lggb/playlist.m3u8
-#EXTINF:-1 tvg-name="TinyPop" group-title="其他频道",TinyPop
 https://amg01753-narrativeuk-amg01753c1-rakuten-uk-2339.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg01753-narrativeuk-tinypop-rakutenuk/cb7d3e4f7b726f8c9999376cd9f547f3d1006681563ad7316cad5e9420c91853d7b9f7c0e74feb690dbd7ba33e40340d0136d41cc07c11dfa32bfb086a384837c293a20287dd4755a2a55e793acc190e39ee0f15ce24562999fb0c52d468e137555aa82e6b553982f25bad7752c5810a8a6f5fd2ef88376635455e9a5943e5b24aa0ade75a44df64a9ac14489c2f58e68314c8c915ee84dc469745d722f247999aa482db16888cab43f803f10b1a4c3078988d709dce62bfdee82f53d8227a431a04b5a696b3186ad6450e08fafbcef267f942cbc470d13064ec549e1fd136df3af071cd8e4fa4be84db475730a7c164753eb0e0d2ef915624b864a1ea83af72788ac913794af66ed730393d9cfcdf1b96b167fcc672d3e23c456f99c211cbc9e5d2b6e7df10e64fbac6f08b025242621d079462b59369cf21af1ec2aa42780e1d1ed8f03bc582ca613467598f835beb1f16ada9e8e9be5f61b80a715bec73e656047ec731780e81479b8f3736f54c7884312ec44a21967dffb722e1a2d5f13932b1aca1289b3ab8ed5288b668d16c384a3da1e63a60464373c4eb68190f75c24be3c6cbe6727b648695c8f09a125276381341338af2f74f889acf3b1829d4412a12187a7d8405dd7ccb05474e3adf44afc6667581151e29e3b1365e5f539bc9ba84f5bfa023b376c1cafb3637611909cb32013551d0b9834df8365f41795c940a634caf0e5f5198f3a381b0a14c9fc636c050631070fae007480d2035094ecdc23b840db1c745f4cd9d0f95a2d943118771fa07479b9d8a39febf8493185bc6fd064f3deab957c4773ef813d13d81d175e7bd5a0219303221a8e973da719cedb3e471e346c24e076dd57cbe8aeab0d3594fe290584155633146260526767dd2bdd4601344e9b231943b8c8f45bb4d50697b2db283044db9f87818a3216770a0d2bfe1dfda0f11d36be665c86706995a042af3c334e6d9c89997866b473fcca5ae5e84b59191c9a4a34c191d652392d550472d9d4c9e8d03f2921c6cffb689f0d46a9b709046d1f5b521e972b2cab71bba9593eaed39005b580d6ea39d8a15dfaf3542bf6bc9722e179299e1fa718967de6dc2887ed18b3e3dbe394f53f0f8eb03e92899c41b0fc9a4677fd25513e0c1de073de9058429035cd0ecb7363cece22ec76cbc94d5386daf1e19c5667f408d32c3a69e484ec09d322170cc2a49a55a87dbeb447a27ada651032108383f58e06c4f09e1075b9d4ba1c5e5b66301af20ab2c1e96708ee074838329c7d1f5d2fefc1d448ed63f37d02ec6289801e7f8a6da1a8672508b63b23b6583fef9dfe9cdee96eefc3f7817bf65b828df54bbef80b057272b58fb2d1a6b0add3ee22a0072b5e574eb866e45a7d9dc35e2277164093511ea3898b730696002a8c75cbcfe4369486b11c9e227963295642aa57e569f3b4e3b2e267b6083b1ec3ad920db5690c57821e2a4968307c68d1effae81cf9f6803e373076f69b894aea0f16032ddb5abb0044da0ca449431543e0aa0fb836618e3e42301d987ac559a9d528e39172b4ef3a98f13ee5ea313cb7e7efb1af0de6c4cecac3d151aa41eb7ec526087079970759616fd0d7eda126a534a39b87ac769146c5b8917e7f7ae5228019600d40f1246dadde98a983d5e1c01531119617d12db4832a26b4321f55761f99099c29f859e1d1131e35db3db838b4a498386a499875db2d787fce6b7011d1aad370a1ff20e409172cb1815d2b252bd78869297865f07ba8275a03f85e655767210e98b316b192c68938740c15624de0dffda8af0c46ac3cdf237306e7e770a42d36f866463460de97dbec4193cf4ff9e6b0ad08ff2a3e4cfb38553e2a0f2509a9a446ad5fab530f0ebb436f55d0655850b571607b9b0505b39cc20a9ebd7e94303a22e954d582dece7fd3bb1b7147e539661b460ab772f53856e0168710b8bc55d8adcc55a7a2515490cedd4638a5e08a5742301c093438adf8f06c10090c0afff406a1c7134f87436233582496c5105fcb9f2c31c3be406f02b65a6d9b99e1a54698a9b58959d3e748194b800c871ec75ef72ff2c461c7dc7777d719d3e240a2d7b2018a94921e59aa6ecb4348c2dfc7b4cc800a57d37ba92021b82df7d8e7d7d539fd21441af67a13fa6998850e6786ee58eebcc0a/27/1920x1080_5903040/index.m3u8
+#EXTINF:-1 tvg-name="TinyPop[Geo-blocked]" group-title="其他频道",TinyPop[Geo-blocked]
+https://amg01753-narrativeuk-amg01753c1-lg-gb-1830.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-tinypop-lggb/playlist.m3u8
+#EXTINF:-1 tvg-name="TinyPop[Geo-blocked]" group-title="其他频道",TinyPop[Geo-blocked]
+https://amg01753-narrativeuk-amg01753c1-lg-gb-1830.playouts.now.amagi.tv/ts-us-e2-n2/playlist/amg01753-narrativeuk-tinypop-lggb/playlist.m3u8
 #EXTINF:-1 tvg-name="TogetherTV[Geo-blocked]" group-title="其他频道",TogetherTV[Geo-blocked]
 https://d1uw9hvdgmm030.cloudfront.net/v1/master/8a60d8d801256399c3819ed2744d4bbee0de11a6/TTV_Website_Desktop/0c33ef5f1fd4407db5f78d488a6718cf/index.m3u8
 #EXTINF:-1 tvg-name="TonghuaTV" group-title="其他频道",TonghuaTV
@@ -4795,14 +4759,10 @@ http://api.toonamiaftermath.com:3000/pst/playlist.m3u8
 http://45.184.109.10/live/69393EAE6ADBC65A68F942022362A202/69.m3u8
 #EXTINF:-1 tvg-name="Tooncast" group-title="其他频道",Tooncast
 https://streaming.onnethn.com/TOONCAST/playlist.m3u8
-#EXTINF:-1 tvg-name="Tooncast" group-title="其他频道",Tooncast
-https://cdnbarinas.tvzamora.com/tooncast/index.m3u8
 #EXTINF:-1 tvg-name="Tooncast(480p)" group-title="其他频道",Tooncast(480p)
 http://181.224.255.210:8001/play/a0ou/index.m3u8?hls
 #EXTINF:-1 tvg-name="TooncastBrazil" group-title="其他频道",TooncastBrazil
 http://170.83.16.50/TOONCAST/index.m3u8
-#EXTINF:-1 tvg-name="TooncastBrazil" group-title="其他频道",TooncastBrazil
-https://streaming.sattvgo.com.br/TOONCAST/playlist.m3u8
 #EXTINF:-1 tvg-name="TooncastBrazil" group-title="其他频道",TooncastBrazil
 https://cdn-1.netplaygo.com.br/TOONCAST/playlist.m3u8
 #EXTINF:-1 tvg-name="TooncastSouthAmerica(480p)" group-title="其他频道",TooncastSouthAmerica(480p)
@@ -4813,22 +4773,22 @@ https://cdn.global.elektamedia.com/live/c7eds/Totalmusic/SA_LIVE_hls_enc/master.
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_00s/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-name="Totalmusic80s" group-title="其他频道",Totalmusic80s
 https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_80s/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1 tvg-name="TotalmusicConcerts" group-title="其他频道",TotalmusicConcerts
-https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_Concerts/SA_LIVE_hls_enc/master.m3u8
-#EXTINF:-1 tvg-name="TotalmusicDance" group-title="其他频道",TotalmusicDance
-https://cdn.global.elektamedia.com/live/c7eds/Totalmusic_Dance/SA_LIVE_hls_enc/master.m3u8
 #EXTINF:-1 tvg-name="TraceSports" group-title="其他频道",TraceSports
 https://lightning-tracesport-samsungau.amagi.tv/playlist1080p.m3u8
 #EXTINF:-1 tvg-name="TraceUrban" group-title="其他频道",TraceUrban
 https://lightning-traceurban-samsungau.amagi.tv/playlist1080p.m3u8
+#EXTINF:-1 tvg-name="TravelChannel" group-title="其他频道",TravelChannel
+http://edge02.cdn.omxx.net/live/en/us/unit/travel_channel/index.m3u8
 #EXTINF:-1 tvg-name="TravelChannelEMEA" group-title="其他频道",TravelChannelEMEA
-http://edge01.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8
+http://edge02.cdn.omxx.net/live/ar/qa/bein/bein_travel_hd/index.m3u8
 #EXTINF:-1 tvg-name="TravelUSEast" group-title="其他频道",TravelUSEast
 https://tvpass.org/live/TravelChannelEast/hd
 #EXTINF:-1 tvg-name="TurnerClassicMoviesUSA" group-title="其他频道",TurnerClassicMoviesUSA
 https://tvpass.org/live/TCMEast/hd
 #EXTINF:-1 tvg-name="UNWebTV(540p)" group-title="其他频道",UNWebTV(540p)
 https://cdnapi.kaltura.com/p/2503451/sp/250345100/playManifest/entryId/1_gb6tjmle/protocol/https/format/applehttp/a.m3u8
+#EXTINF:-1 tvg-name="USANetwork" group-title="其他频道",USANetwork
+http://edge02.cdn.omxx.net/live/en/us/unit/usa_network/index.m3u8
 #EXTINF:-1 tvg-name="USANetwork" group-title="其他频道",USANetwork
 http://200.32.231.178/USA_NETWORK/index.m3u8
 #EXTINF:-1 tvg-name="USANetworkEastFeed" group-title="其他频道",USANetworkEastFeed
@@ -4837,14 +4797,14 @@ https://tvpass.org/live/USANetworkEast/hd
 http://138.121.15.230:9002/USA/index.m3u8
 #EXTINF:-1 tvg-name="USANetworkLatinAmerica" group-title="其他频道",USANetworkLatinAmerica
 http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/SYFY.stream/playlist.m3u8
-#EXTINF:-1 tvg-name="USANetworkLatinAmerica" group-title="其他频道",USANetworkLatinAmerica
-https://cdnbarinas.tvzamora.com/usanetwork/index.m3u8
 #EXTINF:-1 tvg-name="Unbeaten[Geo-blocked]" group-title="其他频道",Unbeaten[Geo-blocked]
 https://lukentvlive.vgcdn.net/v1/master/cef183924f24adfa3d5d7601c3a17769082c0c2b/UnbeatenSports-v2/playlist.m3u8
 #EXTINF:-1 tvg-name="UncionTV" group-title="其他频道",UncionTV
 https://edge.enhdtv.com/unciontv/index.m3u8
 #EXTINF:-1 tvg-name="UniMasMountain" group-title="其他频道",UniMasMountain
 http://168.228.44.241:9997/play/a09e/index.m3u8
+#EXTINF:-1 tvg-name="UniMasWest[Geo-blocked]" group-title="其他频道",UniMasWest[Geo-blocked]
+https://unidfp-nlds158.global.ssl.fastly.net/nlds/univisionnow/unimas_west2/as/live/unimas_west2_hd_pc.m3u8?t1=null
 #EXTINF:-1 tvg-name="UniversalCinema" group-title="其他频道",UniversalCinema
 http://45.167.1.138:8000/play/a06m
 #EXTINF:-1 tvg-name="UniversalCinema" group-title="其他频道",UniversalCinema
@@ -4856,13 +4816,13 @@ http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/universalcrime/playlist.m3u8
 #EXTINF:-1 tvg-name="UniversalKids" group-title="其他频道",UniversalKids
 https://tvpass.org/live/UniversalKidsEast/hd
 #EXTINF:-1 tvg-name="UniversalTVLatinAmerica" group-title="其他频道",UniversalTVLatinAmerica
-http://138.121.15.230:9002/UNIVERSAL-CHANNEL/index.m3u8
-#EXTINF:-1 tvg-name="UniversalTVLatinAmerica" group-title="其他频道",UniversalTVLatinAmerica
-https://cdnbarinas.tvzamora.com/universalchannel/index.m3u8
-#EXTINF:-1 tvg-name="UniversalTVLatinAmerica" group-title="其他频道",UniversalTVLatinAmerica
 http://38.250.174.39:8199/play/a01f/index.m3u8
+#EXTINF:-1 tvg-name="UniversalTVLatinAmerica" group-title="其他频道",UniversalTVLatinAmerica
+http://138.121.15.230:9002/UNIVERSAL-CHANNEL/index.m3u8
 #EXTINF:-1 tvg-name="UniversalTVLatinAmericaColombia" group-title="其他频道",UniversalTVLatinAmericaColombia
 http://38.134.250.110:8000/play/a006/index.m3u8
+#EXTINF:-1 tvg-name="UniversalTVLatinAmericaMexico" group-title="其他频道",UniversalTVLatinAmericaMexico
+https://streaming.onnethn.com/UNIVERSAL_HD/playlist.m3u8
 #EXTINF:-1 tvg-name="UnivisionEasternFeed" group-title="其他频道",UnivisionEasternFeed
 https://tvpass.org/live/UnivisionEast/hd
 #EXTINF:-1 tvg-name="UnivisionTlnovelas" group-title="其他频道",UnivisionTlnovelas
@@ -4910,7 +4870,7 @@ https://amg00056-amg00056c6-rakuten-uk-3235.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="ViasatEpicDramaCzechia" group-title="其他频道",ViasatEpicDramaCzechia
 http://88.212.7.14/live/test_epic_drama_atk_tv/playlist.m3u8
 #EXTINF:-1 tvg-name="ViasatEpicDramaPoland" group-title="其他频道",ViasatEpicDramaPoland
-http://92.114.85.87:8001/play/a00x/index.m3u8
+http://edge02.cdn.omxx.net/live/pl/pl/unit/epic_drama_hd/index.m3u8
 #EXTINF:-1 tvg-name="ViasatEpicDramaRomania(576i)" group-title="其他频道",ViasatEpicDramaRomania(576i)
 https://rundle.tv/proxy5.php?src=https://atlantida1.aquax001.shop/epi/usergendxt1v8klq6rnd.m3u8
 #EXTINF:-1 tvg-name="ViasatEpicDramaUkraine(576p)" group-title="其他频道",ViasatEpicDramaUkraine(576p)
@@ -4919,14 +4879,26 @@ http://195.189.60.253/118/index.m3u8
 https://tgn.bozztv.com/betterlife/bettervida/bettervida/index.m3u8
 #EXTINF:-1 tvg-name="VideoMixTV" group-title="其他频道",VideoMixTV
 https://2-fss-2.streamhoster.com/pl_118/206436-3189488-1/playlist.m3u8
+#EXTINF:-1 tvg-name="VideolandDrama" group-title="其他频道",VideolandDrama
+http://70.39.201.210/gatt?id=gat%3A%3Avideoland-drama
+#EXTINF:-1 tvg-name="VideolandMaxTV" group-title="其他频道",VideolandMaxTV
+http://70.39.201.210/gatt?id=gat%3A%3Avideoland-yule
+#EXTINF:-1 tvg-name="VideolandMovie" group-title="其他频道",VideolandMovie
+http://70.39.201.210/gatt?id=gat%3A%3Avideoland-movie
+#EXTINF:-1 tvg-name="VideolandSports" group-title="其他频道",VideolandSports
+http://70.39.201.210/gatt?id=gat%3A%3Avideoland-sport
 #EXTINF:-1 tvg-name="VillageofHastings-On-H" group-title="其他频道",VillageofHastings-On-H
 http://stream.swagit.com/live-edge/hastingsonhudsonny/smil:std-4x3-1-a/playlist.m3u8
 #EXTINF:-1 tvg-name="VillageofHastings-On-HudsonNY(WHOH-TV)(360p)" group-title="其他频道",VillageofHastings-On-HudsonNY(WHOH-TV)(360p)
 https://stream.swagit.com/live-edge/hastingsonhudsonny/smil:std-4x3-1-a/playlist.m3u8
 #EXTINF:-1 tvg-name="VisionLatinaNetwork" group-title="其他频道",VisionLatinaNetwork
 https://cdn-cloudfront.us-east-1.prod.ingest.aws-infra.dacast.com/live/c1804a4c-ccbf-46e5-87c3-0f8d4a94d9e3/master.m3u8
+#EXTINF:-1 tvg-name="ViuTV" group-title="其他频道",ViuTV
+http://70.39.201.210/gatt?id=gat%3A%3Aviutv
 #EXTINF:-1 tvg-name="ViuTV(1080i)" group-title="其他频道",ViuTV(1080i)
 http://php.jdshipin.com/TVOD/iptv.php?id=viutv
+#EXTINF:-1 tvg-name="ViuTVsix" group-title="其他频道",ViuTVsix
+http://70.39.201.210/gatt?id=gat%3A%3Aviutv6
 #EXTINF:-1 tvg-name="W14DK-D14.1TVDelmarva" group-title="其他频道",W14DK-D14.1TVDelmarva
 https://2-fss-2.streamhoster.com/pl_118/amlst:204972-1949480/playlist.m3u8
 #EXTINF:-1 tvg-name="W14DK-D14.2NEWSNET" group-title="其他频道",W14DK-D14.2NEWSNET
@@ -5007,18 +4979,16 @@ https://video1.getstreamhosting.com:1936/8152/8152/playlist.m3u8
 https://d368vp0qqzvkid.cloudfront.net/11603/88889707/hls/master.m3u8?ads.xumo_channelId=88889707a&ads.xumo_ifaType=&ads.xumo_providerId=3832&ads.xumo_providerName=NBCNCT
 #EXTINF:-1 tvg-name="WVVH-CD18.1" group-title="其他频道",WVVH-CD18.1
 https://2-fss-2.streamhoster.com/pl_138/amlst:207282-6094500/playlist.m3u8
+#EXTINF:-1 tvg-name="WWENetwork" group-title="其他频道",WWENetwork
+http://edge02.cdn.omxx.net/live/en/us/unit/wwe_network/index.m3u8
 #EXTINF:-1 tvg-name="WWONTVCH48" group-title="其他频道",WWONTVCH48
 https://tv2.fastcast4u.com:3943/stream/play.m3u8
 #EXTINF:-1 tvg-name="WXTV-DT1" group-title="其他频道",WXTV-DT1
 https://streaming-live-fcdn.api.prd.univisionnow.com/wxtv/wxtv.isml/hls/wxtv.m3u8
 #EXTINF:-1 tvg-name="WarnerChannel" group-title="其他频道",WarnerChannel
-http://181.78.197.59:8000/play/a07s/index.m3u8
-#EXTINF:-1 tvg-name="WarnerChannel" group-title="其他频道",WarnerChannel
-https://cdnbarinas.tvzamora.com/warner/index.m3u8
-#EXTINF:-1 tvg-name="WarnerChannel" group-title="其他频道",WarnerChannel
 http://38.250.174.39:8199/play/a03u/index.m3u8
-#EXTINF:-1 tvg-name="WarnerChannelBrazil" group-title="其他频道",WarnerChannelBrazil
-https://streaming.sattvgo.com.br/WARNER_HD/playlist.m3u8
+#EXTINF:-1 tvg-name="WarnerChannel" group-title="其他频道",WarnerChannel
+http://181.78.197.59:8000/play/a07s/index.m3u8
 #EXTINF:-1 tvg-name="WarnerChannelColombia" group-title="其他频道",WarnerChannelColombia
 http://38.134.250.110:8000/play/a029/index.m3u8
 #EXTINF:-1 tvg-name="WarnerChannelColombia" group-title="其他频道",WarnerChannelColombia
@@ -5055,10 +5025,6 @@ https://wildearth-plex.amagi.tv/amRdirect/us_privacy=1---&did=62274240-07e7-5d94
 https://wildearth-plex.amagi.tv/masterR1080p.m3u8
 #EXTINF:-1 tvg-name="WillametteFallsMediaCenter" group-title="其他频道",WillametteFallsMediaCenter
 https://reflect-greater-clackamas-county-tv.cablecast.tv/live-7/live/stream-4/live.m3u8
-#EXTINF:-1 tvg-name="Willow" group-title="其他频道",Willow
-http://tvsen5.aynascope.net/willowhd/index.m3u8
-#EXTINF:-1 tvg-name="Willow" group-title="其他频道",Willow
-http://tvsen7.aynascope.net/rEBp38Ax/index.m3u8
 #EXTINF:-1 tvg-name="Willow" group-title="其他频道",Willow
 https://tvsen5.aynaott.com/willowhd/index.m3u8
 #EXTINF:-1 tvg-name="WillowSports" group-title="其他频道",WillowSports
@@ -5103,10 +5069,6 @@ http://120.70.60.179:9901/tsfile/live/1006_1.m3u8?authid=0&key=txiptv&playlive=1
 http://218.84.35.38:3000/m3u8/live/tctv-2/index.m3u8
 #EXTINF:-1 tvg-name="XinjiangTV3" group-title="其他频道",XinjiangTV3
 https://st-video.xjmty.com/fs/livedit/e55abfa37af26e19/8ce9971c2177b3dd.m3u8
-#EXTINF:-1 tvg-name="XinjiangTV3" group-title="其他频道",XinjiangTV3
-http://120.70.60.179:9901/tsfile/live/1006_1.m3u8?key=txiptv&playlive=1&authid=0
-#EXTINF:-1 tvg-name="XinjiangTV5" group-title="其他频道",XinjiangTV5
-http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 #EXTINF:-1 tvg-name="XinjiangTV8" group-title="其他频道",XinjiangTV8
 http://120.70.60.179:9901/tsfile/live/1002_1.m3u8?authid=0&key=txiptv&playlive=1
 #EXTINF:-1 tvg-name="XizangTVChinese" group-title="其他频道",XizangTVChinese
@@ -5135,6 +5097,8 @@ https://srs.iybtv.cn/video/YBTV11/index.m3u8
 https://tvpass.org/live/yes-network/hd
 #EXTINF:-1 tvg-name="YesNetwork" group-title="其他频道",YesNetwork
 http://23.237.104.106:8080/USA_YES_NETWORK/index.m3u8
+#EXTINF:-1 tvg-name="YesNetwork" group-title="其他频道",YesNetwork
+http://edge02.cdn.omxx.net/live/en/us/unit/yes_network/index.m3u8
 #EXTINF:-1 tvg-name="YichangSanxiaGeneralChannel" group-title="其他频道",YichangSanxiaGeneralChannel
 https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
 #EXTINF:-1 tvg-name="YichangSanxiaTravel&LifeChannel" group-title="其他频道",YichangSanxiaTravel&LifeChannel
@@ -5467,6 +5431,8 @@ http://61.221.215.25:8800/hls/43/index.m3u8
 https://d9quh89lh7dtw.cloudfront.net/public-output/index.m3u8
 #EXTINF:-1 tvg-name="beINSPORTSXTRA" group-title="其他频道",beINSPORTSXTRA
 https://bein-xtra-bein.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-name="beINSportsUSA" group-title="其他频道",beINSportsUSA
+http://edge02.cdn.omxx.net/live/en/us/unit/bein_sports/index.m3u8
 #EXTINF:-1 tvg-name="iHypnosisTV(360p)" group-title="其他频道",iHypnosisTV(360p)
 https://tv.ihypnosis.org.uk/live/index.m3u8
 #EXTINF:-1 tvg-name="kltv" group-title="其他频道",kltv
@@ -5475,10 +5441,18 @@ https://dai2-playlistserver.aws.syncbak.com/playlist/18439558/master.m3u8?access
 http://webtvstream.bhtelecom.ba/malta.m3u8
 #EXTINF:-1 tvg-name="nitteleg+" group-title="其他频道",nitteleg+
 https://epg.pw/stream/3ab3f249b6017e2f47d33e72fd38314acf37974833de59da18b1329108f66a85.m3u8
+#EXTINF:-1 tvg-name="nowBaoguMovies" group-title="其他频道",nowBaoguMovies
+http://70.39.201.210/gatt?id=gat%3A%3Anow-baogu-y
+#EXTINF:-1 tvg-name="nowBaoguSuperstars" group-title="其他频道",nowBaoguSuperstars
+http://70.39.201.210/gatt?id=gat%3A%3Anow-superstars-y
+#EXTINF:-1 tvg-name="nowChineseDramaChannel" group-title="其他频道",nowChineseDramaChannel
+http://70.39.201.210/gatt?id=gat%3A%3Anow-chinese-drama
 #EXTINF:-1 tvg-name="talkSPORT" group-title="其他频道",talkSPORT
 https://af7a8b4e.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfdGFsa1NQT1JUX0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-name="theDoveTV" group-title="其他频道",theDoveTV
 https://thedovetv.bozztv.com/thedovetv/thedovetv/index.m3u8
+#EXTINF:-1 tvg-name="truTV" group-title="其他频道",truTV
+http://edge02.cdn.omxx.net/live/en/us/unit/tru_tv_hd/index.m3u8
 #EXTINF:-1 tvg-name="truTVUSAEastern" group-title="其他频道",truTVUSAEastern
 https://tvpass.org/live/truTVEast/hd
 #EXTINF:-1 tvg-name="v2" group-title="其他频道",v2

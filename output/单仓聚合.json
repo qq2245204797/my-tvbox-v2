@@ -1001,7 +1001,7 @@
     },
     {
       "key": "点我切源",
-      "name": "片单┃ <Fix夸父AI瓜子看球>",
+      "name": "片单┃ <Fix瓜子>",
       "type": 3,
       "api": "csp_DouDouGuard",
       "indexs": 1,
@@ -2130,7 +2130,7 @@
     },
     {
       "key": "Doubanaaaa",
-      "name": "🐮【更新日期:20261218】🐮",
+      "name": "🐮【更新日期:20261224】🐮",
       "type": 3,
       "api": "csp_NewDouBanGuard",
       "indexs": 1,
@@ -2626,6 +2626,14 @@
       "changeable": 0
     },
     {
+      "key": "AnimeVivyTV",
+      "name": "🤡微微┃动漫🤡",
+      "type": 3,
+      "api": "csp_AnimeVivyTVGuard",
+      "searchable": 1,
+      "changeable": 0
+    },
+    {
       "key": "AnimeXiFan",
       "name": "🤡稀饭┃动漫🤡",
       "type": 3,
@@ -2646,6 +2654,14 @@
       "name": "🤡魔都┃动漫🤡",
       "type": 3,
       "api": "csp_AnimeAiMoDuGuard",
+      "searchable": 1,
+      "changeable": 0
+    },
+    {
+      "key": "BookYunTing",
+      "name": "🎃‍小云┃听书🎃",
+      "type": 3,
+      "api": "csp_BookYunTingGuard",
       "searchable": 1,
       "changeable": 0
     },
@@ -7392,20 +7408,28 @@
       }
     },
     {
-      "key": "快映fox",
-      "name": "快映 • APP",
-      "type": 3,
-      "api": "csp_AppFox",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 0,
-      "ext": "https://qist.wyfc.qzz.io/xiaosa/json/ky4kbgq7b273.json"
-    },
-    {
       "key": "一起影视",
       "name": "一起 • APP",
       "type": 3,
       "api": "csp_AppYQK",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "天鹅",
+      "name": "天鹅 • APP",
+      "type": 3,
+      "api": "csp_AppTe",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 0
+    },
+    {
+      "key": "看么",
+      "name": "看么 • APP",
+      "type": 3,
+      "api": "csp_KanJuMe",
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 0
@@ -7420,39 +7444,6 @@
       "filterable": 1
     },
     {
-      "key": "布布",
-      "name": "布布 • APP",
-      "type": 3,
-      "api": "csp_YunDuo",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "ext": {
-        "host": "https://323433ssdfd.top",
-        "finger": "WF-2c064bc5b3400788f31b848849bc3a60f835423ba2dfe69d7ea93974c216e4f2",
-        "aid": "com.web.player",
-        "sk": "WEB-50a8e9c84a1dc05669a692ded99a2dac46527229e607a7be15db88dbc59059d1",
-        "client": "8f3d2a1c7b6e5d4c9a0b1f2e3d4c5b6a",
-        "sign": "ddtvf65f3a83d6d9ad6f"
-      }
-    },
-    {
-      "key": "马猴影视",
-      "name": "马猴 • APP",
-      "type": 3,
-      "api": "csp_App3Q",
-      "ext": {
-        "host": "https://skykb.com",
-        "finger": "SF-A962FEC75DA28D7514F2A16580334272A78AC0A8429F10C94F47C1BAFC876E3F",
-        "updateId": "43c1ef69-3748-aaeb-317f-c621c77653ee",
-        "deviceBrand": "vivo",
-        "deviceModel": "V2309A",
-        "pkg": "com.damahou.tv",
-        "sk": "SK-woniu-thanks",
-        "ver": "1"
-      }
-    },
-    {
       "key": "xiaosa_韩圈",
       "name": "韩圈 • APP",
       "type": 3,
@@ -7460,6 +7451,23 @@
       "searchable": 1,
       "quickSearch": 1,
       "filterable": 1
+    },
+    {
+      "key": "xiaosa_多多",
+      "name": "多多 • APP",
+      "type": 3,
+      "api": "csp_YunDuo",
+      "searchable": 1,
+      "quickSearch": 1,
+      "filterable": 1,
+      "ext": {
+        "host": "https://dduotv.com",
+        "id": "WF-2c064bc5b3400788f31b848849bc3a60f835423ba2dfe69d7ea93974c216e4f2",
+        "dev": "com.web.player",
+        "sk": "WEB-50a8e9c84a1dc05669a692ded99a2dac46527229e607a7be15db88dbc59059d1",
+        "x_client": "8f3d2a1c7b6e5d4c9a0b1f2e3d4c5b6a",
+        "web-sign": "ddtvf65f3a83d8d9ad6f"
+      }
     },
     {
       "key": "师兄",
@@ -7595,9 +7603,9 @@
       "searchable": 1,
       "changeable": 1,
       "ext": {
-        "url": "http://103.217.190.91:5566",
-        "dataKey": "hagYExMdMkeWfemK",
-        "dataIv": "hagYExMdMkeWfemK",
+        "site": "https://xinlanyinghb.oss-cn-wuhan-lr.aliyuncs.com/lysjzx.txt",
+        "dataKey": "URTv126FWgep6QQy",
+        "dataIv": "URTv126FWgep6QQy",
         "init": "initV122",
         "ua": "okhttp/3.10.0"
       }
@@ -7615,6 +7623,19 @@
         "dataIv": "oW5UxZ5kWVr1DI69",
         "init": "initV122",
         "ua": "okhttp/3.10.0"
+      }
+    },
+    {
+      "key": "星缘",
+      "name": "星梦 • APP",
+      "type": 3,
+      "api": "csp_AppGet",
+      "searchable": 1,
+      "changeable": 1,
+      "ext": {
+        "site": "https://ys.vidz.asia/yz.txt",
+        "dataKey": "29f93259f461f29c",
+        "dataIv": "29f93259f461f29c"
       }
     },
     {
@@ -7742,25 +7763,6 @@
       "timeout": 60
     },
     {
-      "key": "蜡笔",
-      "name": "蜡笔 • 4K",
-      "type": 3,
-      "api": "csp_PanWebShare",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "ext": {
-        "site": [
-          "https://www.fmcf.fun",
-          "https://www.mmpanpan.site",
-          "http://tvpanpan.site",
-          "http://www.tvpanpan.site"
-        ]
-      },
-      "timeout": 60
-    },
-    {
       "key": "闪电",
       "name": "闪电 • 4K",
       "type": 3,
@@ -7773,24 +7775,6 @@
         "site": [
           "http://sd.sduc.live",
           "http://go.sduc.store"
-        ]
-      },
-      "timeout": 60
-    },
-    {
-      "key": "xiaosa_多多",
-      "name": "多多 • 4K",
-      "type": 3,
-      "api": "csp_PanWebShare",
-      "searchable": 1,
-      "quickSearch": 1,
-      "filterable": 1,
-      "changeable": 1,
-      "ext": {
-        "site": [
-          "https://tv.yydsys.top",
-          "https://tv.yydsys.cc",
-          "https://tv.214521.xyz"
         ]
       },
       "timeout": 60
@@ -7911,8 +7895,8 @@
       "quickSearch": 1,
       "ext": {
         "site": [
-          "https://www.hdmoli.me",
-          "https://www.hdmoli.org"
+          "https://www.hdmoli.com",
+          "https://www.hdmoli.pro"
         ]
       },
       "timeout": 60
@@ -8392,6 +8376,16 @@
       "timeout": 60
     },
     {
+      "key": "鬼鬼",
+      "name": "鬼鬼 • 搜索",
+      "type": 3,
+      "api": "csp_GuiGui",
+      "searchable": 1,
+      "quickSearch": 0,
+      "filterable": 0,
+      "timeout": 60
+    },
+    {
       "key": "88看球",
       "name": "88 • 看球",
       "type": 3,
@@ -8762,7 +8756,7 @@
     },
     {
       "key": "niu2_Doubanaaaa",
-      "name": "🐮【更新日期:20261218】🐮",
+      "name": "🐮【更新日期:20261224】🐮",
       "type": 3,
       "api": "csp_NewDouBanGuard",
       "indexs": 1,
@@ -9258,6 +9252,14 @@
       "changeable": 0
     },
     {
+      "key": "niu2_AnimeVivyTV",
+      "name": "🤡微微┃动漫🤡",
+      "type": 3,
+      "api": "csp_AnimeVivyTVGuard",
+      "searchable": 1,
+      "changeable": 0
+    },
+    {
       "key": "niu2_AnimeXiFan",
       "name": "🤡稀饭┃动漫🤡",
       "type": 3,
@@ -9278,6 +9280,14 @@
       "name": "🤡魔都┃动漫🤡",
       "type": 3,
       "api": "csp_AnimeAiMoDuGuard",
+      "searchable": 1,
+      "changeable": 0
+    },
+    {
+      "key": "niu2_BookYunTing",
+      "name": "🎃‍小云┃听书🎃",
+      "type": 3,
+      "api": "csp_BookYunTingGuard",
       "searchable": 1,
       "changeable": 0
     },
@@ -18545,7 +18555,6 @@
       "url": "http://rihou.cc:567/gggg.nzk",
       "playerType": 1
     },
-    {},
     {
       "name": "live",
       "type": 0,
