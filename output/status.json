@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 16:00:36",
+  "updated_at": "2027-01-02 16:42:57",
   "repo": "qq2245204797/my-tvbox-v2",
   "vod_sources": [
     {
@@ -142,5 +142,5 @@
   "vodtv_total": 38,
   "live_ok": 13,
   "live_total": 14,
-  "live_channels": 4433
+  "live_channels": 4425
 }
